@@ -13,13 +13,13 @@ cta:
   button: "Agenda tu consultoría gratis"
 ---
 
-Respuesta corta: las empresas ven el retorno más claro de la IA generativa en tres lugares: los asistentes de programación, los asistentes de servicio al cliente y la automatización administrativa que extrae datos de documentos. Los asistentes de chat y redacción que todo el mundo ya probó también rinden, pero sus ganancias son más pequeñas, están repartidas entre muchas personas y cuesta más demostrarlas.
+¿Con qué herramientas de IA generativa están viendo retorno las empresas? El retorno más claro aparece en tres lugares: los asistentes de programación, los asistentes de servicio al cliente y la automatización administrativa que extrae datos de documentos. Los asistentes de chat y redacción que todo el mundo ya probó también rinden, pero sus ganancias son más pequeñas, están repartidas entre muchas personas y cuesta más demostrarlas.
 
 El retorno existe para muchas empresas. El informe de adopción de IA 2025 de Wharton, Accountable Acceleration, encontró que tres de cada cuatro líderes ven retornos positivos en sus inversiones en IA generativa. El detalle está en la palabra "ven": las empresas que reportan retorno son las que eligieron una tarea concreta y la midieron.
 
 Esta guía va categoría por categoría: qué dice la evidencia, dónde es débil y qué significa para una pyme en República Dominicana o Latinoamérica. Si primero necesitas lo básico, empieza por nuestra guía sobre [qué es la IA generativa y cómo medir su retorno](/es/blog/generative-ai-small-business-roi/).
 
-## El patrón detrás de las herramientas que sí rinden
+## El patrón detrás de las herramientas con retorno
 
 Antes de la lista, la regla que la explica. Una herramienta de IA generativa da retorno medible cuando se cumplen cuatro cosas:
 

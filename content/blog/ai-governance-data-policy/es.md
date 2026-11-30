@@ -38,10 +38,21 @@ Ignorar estos riesgos tiene un costo medible. El informe Cost of a Data Breach 2
 4. Exige revisión humana: todo lo que la IA produzca y salga hacia un cliente, un banco o una entidad pública lo revisa una persona.
 5. Capacita y repite: una charla de una hora sobre qué sí y qué no hacer con la IA vale más que un documento que nadie lee. Revisa la política cada seis meses.
 
+## Plataformas de gobernanza de IA: qué hacen y cuándo las necesitas
+
+"Plataforma de gobernanza de IA" no es un solo producto. Es el nombre que se le da al software que ayuda a hacer cumplir tu política de IA, y suele caer en cuatro categorías:
+
+- **Descubrimiento e inventario:** detecta qué herramientas de IA y extensiones del navegador usa la gente de verdad, incluidas las no aprobadas (IA en la sombra).
+- **Controles de datos:** avisa o bloquea cuando se pega información sensible, como una lista de clientes o una cédula, en una herramienta de IA. Funciona como la prevención de fuga de datos.
+- **Accesos y registro:** administra quién puede usar cada herramienta y guarda un historial de instrucciones, archivos y acciones de los agentes.
+- **Flujos de riesgo y cumplimiento:** documenta cada uso de IA, quién lo aprobó, sus riesgos y cuándo se revisó por última vez.
+
+La mayoría de las pymes no necesita comprar una desde el primer día. Empieza con la política, una hoja de inventario y las versiones empresariales de las herramientas de IA que ya usas, que permiten administrar cuentas. Mira una plataforma cuando varias áreas usen IA, manejes datos regulados o tus clientes te pidan pruebas de tus controles. Antes de comprar, pide una demostración con tus propias herramientas y pregunta qué datos puede ver la propia plataforma.
+
 ## ¿Y la ley dominicana?
 
 La Ley 172-13 sobre protección de datos de carácter personal ya exige cuidar la información de tus clientes, la uses o no con IA. Si tu empresa vende fuera del país, también pueden aplicarte reglas como el RGPD europeo o leyes de privacidad de Estados Unidos. Una política de IA no reemplaza la asesoría legal, pero te pone en orden antes de que alguien pregunte.
 
 ## Empieza por tus datos, no por la herramienta
 
-Las empresas que sacan más provecho de la IA no son las que usan más herramientas, sino las que saben qué datos tienen, dónde están y quién puede verlos. Ese es el trabajo de una auditoría de datos: el paso previo para que la IA sea una ventaja y no un riesgo.
+Las empresas que sacan más provecho de la IA no son las que usan más herramientas, sino las que saben qué datos tienen, dónde están y quién puede verlos. Eso es [gobernanza de datos](/es/blog/data-governance-small-business/), la base sobre la que se apoya la gobernanza de datos con IA. Ese es el trabajo de una auditoría de datos: el paso previo para que la IA sea una ventaja y no un riesgo.

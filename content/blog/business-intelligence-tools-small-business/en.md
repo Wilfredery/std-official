@@ -38,7 +38,7 @@ Best for: one or two people building reports from a few files or exports, such a
 
 Limits: sharing is still sending a file around. When several people need the same live numbers, or the workbook gets slow, it's time for a dedicated tool. We show how to set up the refresh in [how to build an Excel dashboard that updates automatically](/en/blog/excel-dashboard-auto-refresh-power-bi/).
 
-## Power BI
+## Power BI for small business
 
 What it is: Microsoft's BI platform. You build reports in Power BI Desktop and publish them to the cloud so your team can see them in a browser or on their phone.
 
@@ -68,7 +68,7 @@ Best for: businesses whose data already sits in a database, for example from an 
 
 Limits: it shines on a database, not on a pile of spreadsheets. Self-hosting is only free if you have someone who can keep a server patched and backed up.
 
-## What does a 10-person team actually pay?
+## Affordable BI tools: what does a 10-person team actually pay?
 
 Here's a rough monthly cost for ten people viewing shared dashboards, using the list prices above:
 
@@ -78,6 +78,22 @@ Here's a rough monthly cost for ten people viewing shared dashboards, using the 
 - Excel with Power Query: no extra license, but sharing means passing files around.
 
 Licenses are usually the smallest part of the bill. The bigger cost is the time to define KPIs, clean the data and keep the dashboards working when a system changes. A free tool that nobody maintains costs more than a paid one that people use.
+
+## Connecting QuickBooks Online to your BI tool
+
+Many small businesses keep sales and invoices in QuickBooks Online and everything else in Excel. As of November 2026, neither [Microsoft's Power Query connector list](https://learn.microsoft.com/en-us/power-query/connectors/) nor [Google's list of Data Studio connectors](https://docs.cloud.google.com/looker/docs/studio/available-connectors) includes a QuickBooks Online connector. You still have three practical routes:
+
+- **Export and load.** Run the QuickBooks reports you need (profit and loss, sales by customer, accounts receivable aging), export them to Excel or CSV and save them in one folder. Power Query's Folder, Text/CSV and Excel connectors read that folder and refresh with one click. It's manual, but it's cheap and works in both Excel and Power BI.
+- **Third-party connector.** Several vendors sell connectors that pull QuickBooks Online data into Power BI or Data Studio on a schedule, and Data Studio accepts third-party community connectors. Before you buy, check that the vendor explicitly lists QuickBooks Online, what it costs per month and where your data passes through.
+- **Spreadsheet or database in the middle.** Load the QuickBooks data into Google Sheets or a database on a schedule, then connect Data Studio or Metabase to that.
+
+Whichever route you pick, pull only the reports you need and keep customer and product names consistent between QuickBooks and your Excel files. Test with one report before building the dashboard.
+
+## Best BI tool for a 20-person company using Excel and QuickBooks
+
+If you're on Microsoft 365, start with Power BI. Power Query reads your Excel files directly, plus the QuickBooks exports from a folder. With 20 people viewing shared reports, Power BI Pro comes to about $280 a month (20 × $14, paid yearly). If the team lives in Google Sheets and people mostly need to look at numbers, Data Studio at $0 for the self-service tier is the cheaper place to start.
+
+Either way, begin with one dashboard that joins sales from QuickBooks with the targets or costs you keep in Excel. Consider a database and Metabase only when manual exports become the bottleneck.
 
 ## What about Zoho Analytics, Tableau and others?
 
@@ -96,3 +112,13 @@ Tableau, Qlik and similar platforms are powerful and widely used in large compan
 ## The bottom line
 
 Pick the tool that connects to where your data already lives and that someone on your team can maintain. Start with one dashboard, three to five KPIs and one or two sources, then grow from there. Once it's running, see [what your small business should gain from BI and how to measure it](/en/blog/business-intelligence-benefits-small-business/). If you'd like help choosing and building the first version, ShineTechData helps small businesses define their KPIs, tidy their data and set up dashboards their team actually uses.
+
+## Frequently asked questions
+
+### Is Power BI the best BI tool for small businesses?
+
+Not for every business. Power BI is a strong choice if you already use Microsoft 365 and want shared dashboards, and Power BI Desktop is free to build with. But if your data lives in Google Sheets, Data Studio costs less, and if it lives in a database, Metabase may fit better. Choose by where your data lives and who will maintain it.
+
+### What are the most affordable BI tools for a small business?
+
+Data Studio's self-service tier is free. Power BI Desktop is free to build reports, and sharing costs $14 per user per month with Pro. Metabase's open-source edition is free if you host it yourself. Remember that licenses are usually the smallest cost; maintenance time is the bigger one.

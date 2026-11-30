@@ -1,7 +1,7 @@
 ---
-title: "Inteligencia de negocios para pymes: guía práctica para empezar"
+title: "Inteligencia de negocios para pymes (business intelligence): guía práctica"
 description: "Qué es la inteligencia de negocios, cómo saber si tu pyme la necesita, qué indicadores medir primero, qué herramientas son accesibles y cómo armar tu primer tablero paso a paso."
-seoTitle: "Inteligencia de negocios para pymes: guía práctica"
+seoTitle: "Inteligencia de negocios para pymes (business intelligence)"
 seoDescription: "Qué es la inteligencia de negocios, qué indicadores medir primero, qué herramientas cuestan poco y cómo empezar en tu pyme, paso a paso."
 sources:
   - cepalPymes
@@ -15,15 +15,15 @@ cta:
 
 Si para saber cómo va tu negocio tienes que pedirle un reporte al contador, abrir tres hojas de Excel o escribirle a alguien por WhatsApp, no estás solo. Muchas pymes toman decisiones importantes (a quién fiarle, qué comprar, cuánto cobrar) con información que llega tarde, incompleta o en versiones que no coinciden entre sí.
 
-La inteligencia de negocios, o BI por sus siglas en inglés, existe para resolver justo eso. Esta guía es para dueños y gerentes de pymes en República Dominicana y Latinoamérica que quieren empezar sin comprar nada complicado: qué es el BI, cómo saber si lo necesitas, qué indicadores medir primero, qué herramientas cuestan poco y cómo armar tu primer tablero.
+La inteligencia de negocios, o business intelligence (BI) en inglés, existe para resolver justo eso. Esta guía es para dueños y gerentes de pymes en República Dominicana y Latinoamérica que quieren empezar sin comprar nada complicado: qué es el BI, cómo saber si lo necesitas, qué indicadores medir primero, qué herramientas cuestan poco y cómo armar tu primer tablero.
 
 ## ¿Qué es la inteligencia de negocios, en palabras simples?
 
-La inteligencia de negocios es el proceso de juntar los datos de tu empresa (ventas, inventario, facturas, cobros, clientes) en un solo lugar, ordenarlos y mostrarlos en tableros (dashboards) que te dicen qué está pasando hoy, sin esperar al cierre de mes. Piensa en el tablero de un carro: no maneja por ti, pero te avisa a tiempo si te estás quedando sin gasolina.
+La inteligencia de negocios es el proceso de juntar los datos de tu empresa (ventas, inventario, facturas, cobros, clientes) en un solo lugar, ordenarlos y mostrarlos en tableros (dashboards) que te dicen qué está pasando hoy, sin esperar al cierre de mes.
 
 No es lo mismo que otras disciplinas con las que a veces se confunde. El BI describe lo que pasó y lo que está pasando; el análisis de datos profundiza en el porqué (por ejemplo, por qué cayó el margen de una línea de productos); y el machine learning y la IA predicen o automatizan. Para casi toda pyme, el primer paso útil es el BI: sin una versión confiable de tus números, todo lo demás se construye sobre arena.
 
-## Por qué importa en una pyme de la región
+## Business intelligence para pymes: por qué importa en la región
 
 Según la CEPAL, las pymes representan alrededor de 99% de las empresas de América Latina y dan empleo a cerca de 67% de los trabajadores. Aun así, las grandes empresas de la región llegan a tener una productividad hasta 33 veces mayor que la de las microempresas. Esa brecha tiene muchas causas, y medir bien tu propio negocio no las resuelve todas, pero es el punto de partida para cerrarla: lo que no ves, no lo puedes mejorar.
 
@@ -63,7 +63,7 @@ No necesitas un almacén de datos ni un equipo de ingenieros para empezar. La ma
 
 ¿Cuál elegir? La que mejor se conecte con los sistemas que ya usas y que tu equipo pueda mantener. La herramienta importa menos que tener indicadores bien definidos y datos ordenados. Comparamos las cuatro por precio, límites y mantenimiento, con un ejemplo de costo para un equipo de 10 personas, en [las mejores herramientas de BI para pymes](/es/blog/business-intelligence-tools-small-business/).
 
-## Cuánto esfuerzo implica
+## Costos de implementar BI: cuánto esfuerzo implica
 
 Con honestidad: las licencias suelen ser la parte más barata. El costo real es tiempo: definir indicadores, ordenar datos, conectar sistemas y mantener todo funcionando cuando cambia un proceso o un sistema.
 
@@ -76,8 +76,17 @@ Como referencia general, un primer tablero con una o dos fuentes en orden puede 
 - Ignorar la calidad de los datos: si el mismo cliente está escrito de cuatro formas, el tablero mostrará números bonitos y equivocados.
 - No definir los indicadores: cada persona interpreta «venta», «margen» o «cliente activo» a su manera.
 - Dejar el tablero sin dueño: alguien debe responder porque los datos se actualicen y porque se actúe con lo que muestran.
-- Saltar directo a la IA: la IA generativa y el machine learning dependen de datos confiables, y un buen tablero es el primer paso para usarlos con criterio.
 
 ## Tu siguiente paso
 
-Elige una decisión que hoy tomas a ciegas, define dos o tres indicadores para mejorarla y construye una versión mínima. Cuando eso funcione, el resto es repetir el método con otras áreas. Si prefieres acompañamiento, en ShineTechData ayudamos a las pymes a definir sus indicadores, ordenar sus datos y construir tableros que su equipo use todos los días.
+Elige una decisión que hoy tomas a ciegas, define dos o tres indicadores para mejorarla y construye una versión mínima. Cuando eso funcione, el resto es repetir el método con otras áreas. Para ideas rápidas, lee nuestros [consejos de inteligencia de negocios para pymes](/es/blog/business-intelligence-tips-small-business/). Si prefieres acompañamiento, en ShineTechData ayudamos a las pymes a definir sus indicadores, ordenar sus datos y construir tableros que su equipo use todos los días.
+
+## Preguntas frecuentes
+
+### ¿Hay que saber programar para usar business intelligence?
+
+No. Power BI, Data Studio y Excel con Power Query se usan con el ratón. Lo que más pesa es definir indicadores y ordenar datos. Saber fórmulas de Excel ayuda; programar solo hace falta en casos avanzados.
+
+### ¿Cuánto cuesta implementar business intelligence en una pyme?
+
+Las licencias suelen ser lo más barato: Power BI Desktop es gratis, Power BI Pro cuesta US$14 por usuario al mes con pago anual y Data Studio tiene un nivel de autoservicio sin costo. Lo que más cuesta es el tiempo, como vimos arriba.

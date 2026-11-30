@@ -238,5 +238,11 @@
     "publisher": "arXiv (Kholod and Mokrenko)",
     "year": 2024,
     "url": "https://arxiv.org/abs/2412.18699"
+  },
+  "powerBiRefreshData": {
+    "title": "Data refresh in Power BI",
+    "publisher": "Microsoft Learn",
+    "year": 2026,
+    "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data"
   }
 }

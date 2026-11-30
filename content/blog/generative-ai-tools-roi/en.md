@@ -13,13 +13,13 @@ cta:
   button: "Book your free consultation"
 ---
 
-Short answer: businesses see the clearest return from generative AI in three places: coding assistants, customer support assistants and back-office automation that pulls data out of documents. The general-purpose chat and writing assistants everyone has tried pay off too, but their gains are smaller, spread across many people and harder to prove.
+Which generative AI tools are businesses actually seeing ROI from? The clearest return shows up in three places: coding assistants, customer support assistants and back-office automation that pulls data out of documents. The general-purpose chat and writing assistants everyone has tried pay off too, but their gains are smaller, spread across many people and harder to prove.
 
 Returns are real for a lot of companies. Wharton's 2025 AI adoption report, Accountable Acceleration, found that three out of four leaders see positive returns on their generative AI investments. The catch is in the word "see": the companies that report returns are the ones that picked a specific task and measured it.
 
 This guide goes tool category by tool category: what the evidence says, where it's thin, and what it means for a small or mid-sized business. If you need the basics first, start with our guide on [what generative AI is and how to measure its ROI](/en/blog/generative-ai-small-business-roi/).
 
-## The pattern behind tools that pay off
+## The pattern behind the tools businesses see ROI from
 
 Before the list, the rule that explains it. Generative AI tools deliver measurable returns when four things are true:
 
