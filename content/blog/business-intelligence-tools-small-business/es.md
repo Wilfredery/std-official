@@ -38,7 +38,7 @@ Para quién: una o dos personas que arman reportes a partir de pocos archivos o 
 
 Límites: compartir sigue siendo mandar un archivo de un lado a otro. Cuando varias personas necesitan los mismos números al día, o el libro se pone lento, toca pasar a una herramienta dedicada. Te mostramos cómo configurar la actualización en [cómo hacer un dashboard en Excel que se actualice solo](/es/blog/excel-dashboard-auto-refresh-power-bi/).
 
-## Power BI
+## Power BI para pymes
 
 Qué es: la plataforma de BI de Microsoft. Armas los reportes en Power BI Desktop y los publicas en la nube para que tu equipo los vea en el navegador o en el celular.
 
@@ -68,7 +68,7 @@ Para quién: empresas cuyos datos ya están en una base de datos, por ejemplo de
 
 Límites: brilla sobre una base de datos, no sobre un montón de hojas de Excel. Instalarla tú mismo solo es gratis si tienes a alguien que mantenga el servidor actualizado y respaldado.
 
-## ¿Cuánto paga de verdad un equipo de 10 personas?
+## Herramientas de BI económicas: ¿cuánto paga de verdad un equipo de 10 personas?
 
 Este es un costo mensual aproximado para diez personas que ven tableros compartidos, con los precios de lista de arriba:
 
@@ -78,6 +78,22 @@ Este es un costo mensual aproximado para diez personas que ven tableros comparti
 - Excel con Power Query: sin licencia adicional, pero compartir significa pasar archivos de mano en mano.
 
 Las licencias suelen ser la parte más pequeña de la cuenta. El costo mayor es el tiempo para definir indicadores, limpiar los datos y mantener los tableros funcionando cuando cambia un sistema. Una herramienta gratis que nadie mantiene sale más cara que una paga que la gente usa.
+
+## Cómo conectar QuickBooks Online a tu herramienta de BI
+
+Muchas pymes llevan las ventas y las facturas en QuickBooks Online y todo lo demás en Excel. En noviembre de 2026, ni [la lista de conectores de Power Query de Microsoft](https://learn.microsoft.com/en-us/power-query/connectors/) ni [la lista de conectores de Data Studio de Google](https://docs.cloud.google.com/looker/docs/studio/available-connectors) incluyen un conector de QuickBooks Online. Aun así, tienes tres caminos prácticos:
+
+- **Exportar y cargar.** Genera los reportes de QuickBooks que necesitas (estado de resultados, ventas por cliente, antigüedad de cuentas por cobrar), expórtalos a Excel o CSV y guárdalos en una sola carpeta. Los conectores de Carpeta, Texto/CSV y Excel de Power Query leen esa carpeta y se actualizan con un clic. Es manual, pero es barato y funciona en Excel y en Power BI.
+- **Conector de un tercero.** Varios proveedores venden conectores que llevan los datos de QuickBooks Online a Power BI o a Data Studio de forma programada, y Data Studio acepta conectores comunitarios de terceros. Antes de pagar, confirma que el proveedor menciona QuickBooks Online de forma explícita, cuánto cuesta al mes y por dónde pasan tus datos.
+- **Una hoja de cálculo o una base de datos en el medio.** Carga los datos de QuickBooks en Google Sheets o en una base de datos de forma programada, y conecta Data Studio o Metabase a eso.
+
+Elijas el camino que elijas, trae solo los reportes que necesitas y mantén los nombres de clientes y productos iguales entre QuickBooks y tus archivos de Excel. Prueba con un solo reporte antes de armar el tablero.
+
+## La mejor herramienta de BI para una empresa de 20 personas con Excel y QuickBooks
+
+Si usas Microsoft 365, empieza con Power BI. Power Query lee tus archivos de Excel directamente, además de las exportaciones de QuickBooks desde una carpeta. Con 20 personas viendo reportes compartidos, Power BI Pro sale en unos US$280 al mes (20 × US$14, con pago anual). Si el equipo vive en Google Sheets y la gente sobre todo necesita mirar números, Data Studio, con US$0 en el nivel de autoservicio, es el punto de partida más barato.
+
+En ambos casos, empieza con un tablero que junte las ventas de QuickBooks con las metas o los costos que llevas en Excel. Considera una base de datos y Metabase solo cuando las exportaciones manuales se vuelvan el cuello de botella.
 
 ## ¿Y Zoho Analytics, Tableau y otras?
 
@@ -96,3 +112,13 @@ Tableau, Qlik y plataformas similares son potentes y muy usadas en empresas gran
 ## En resumen
 
 Elige la herramienta que se conecta a donde ya viven tus datos y que alguien de tu equipo pueda mantener. Empieza con un tablero, de tres a cinco indicadores y una o dos fuentes, y crece desde ahí. Cuando ya esté funcionando, revisa [qué beneficios debería darte la inteligencia de negocios y cómo medirlos](/es/blog/business-intelligence-benefits-small-business/). Si quieres ayuda para elegir y construir la primera versión, en ShineTechData ayudamos a las pymes a definir sus indicadores, ordenar sus datos y montar tableros que su equipo de verdad usa.
+
+## Preguntas frecuentes
+
+### ¿Es Power BI la mejor herramienta de BI para una pyme?
+
+No para todas. Power BI es una buena opción si ya usas Microsoft 365 y quieres tableros compartidos, y Power BI Desktop se descarga gratis para crear reportes. Pero si tus datos viven en Google Sheets, Data Studio cuesta menos, y si viven en una base de datos, Metabase puede encajar mejor. Elige según dónde viven tus datos y quién va a mantener la herramienta.
+
+### ¿Cuáles son las herramientas de BI más económicas para una pyme?
+
+El nivel de autoservicio de Data Studio es gratis. Power BI Desktop es gratis para crear reportes, y compartirlos cuesta US$14 por usuario al mes con Pro. La edición de código abierto de Metabase es gratis si la instalas en tu propio servidor. Recuerda que las licencias suelen ser el costo más pequeño; el tiempo de mantenimiento pesa más.

@@ -39,6 +39,43 @@ An AI agent pairs a language model (like the ones behind ChatGPT or Gemini) with
 
 These risks aren't theoretical. The OWASP Top 10 for LLM Applications 2025 ranks prompt injection first (LLM01) and includes "excessive agency" (LLM06): giving an AI system more functions, permissions or autonomy than it needs. And IBM's 2025 Cost of a Data Breach Report found that 97% of organizations that suffered an AI-related security incident said they lacked proper AI access controls.
 
+## Risks of AI agents accessing user data
+
+Account access is one risk. The data inside those accounts is the other. When an agent opens your inbox, drive or accounting system, it sees everything the account sees: customer names, invoices, contracts, bank details and private messages.
+
+- **Data leaves your systems.** To reason about a document, the agent usually sends its content to an AI provider. Check what the provider keeps, for how long and whether it trains on your data. Business plans usually offer stricter terms than free ones.
+- **Agents read more than they need.** An agent asked to find one invoice may open hundreds of messages. Limit it to the folders, labels or shared drives the task requires.
+- **Hidden instructions can pull data out.** A malicious email or web page can tell the agent to send what it just read to an outside address.
+- **Errors spread.** If the agent copies customer data into the wrong spreadsheet or a shared channel, you have a privacy incident, not just a typo.
+
+The fixes are the ones below: narrow permissions, a dedicated account, approval before anything leaves your systems and a log you actually review.
+
+## Personal accounts vs business accounts
+
+The personal account AI risk is easy to overlook. Many people connect an agent to their own Gmail, bank or social media because it takes two clicks. But a personal account usually has no admin controls, no audit log and no one else who can revoke access. It also tends to mix private and work data in one place.
+
+Business accounts are better suited to agents because someone can manage them:
+
+- An administrator can limit which apps are allowed to connect and what they can read.
+- Access can be removed centrally when someone leaves or something looks wrong.
+- Activity is logged, so you can see what the agent did.
+
+If you do use an agent with a personal account, keep it to low-stakes tasks, never reuse your main password for it, and don't connect banking or payment accounts. Keep work data out of personal accounts altogether.
+
+## Example: AI agents in accounts payable
+
+Accounts payable looks like a perfect job for an agent: read invoices from an inbox, match them to purchase orders, enter them in the accounting system and schedule payment. It's also where a mistake costs real money. A fake invoice with hidden instructions, or a changed bank account number, can reach a payment if nobody checks.
+
+A safer setup:
+
+1. **Read-only first.** The agent reads invoices and drafts the entry. A person reviews and posts it.
+2. **Separate service account.** The agent has its own login in the accounting system, with no permission to approve or release payments.
+3. **Approval thresholds.** Any payment above a set amount, to a new vendor or to a changed bank account always needs a person, ideally a different one than who entered the invoice.
+4. **Allowlist of vendors.** The agent can only prepare payments to vendors already on your approved list.
+5. **Log and weekly review.** Compare what the agent prepared with what was paid.
+
+Start with matching and data entry. Let people keep the approval button.
+
 ## How to give an agent access without losing control
 
 1. Start read-only: let the agent read and propose while a person executes. Expand permissions only after it has proven itself.
@@ -53,3 +90,17 @@ These risks aren't theoretical. The OWASP Top 10 for LLM Applications 2025 ranks
 The best first jobs for an agent are repetitive, low-risk and easy to check: sorting email, drafting replies, reconciling reports or moving form data into a spreadsheet. Leave payments and sensitive data for later, once you have clear rules and a track record to back them up.
 
 If your company doesn't have an AI use policy yet, start there: decide what data AI tools may touch and who approves each one. A well-configured agent doesn't replace those rules; it depends on them.
+
+## Frequently asked questions
+
+### Can an AI agent log in to my accounts?
+
+Yes, if you give it a way in: a saved login, an authorized connection (such as "Sign in with Google") or access to your browser session. Prefer a connection with limited permissions or a dedicated account for the agent over sharing your own password, and make sure you can revoke it quickly.
+
+### Can an AI agent fill out forms for me?
+
+Yes. Filling forms is one of the most common agent tasks, from supplier onboarding to web forms. The risk is in what it submits. Have it prepare the form and let a person review and send anything that commits money, signs something or shares sensitive data.
+
+### Can an AI agent create accounts for me?
+
+Technically it can try, but it's a bad idea to let it. Many services forbid automated sign-ups, use CAPTCHAs to block them and require you to accept terms in your name. Create the account yourself, then give the agent limited access to it.

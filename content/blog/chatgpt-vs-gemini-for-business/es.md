@@ -65,3 +65,17 @@ El mayor riesgo casi nunca es la herramienta que eliges. Es que los empleados pe
 5. **Elige uno, escribe una política corta y capacita al equipo.** Pagar dos herramientas de IA que hacen lo mismo es un gasto común y fácil de evitar.
 
 La IA correcta para tu empresa es la que tu equipo realmente usa, con cuentas de la empresa, en tareas que puedes medir.
+
+## Preguntas frecuentes
+
+### ¿Qué es mejor, ChatGPT o Gemini?
+
+Ninguno gana siempre. Los dos sirven bien para el trabajo diario de una empresa. Gemini es mejor si tu equipo vive en Gmail, Drive y Docs, porque funciona dentro de esas herramientas. ChatGPT Business es mejor si tu trabajo está repartido entre Microsoft 365, Slack y otras herramientas. Prueba los dos con tres tareas reales antes de pagar.
+
+### ¿Cuál es más fiable, ChatGPT o Gemini?
+
+Los dos pueden afirmar cosas equivocadas con mucha seguridad, así que ninguno es lo bastante fiable como para saltarse la revisión de una persona. La fiabilidad también cambia según la tarea y la versión del modelo. En tu prueba, cuenta cuántas veces cada uno necesita corrección en tus propias tareas, y haz que una persona revise cifras, nombres y todo lo legal o financiero antes de enviarlo.
+
+### ¿Cuáles son los precios de ChatGPT y Gemini para empresas?
+
+ChatGPT Business cuesta $20 por usuario al mes con pago anual, o $25 con pago mensual. Gemini viene incluido en los planes de Google Workspace: Business Starter cuesta $7, Standard $14 y Plus $22 por usuario al mes, con compromiso anual. Mira la comparación de precios de arriba para ver qué incluye cada plan.

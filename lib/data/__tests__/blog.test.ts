@@ -107,13 +107,13 @@ describe("blog citations", () => {
     },
   );
 
-  it("existing posts were refreshed on 2026-11-16", () => {
+  it("existing posts were refreshed on 2026-11-30", () => {
     for (const slug of [
       "ai-governance-data-policy",
       "ai-agents-account-access-risks",
       "generative-ai-small-business-roi",
     ]) {
-      expect(getPostBySlug(slug)?.updatedAt).toBe("2026-11-16");
+      expect(getPostBySlug(slug)?.updatedAt).toBe("2026-11-30");
     }
   });
 });

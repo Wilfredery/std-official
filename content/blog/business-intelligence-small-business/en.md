@@ -15,15 +15,15 @@ cta:
 
 If you run your business out of QuickBooks, a few spreadsheets and your own memory, you're in good company. Many small businesses make big calls (who to extend credit to, what to reorder, whether to hire) using numbers that arrive late, arrive incomplete, or disagree with each other.
 
-Business intelligence (BI) exists to fix exactly that. This guide is for owners and managers of U.S. small businesses who want to start without buying anything complicated: what BI is, how to tell whether you need it, which KPIs to track first, which tools are affordable and how to get a first dashboard running.
+Small business intelligence, or business intelligence (BI) at small-business scale, exists to fix exactly that. This guide is for owners and managers of U.S. small businesses who want to start without buying anything complicated: what BI is, how to tell whether you need it, which KPIs to track first, which tools are affordable and how to get a first dashboard running.
 
 ## What is business intelligence, in plain language?
 
-Business intelligence means pulling your company's data (sales, inventory, invoices, payments, customers) into one place, cleaning it up and showing it on dashboards that tell you what's happening now, not after month-end close. Think of the dashboard in your car: it doesn't drive for you, but it warns you before you run out of gas.
+Business intelligence means pulling your company's data (sales, inventory, invoices, payments, customers) into one place, cleaning it up and showing it on dashboards that tell you what's happening now, not after month-end close.
 
 It isn't the same as the disciplines it's often mixed up with. BI describes what happened and what's happening; data analysis digs into why (for example, why the margin on one product line dropped); and machine learning and AI predict or automate. For almost every small business, BI is the useful first step: without a reliable version of your numbers, everything else is built on sand.
 
-## Why it matters at small-business scale
+## Why small business intelligence matters
 
 Small businesses are most of the U.S. economy. The SBA Office of Advocacy's 2026 FAQ counts 36,207,130 small businesses in the country and reports that they employ 62.3 million people, or 45.9 percent of private-sector workers. Most of those owners don't have a data team. You don't need one to do better: you need a few well-defined numbers, in one place, that you trust.
 
@@ -57,6 +57,10 @@ Every KPI needs a written definition. Does "revenue" include sales tax? Is it ne
 5. Build a first one-page dashboard with those KPIs, connected to one or two sources. A little that you trust beats a lot that you doubt.
 6. Set a routine: 30 minutes a week with your team looking at the dashboard and deciding something specific. If nobody looks at it, it isn't working. After a month or two, add KPIs or sources.
 
+## Example: applying BI in a small sales company
+
+Say you run a 12-person company that sells building supplies to contractors. Start with three questions: which reps are below target, which customers stopped ordering and which invoices are more than 30 days late. Pull orders from your sales system and invoices from QuickBooks into one dashboard with four KPIs: sales by rep, sales by customer, average order value and overdue receivables. Review it every Monday for 30 minutes. That's BI in a small sales company: few numbers, one source of truth and a weekly habit.
+
 ## Affordable tools to start with
 
 You don't need a data warehouse or an engineering team to begin. Most small businesses start with one of four tools: Excel with Power Query, Power BI, Data Studio from Google or Metabase. Several have a free tier: Power BI Desktop is a free download, and Microsoft's pricing page lists Power BI Pro, needed to share reports in the cloud, at $14 per user per month billed yearly (checked November 2026). Google says the self-service tier of Data Studio is available at no cost.
@@ -76,8 +80,17 @@ As a general rule of thumb, a first dashboard built on one or two clean sources 
 - Ignoring data quality: if the same customer is spelled four different ways, the dashboard will show nice-looking, wrong numbers.
 - Not defining the KPIs: everyone reads "revenue," "margin" or "active customer" their own way.
 - Leaving the dashboard without an owner: someone must be accountable for keeping the data fresh and for acting on what it shows.
-- Jumping straight to AI: generative AI and machine learning depend on reliable data, and a good dashboard is the first step toward using them with good judgment.
 
 ## Your next step
 
-Pick one decision you make blind today, define two or three KPIs to improve it and build a minimal version. Once that works, the rest is repeating the method in other areas. If you'd rather have a guide, ShineTechData helps small businesses define their KPIs, tidy their data and build dashboards their team uses every day.
+Pick one decision you make blind today, define two or three KPIs to improve it and build a minimal version. Once that works, the rest is repeating the method in other areas. For quick wins, read our [business intelligence tips for small business](/en/blog/business-intelligence-tips-small-business/). If you'd rather have a guide, ShineTechData helps small businesses define their KPIs, tidy their data and build dashboards their team uses every day.
+
+## Frequently asked questions
+
+### Does a small business need a BI dashboard?
+
+Not always. If one person tracks a few numbers in a single spreadsheet and they stay accurate, a spreadsheet is enough. A dashboard starts to pay off when several people need the same numbers, the data lives in two or more systems or the monthly report takes days to build.
+
+### How do I apply BI in a small sales company?
+
+Follow the six steps above and start with sales by rep, sales by customer and overdue invoices, as in the example.

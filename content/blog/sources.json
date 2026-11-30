@@ -202,5 +202,11 @@
     "publisher": "U.S. Bureau of Labor Statistics",
     "year": 2026,
     "url": "https://www.bls.gov/ooh/personal-care-and-service/barbers-hairstylists-and-cosmetologists.htm"
+  },
+  "powerBiRefreshData": {
+    "title": "Data refresh in Power BI",
+    "publisher": "Microsoft Learn",
+    "year": 2026,
+    "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data"
   }
 }
