@@ -226,5 +226,17 @@
     "publisher": "U.S. Bureau of Labor Statistics (The Economics Daily)",
     "year": 2024,
     "url": "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm"
+  },
+  "ncaSpecialty2026": {
+    "title": "Specialty Coffee Consumption Remains at Record High",
+    "publisher": "National Coffee Association (2026 National Coffee Data Trends)",
+    "year": 2026,
+    "url": "https://www.ncausa.org/Newsroom/Specialty-Coffee-Consumption-Remains-at-Record-High"
+  },
+  "kholodMba2024": {
+    "title": "Market Basket Analysis Using Rule-Based Algorithms and Data Mining Techniques",
+    "publisher": "arXiv (Kholod and Mokrenko)",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2412.18699"
   }
 }
