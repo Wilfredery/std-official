@@ -1,0 +1,8 @@
+pandas>=2.2
+openpyxl>=3.1
+jupyter
+nbformat
+# Opcionales (notas 1, 18 y 19)
+# xlrd            # .xls antiguos
+# python-calamine # lectura rápida de Excel
+# pyarrow         # guardar en Parquet

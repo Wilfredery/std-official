@@ -244,5 +244,23 @@
     "publisher": "Microsoft Learn",
     "year": 2026,
     "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-data"
+  },
+  "pandasReadExcel": {
+    "title": "pandas.read_excel",
+    "publisher": "pandas (NumFOCUS)",
+    "year": 2026,
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_excel.html"
+  },
+  "excelDateSystems": {
+    "title": "Date systems in Excel",
+    "publisher": "Microsoft Support",
+    "year": 2026,
+    "url": "https://support.microsoft.com/en-us/office/date-systems-in-excel-e7fe7167-48a9-4b96-bb53-5612a800b487"
+  },
+  "colabFaq": {
+    "title": "Colaboratory: Frequently Asked Questions",
+    "publisher": "Google Research",
+    "year": 2026,
+    "url": "https://research.google.com/colaboratory/faq.html"
   }
 }
