@@ -6,6 +6,7 @@ seoDescription: "Arma un dashboard en Excel que se actualiza solo con tablas, Po
 sources:
   - excelRefresh
   - powerBiPricing
+  - powerBiRefreshData
 cta:
   title: "¿Cansado de armar el mismo reporte cada semana?"
   text: "Conectamos tus datos, construimos un tablero que se actualiza solo y te ayudamos a decidir si Excel te alcanza o ya es hora de Power BI."
@@ -55,6 +56,18 @@ Dos detalles que conviene saber: estas opciones funcionan en Excel de escritorio
 - **La gente lo quiere ver en el celular.**
 
 Si te identificas con dos o más, Excel ya cumplió su trabajo.
+
+## ¿Power BI se actualiza automáticamente desde Excel?
+
+Sí, pero cómo se actualiza depende de dónde esté guardado el archivo de Excel. Esta es la parte que más sorprende.
+
+- **Archivo en OneDrive para trabajo o escuela o en SharePoint Online:** Power BI revisa el archivo más o menos cada hora y toma los cambios que guardaste. No hay que instalar nada. Es la forma más simple de que Power BI se actualice solo desde Excel.
+- **Archivo en una computadora local o en una unidad compartida:** el servicio de Power BI no puede llegar a él por su cuenta. Necesitas una puerta de enlace de datos local (on-premises data gateway), un programa pequeño que se instala en una computadora que se mantiene encendida, para que el servicio lea el archivo y ejecute la actualización programada.
+- **Los datos detrás del archivo tienen que estar al día.** Si el libro trae datos de un CSV o de una base de datos, Power BI se actualiza desde esa fuente según su programación, pero no actualiza por ti los datos dentro de tu libro.
+
+La actualización programada también tiene límites según la licencia. Los modelos en capacidad compartida, que es lo que usa Power BI Pro, tienen hasta 8 actualizaciones programadas al día. Premium por usuario y las capacidades Premium llegan hasta 48 al día. Si el reporte debe estar fresco cada hora de la jornada, revisa en qué plan estás.
+
+Para configurarlo: publica el reporte desde Power BI Desktop, abre la configuración del modelo semántico en el servicio de Power BI, elige la conexión de puerta de enlace si el archivo es local y activa **Configurar una programación de actualización**.
 
 ## Qué agrega Power BI y cuánto cuesta
 

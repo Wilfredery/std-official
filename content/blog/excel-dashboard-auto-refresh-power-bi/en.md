@@ -6,6 +6,7 @@ seoDescription: "Set up an Excel dashboard that refreshes on its own with tables
 sources:
   - excelRefresh
   - powerBiPricing
+  - powerBiRefreshData
 cta:
   title: "Tired of rebuilding the same report every week?"
   text: "We connect your data, build a dashboard that updates on its own and help you decide whether Excel is enough or it's time for Power BI."
@@ -55,6 +56,18 @@ Two details worth knowing: these refresh options run in the Excel desktop app wh
 - **People want it on their phone.**
 
 If two or more of these sound familiar, Excel has done its job.
+
+## Does Power BI update automatically from Excel?
+
+Yes, but how it updates depends on where the Excel file lives. This is the part that surprises most people.
+
+- **File in OneDrive for work or school or SharePoint Online:** Power BI checks the file about every hour and picks up the changes you saved. Nothing to install. This is the simplest way to get Power BI to update automatically from Excel.
+- **File on a local computer or a shared drive:** the Power BI service can't reach it on its own. You need an on-premises data gateway, a small program installed on a computer that stays on, so the service can read the file and run a scheduled refresh.
+- **The data behind the file still has to be current.** If the workbook pulls from a CSV or a database, Power BI refreshes from that source on its schedule, but it doesn't refresh the data inside your workbook for you.
+
+Scheduled refresh also has limits by license. Models on shared capacity, which is what Power BI Pro uses, get up to 8 scheduled refreshes a day. Premium Per User and Premium capacities get up to 48 a day. If the report must be fresh every hour of the workday, check which plan you are on.
+
+To set it up: publish the report from Power BI Desktop, open the semantic model settings in the Power BI service, choose the gateway connection if the file is local, and turn on **Configure a refresh schedule**.
 
 ## What Power BI adds, and what it costs
 

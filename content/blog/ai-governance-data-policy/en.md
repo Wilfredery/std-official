@@ -38,10 +38,21 @@ Ignoring these risks has a measurable cost. IBM's 2025 Cost of a Data Breach Rep
 4. Require human review: anything AI produces that goes to a customer, a bank or a regulator gets checked by a person. Agents get read-only access until proven safe.
 5. Train and repeat: a one-hour session on AI dos and don'ts beats a document no one reads. Review the policy every six months.
 
+## AI governance platforms: what they do and when you need one
+
+"AI governance platform" isn't one product. It's a label for software that helps you enforce your AI policy, and it usually falls into four categories:
+
+- **Discovery and inventory:** finds which AI tools and browser extensions people actually use, including unapproved ones (shadow AI).
+- **Data controls:** warns or blocks when sensitive data, like a customer list or an SSN, is pasted into an AI tool. It works like data loss prevention.
+- **Access and logging:** manages who can use which tool and keeps a record of prompts, files and agent actions.
+- **Risk and compliance workflows:** records each AI use case, who approved it, its risks and when it was last reviewed.
+
+Most small businesses don't need to buy one on day one. Start with the policy, an inventory spreadsheet and business plans of the AI tools you already use, which let you manage accounts. Look at a platform when many teams use AI, you handle regulated data or customers ask you for proof of controls. Before you buy, ask for a demo with your own tools and ask what data the platform itself can see.
+
 ## What about regulations?
 
 The U.S. has no single federal AI law, but existing rules still apply to the data you feed AI: HIPAA for health information, state privacy laws such as California's CCPA, and sector rules in finance. If you sell to Europe, the GDPR and the EU AI Act may apply as well. A policy doesn't replace legal advice, but it gets your house in order before anyone asks.
 
 ## Start with your data, not the tool
 
-The companies getting real value from AI aren't the ones with the most tools. They're the ones that know what data they have, where it lives and who can see it. That's what a data audit delivers: the groundwork that turns AI into an advantage instead of a liability.
+The companies getting real value from AI aren't the ones with the most tools. They're the ones that know what data they have, where it lives and who can see it. That is [data governance](/en/blog/data-governance-small-business/), and it's the base AI governance sits on. That's what a data audit delivers: the groundwork that turns AI into an advantage instead of a liability.
