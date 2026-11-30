@@ -214,5 +214,17 @@
     "publisher": "U.S. Bureau of Labor Statistics",
     "year": 2026,
     "url": "https://www.bls.gov/ooh/personal-care-and-service/barbers-hairstylists-and-cosmetologists.htm"
+  },
+  "blsBakers2026": {
+    "title": "Bakers (Occupational Outlook Handbook)",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "year": 2026,
+    "url": "https://www.bls.gov/ooh/production/bakers.htm"
+  },
+  "blsSurvival2024": {
+    "title": "34.7 percent of business establishments born in 2013 were still operating in 2023",
+    "publisher": "U.S. Bureau of Labor Statistics (The Economics Daily)",
+    "year": 2024,
+    "url": "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm"
   }
 }
