@@ -128,7 +128,7 @@ For the 255 lost clients, the salon sends a single low-cost campaign, like an em
 
 ## What's next in the series
 
-RFM analysis is a snapshot of your customers today. The next step is to watch the movie: cohort analysis groups customers by the month they arrived and shows how many are still coming back one, three and six months later. It will be the next post in this series on business intelligence for small businesses.
+RFM analysis is a snapshot of your customers today. The next step is to watch the movie: [cohort analysis](/en/blog/cohort-analysis-small-business/) groups customers by the month they arrived and shows how many are still coming back one, three and six months later. It's the third post in this series on business intelligence for small businesses.
 
 If your customer data isn't in one place yet, start with our [business intelligence guide for small businesses](/en/blog/business-intelligence-small-business/).
 
