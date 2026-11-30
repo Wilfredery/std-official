@@ -128,7 +128,7 @@ Para los 255 clientes perdidos, el salón envía una sola campaña de bajo costo
 
 ## Qué viene en la serie
 
-El análisis RFM es una foto de tus clientes hoy. El siguiente paso es ver la película: el análisis de cohortes agrupa a los clientes según el mes en que llegaron y muestra cuántos siguen viniendo uno, tres y seis meses después. Será el próximo artículo de esta serie sobre inteligencia de negocios para pequeñas empresas.
+El análisis RFM es una foto de tus clientes hoy. El siguiente paso es ver la película: el [análisis de cohortes](/es/blog/cohort-analysis-small-business/) agrupa a los clientes según el mes en que llegaron y muestra cuántos siguen viniendo uno, tres y seis meses después. Es el tercer artículo de esta serie sobre inteligencia de negocios para pequeñas empresas.
 
 Si todavía no tienes tus datos de clientes en un solo lugar, empieza por nuestra [guía de inteligencia de negocios para pymes](/es/blog/business-intelligence-small-business/).
 
