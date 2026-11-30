@@ -141,7 +141,7 @@ El RFM es una foto de hoy: ordena a tus clientes por qué tan reciente, frecuent
 
 ## Qué viene en la serie
 
-El análisis de cohortes te dice cuántos clientes se quedan. El siguiente artículo de la serie pasa al otro lado de la cuenta: el análisis de punto de equilibrio, para saber cuánto necesitas vender cada mes para no perder dinero y qué pasa con esa cifra cuando cambian tus costos.
+El análisis de cohortes te dice cuántos clientes se quedan. El siguiente artículo de la serie pasa al otro lado de la cuenta: el [análisis de punto de equilibrio](/es/blog/break-even-analysis-small-business/), para saber cuánto necesitas vender cada mes para no perder dinero y qué pasa con esa cifra cuando cambian tus costos.
 
 Si tus datos de clientes y pagos todavía no están en un solo lugar, empieza por nuestra [guía de inteligencia de negocios para pymes](/es/blog/business-intelligence-small-business/).
 

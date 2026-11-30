@@ -141,7 +141,7 @@ RFM is a snapshot of today: it ranks your customers by how recent, frequent and 
 
 ## What's next in the series
 
-Cohort analysis tells you how many customers stay. The next post in the series moves to the other side of the ledger: break-even analysis, to find out how much you need to sell each month to stop losing money and what happens to that number when your costs change.
+Cohort analysis tells you how many customers stay. The next post in the series moves to the other side of the ledger: [break-even analysis](/en/blog/break-even-analysis-small-business/), to find out how much you need to sell each month to stop losing money and what happens to that number when your costs change.
 
 If your customer and payment data isn't in one place yet, start with our [business intelligence guide for small businesses](/en/blog/business-intelligence-small-business/).
 

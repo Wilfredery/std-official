@@ -15,7 +15,7 @@ cta:
 
 Almost every business owner knows how much they sold yesterday. Far fewer know how much they *had to* sell to avoid losing money. Without that number, a good day and a bad day look too alike: you can't tell whether a full register covers the rent, the loan and the payroll.
 
-Break-even analysis answers that question. It's the fourth post in our series on business intelligence analyses for small businesses. In the [first one, Pareto analysis](/en/blog/pareto-analysis-small-business/), we ranked products. In the [second, RFM analysis](/en/blog/rfm-analysis-small-business/), we ranked customers. Now we look at the money: how much you have to sell before you start to profit.
+Break-even analysis answers that question. It's the fourth post in our series on business intelligence analyses for small businesses. In the [first one, Pareto analysis](/en/blog/pareto-analysis-small-business/), we ranked products. In the [second, RFM analysis](/en/blog/rfm-analysis-small-business/), we ranked customers. In the [third, cohort analysis](/en/blog/cohort-analysis-small-business/), we measured how many of them stay. Now we look at the money: how much you have to sell before you start to profit.
 
 We apply it to a business you'll find in any American neighborhood: a bakery with a coffee counter.
 

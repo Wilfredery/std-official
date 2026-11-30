@@ -15,7 +15,7 @@ cta:
 
 Casi todos los dueños de negocio saben cuánto vendieron ayer. Muchos menos saben cuánto *tenían que* vender para no perder dinero. Sin ese número, un buen día y un mal día se parecen demasiado: no sabes si la caja llena alcanza para pagar la renta, el préstamo y los sueldos.
 
-El análisis de punto de equilibrio responde esa pregunta. Es el cuarto de nuestra serie de análisis de inteligencia de negocios para pequeñas empresas. En el [primero, el análisis de Pareto](/es/blog/pareto-analysis-small-business/), ordenamos los productos. En el [segundo, el análisis RFM](/es/blog/rfm-analysis-small-business/), ordenamos a los clientes. Ahora ordenamos el dinero: cuánto hay que vender para empezar a ganar.
+El análisis de punto de equilibrio responde esa pregunta. Es el cuarto de nuestra serie de análisis de inteligencia de negocios para pequeñas empresas. En el [primero, el análisis de Pareto](/es/blog/pareto-analysis-small-business/), ordenamos los productos. En el [segundo, el análisis RFM](/es/blog/rfm-analysis-small-business/), ordenamos a los clientes. En el [tercero, el análisis de cohortes](/es/blog/cohort-analysis-small-business/), medimos cuántos se quedan. Ahora ordenamos el dinero: cuánto hay que vender para empezar a ganar.
 
 Lo aplicamos a un negocio que hay en cualquier barrio de Estados Unidos: una panadería con mostrador de café.
 
