@@ -155,7 +155,7 @@ Yes, with simple formulas: `SUM`, `SUMPRODUCT` and `ROUNDUP`. They work the same
 
 ## What's next in the series
 
-Break-even analysis looks at the numbers of the whole business. The next post goes down to the ticket: market basket analysis shows which products are bought together and which ones are worth placing side by side. It will be the last post in this series on business intelligence for small businesses.
+Break-even analysis looks at the numbers of the whole business. The next post goes down to the ticket: [market basket analysis](/en/blog/market-basket-analysis-small-business/) shows which products are bought together and which ones are worth placing side by side. It's the last post in this series on business intelligence for small businesses.
 
 If your costs and sales aren't in one place yet, start with our [business intelligence guide for small businesses](/en/blog/business-intelligence-small-business/).
 

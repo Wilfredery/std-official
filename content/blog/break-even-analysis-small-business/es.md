@@ -155,7 +155,7 @@ Sí, con fórmulas simples: `SUMA`, `SUMAPRODUCTO` y `REDONDEAR.MAS`. En Google 
 
 ## Qué viene en la serie
 
-El punto de equilibrio mira los números del negocio entero. El siguiente artículo baja al ticket: el análisis de canasta de mercado muestra qué productos se compran juntos y cuáles conviene poner uno al lado del otro. Será el último de esta serie sobre inteligencia de negocios para pequeñas empresas.
+El punto de equilibrio mira los números del negocio entero. El siguiente artículo baja al ticket: el [análisis de canasta de mercado](/es/blog/market-basket-analysis-small-business/) muestra qué productos se compran juntos y cuáles conviene poner uno al lado del otro. Es el último de esta serie sobre inteligencia de negocios para pequeñas empresas.
 
 Si todavía no tienes tus costos y ventas en un solo lugar, empieza por nuestra [guía de inteligencia de negocios para pymes](/es/blog/business-intelligence-small-business/).
 

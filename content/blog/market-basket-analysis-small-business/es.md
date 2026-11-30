@@ -154,8 +154,8 @@ Puedes hacerlo en Excel o Google Sheets con una tabla dinámica y `CONTAR.SI.CON
 
 - **[Análisis de Pareto](/es/blog/pareto-analysis-small-business/):** para saber qué pocos productos sostienen tus ventas. Úsalo primero, para decidir dónde mirar.
 - **[Análisis RFM](/es/blog/rfm-analysis-small-business/):** para saber qué clientes cuidar, cuáles recuperar y cuáles dejar ir.
-- **Análisis de cohortes:** para ver si los clientes que llegaron en un mes siguen volviendo después.
-- **Punto de equilibrio:** para saber cuánto necesitas vender para cubrir tus costos, antes de cambiar precios o abrir algo nuevo.
+- **[Análisis de cohortes](/es/blog/cohort-analysis-small-business/):** para ver si los clientes que llegaron en un mes siguen volviendo después.
+- **[Punto de equilibrio](/es/blog/break-even-analysis-small-business/):** para saber cuánto necesitas vender para cubrir tus costos, antes de cambiar precios o abrir algo nuevo.
 - **Análisis de canasta de mercado:** para saber qué se compra junto, antes de armar combos o mover productos en el local.
 
 Si todavía no tienes tus datos en un solo lugar, empieza por nuestra [guía de inteligencia de negocios para pymes](/es/blog/business-intelligence-small-business/).

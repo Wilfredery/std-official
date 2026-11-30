@@ -154,8 +154,8 @@ You can do it in Excel or Google Sheets with a pivot table and `COUNTIFS`, as in
 
 - **[Pareto analysis](/en/blog/pareto-analysis-small-business/):** to see which few products carry your sales. Use it first, to decide where to look.
 - **[RFM analysis](/en/blog/rfm-analysis-small-business/):** to see which customers to keep, win back or let go.
-- **Cohort analysis:** to see whether the customers who arrived in a given month keep coming back later.
-- **Break-even analysis:** to find out how much you need to sell to cover your costs, before changing prices or opening something new.
+- **[Cohort analysis](/en/blog/cohort-analysis-small-business/):** to see whether the customers who arrived in a given month keep coming back later.
+- **[Break-even analysis](/en/blog/break-even-analysis-small-business/):** to find out how much you need to sell to cover your costs, before changing prices or opening something new.
 - **Market basket analysis:** to find out what's bought together, before building bundles or moving products around the shop.
 
 If your data isn't in one place yet, start with our [business intelligence guide for small businesses](/en/blog/business-intelligence-small-business/).
