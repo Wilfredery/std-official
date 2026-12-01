@@ -246,7 +246,12 @@ export function parseBlogPostContent(
     title: requireString(data.cta, "title", `${file} cta`),
     text: requireString(data.cta, "text", `${file} cta`),
     button: requireString(data.cta, "button", `${file} cta`),
+    href: optionalString(data.cta, "href", `${file} cta`),
   };
+  // Locale-agnostic internal path like `/free-dashboard/`; the button goes to /contact/ without it.
+  if (cta.href !== undefined && !/^\/[a-z0-9\-\/]*\/$/.test(cta.href)) {
+    throw new BlogContentError(file, `cta href "${cta.href}" must be an internal path with a trailing slash, like /free-dashboard/`);
+  }
 
   const body = content.trim();
   if (body === "") throw new BlogContentError(file, "body is empty");

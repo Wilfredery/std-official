@@ -116,8 +116,8 @@ describe("MobileMenu", () => {
 
     it("renders CTA link with correct text", () => {
       renderOpenMenu();
-      // "Free Consultation" from en.json nav.cta
-      expect(screen.getByText("Free Consultation")).toBeInTheDocument();
+      // "Free Dashboard" from en.json nav.cta
+      expect(screen.getByText("Free Dashboard")).toBeInTheDocument();
     });
 
     it("closes menu when a navigation link is clicked", () => {
@@ -133,7 +133,7 @@ describe("MobileMenu", () => {
     it("closes menu when CTA link is clicked", () => {
       renderOpenMenu();
 
-      const ctaLink = screen.getByText("Free Consultation");
+      const ctaLink = screen.getByText("Free Dashboard");
       fireEvent.click(ctaLink);
 
       expect(mockOnOpenChange).toHaveBeenCalledWith(false);

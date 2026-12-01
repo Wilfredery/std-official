@@ -72,11 +72,11 @@ export function MobileMenu({
 
         <div className="mt-4 px-2">
           <Link
-            href="/contact"
+            href="/free-dashboard/"
             prefetch={false}
             onClick={() => onOpenChange(false)}
-            className="block text-center text-sm font-semibold bg-primary text-primary-foreground px-4
-            py-3 rounded-full hover:bg-primary/90 transition-colors"
+            className="block text-center text-sm font-semibold text-white px-4 py-3 rounded-full
+            bg-linear-to-r from-primary to-accent hover:brightness-110 transition-all"
           >
             {t("cta")}
           </Link>

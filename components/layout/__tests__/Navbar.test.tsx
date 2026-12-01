@@ -83,9 +83,9 @@ describe("Navbar", () => {
     expect(screen.getByText("contact")).toBeInTheDocument();
   });
 
-  it("renders the CTA button", () => {
+  it("renders the CTA button pointing at the free dashboard", () => {
     render(<Navbar />);
-    expect(screen.getByText("cta")).toBeInTheDocument();
+    expect(screen.getByText("cta").closest("a")).toHaveAttribute("href", "/free-dashboard/");
   });
 
   // ---- Active link detection ----

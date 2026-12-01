@@ -8,9 +8,10 @@ sources:
   - powerBiPricing
   - dataStudio
 cta:
-  title: "¿Quieres que tu tablero se pague solo?"
-  text: "Definimos contigo los indicadores que mueven tu caja, conectamos tus datos y medimos el resultado en los primeros 90 días."
-  button: "Agenda tu consultoría gratis"
+  title: "¿Quieres ver los beneficios con tus propios números?"
+  text: "Envíanos tu Excel y te devolvemos gratis un dashboard descriptivo de tu negocio, en 3 días hábiles. Sin tarjeta y sin compromiso."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Ya sabes qué es la inteligencia de negocios y, si leíste nuestra [comparativa de herramientas de BI para pymes](/es/blog/business-intelligence-tools-small-business/), quizá ya elegiste entre Excel, Power BI, Data Studio y Metabase. Falta la pregunta que de verdad le importa al dueño de una pyme: ¿qué gano con esto y cómo sé si está funcionando?

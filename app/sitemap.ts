@@ -73,6 +73,8 @@ function buildEntry(
 interface StaticRoute {
   path: string;
   type: PageType;
+  /** Own last edit, when the page changes apart from the rest of the site. */
+  lastmod?: string;
 }
 
 function generateStaticEntries(lastmod: string): MetadataRoute.Sitemap {
@@ -84,6 +86,7 @@ function generateStaticEntries(lastmod: string): MetadataRoute.Sitemap {
     { path: "/blog/", type: "blog" },
     { path: "/about/", type: "about" },
     { path: "/contact/", type: "contact" },
+    { path: "/free-dashboard/", type: "landing", lastmod: "2026-12-01" },
     { path: "/terms/", type: "legal" },
     { path: "/privacy/", type: "legal" },
   ];
@@ -91,7 +94,7 @@ function generateStaticEntries(lastmod: string): MetadataRoute.Sitemap {
   for (const route of routes) {
     for (const locale of locales) {
       const url = buildLocaleUrl(locale, route.path);
-      entries.push(buildEntry(url, languageAlternates(route.path), route.type, lastmod));
+      entries.push(buildEntry(url, languageAlternates(route.path), route.type, route.lastmod ?? lastmod));
     }
   }
 

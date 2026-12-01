@@ -8,9 +8,10 @@ sources:
   - hfaConsumer2026
   - hfaBenchmarking2025
 cta:
-  title: "Do you know how many of your new customers are still with you after six months?"
-  text: "We take your payments or sales, build your cohort analysis and show you in which month your customers leave."
-  button: "Book your free consultation"
+  title: "Want to see, month by month, how many customers stay?"
+  text: "Send us your payments or sales by customer and we'll send back a free descriptive dashboard of your new and returning customers within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 A business can sell more every month and still be losing customers. When lots of new ones come in, sales go up and the problem stays hidden. You see it when you stop bringing in new people and find that the ones who joined six months ago are gone.

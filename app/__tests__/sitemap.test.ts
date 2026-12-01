@@ -22,7 +22,7 @@ describe("sitemap.ts", () => {
     // 6 service slugs × 2 locales = 12
     // N blog posts × 2 locales
     // M single-locale landings × 1 locale
-    expect(entries).toHaveLength(26 + blogPosts.length * 2 + landings.length);
+    expect(entries).toHaveLength(28 + blogPosts.length * 2 + landings.length);
   });
 
   it("every URL ends with a trailing slash (REQ-2.3)", () => {
@@ -134,7 +134,7 @@ describe("sitemap.ts", () => {
     const entries = sitemap();
 
     const pageEntries = entries.filter(
-      (e) => !/\/blog\/[^/]+\/$/.test(e.url) && !isLanding(e.url),
+      (e) => !/\/blog\/[^/]+\/$/.test(e.url) && !isLanding(e.url) && !e.url.endsWith("/free-dashboard/"),
     );
     expect(pageEntries.length).toBe(26);
     for (const entry of pageEntries) {
@@ -179,6 +179,7 @@ describe("sitemap.ts", () => {
       "/contact/",
       "/terms/",
       "/privacy/",
+      "/free-dashboard/",
     ];
     for (const suffix of staticRouteSuffixes) {
       const matching = entries.filter((e) => e.url.endsWith(suffix));

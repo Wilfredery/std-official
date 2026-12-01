@@ -8,9 +8,10 @@ sources:
   - hfaConsumer2026
   - hfaBenchmarking2025
 cta:
-  title: "¿Sabes cuántos de tus clientes nuevos siguen contigo a los seis meses?"
-  text: "Tomamos tus pagos o ventas, armamos tu análisis de cohortes y te mostramos en qué mes se te van los clientes."
-  button: "Agenda tu consultoría gratis"
+  title: "¿Quieres ver mes a mes cuántos clientes se quedan?"
+  text: "Envíanos tus pagos o ventas por cliente y te devolvemos gratis un dashboard descriptivo de tus clientes nuevos y recurrentes, en 3 días hábiles."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Un negocio puede vender más cada mes y aun así perder clientes. Si entran muchos nuevos, las ventas suben y el problema no se ve. Se ve cuando dejas de traer gente nueva y descubres que los que llegaron hace seis meses ya no están.

@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { Link, usePathname } from "@/lib/i18n/navigation";
 import { useTranslations } from "next-intl";
-import { Menu } from "lucide-react";
+import { Menu, Sparkles } from "lucide-react";
 import Image from "next/image";
 import logoDark from "@/public/images/navbarFooter/logo-dark.webp";
 import logoLight from "@/public/images/navbarFooter/logo-light.webp";
@@ -120,12 +120,13 @@ export function Navbar() {
             <ThemeToggle />
 
             <Link
-              href="/contact"
+              href="/free-dashboard/"
               prefetch={false}
-              className="text-sm font-semibold bg-foreground text-background px-4 py-2 rounded-full 
-            hover:bg-primary hover:text-primary-foreground transition-all focus-visible:outline-2
-            focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-white px-4 py-2 rounded-full
+            bg-linear-to-r from-primary to-accent shadow-md shadow-primary/30 hover:brightness-110 transition-all
+            focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
+              <Sparkles className="hidden lg:block size-4 shrink-0" aria-hidden="true" />
               {t("cta")}
             </Link>
           </div>

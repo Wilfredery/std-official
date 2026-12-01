@@ -3,12 +3,14 @@ import { ArrowRight } from "lucide-react";
 
 interface CtaButtonProps {
   label: string;
+  /** Locale-agnostic internal path; the contact page by default. */
+  href?: string;
 }
 
-export function CtaButton({ label }: CtaButtonProps) {
+export function CtaButton({ label, href = "/contact" }: CtaButtonProps) {
   return (
     <Link
-      href="/contact"
+      href={href}
       prefetch={false}
       aria-label={label}
       className="group inline-flex items-center justify-center bg-primary

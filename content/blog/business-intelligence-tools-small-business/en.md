@@ -8,9 +8,10 @@ sources:
   - dataStudio
   - metabasePricing
 cta:
-  title: "Not sure which BI tool fits your business?"
-  text: "We look at where your data lives, pick the tool your team can maintain and build your first dashboard with you."
-  button: "Book your free consultation"
+  title: "Still on Excel or QuickBooks and not sure where to start?"
+  text: "Before you pay for licenses, send us an export of your data and we'll send back a free descriptive dashboard. See what a dashboard shows you before you pick a tool."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 Short answer: if your business runs on Microsoft 365, start with Excel and Power Query and move to Power BI when you need to share dashboards. If it runs on Google Workspace, start with Data Studio. If your data sits in a database and you want your team to explore it on their own, look at Metabase.

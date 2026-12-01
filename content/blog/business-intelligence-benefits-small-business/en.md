@@ -8,9 +8,10 @@ sources:
   - powerBiPricing
   - dataStudio
 cta:
-  title: "Want a dashboard that pays for itself?"
-  text: "We define the KPIs that move your cash with you, connect your data and measure the result within the first 90 days."
-  button: "Book your free consultation"
+  title: "Want to see the benefits with your own numbers?"
+  text: "Send us your Excel file and we'll send back a free descriptive dashboard of your business within 3 business days. No card, no commitment."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 You know what business intelligence is, and if you read our [comparison of BI tools for small business](/en/blog/business-intelligence-tools-small-business/), you may have already picked between Excel, Power BI, Data Studio and Metabase. That leaves the question a small-business owner actually cares about: what do I get out of this, and how do I know it's working?

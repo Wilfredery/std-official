@@ -9,8 +9,9 @@ sources:
   - dataStudio
 cta:
   title: "¿Quieres ver todo tu negocio en un solo tablero?"
-  text: "Te ayudamos a definir tus indicadores, ordenar tus datos y construir un tablero que tu equipo realmente use."
-  button: "Agenda tu consultoría gratis"
+  text: "Empieza sin presupuesto ni equipo de datos: envíanos tu Excel y te devolvemos gratis un dashboard descriptivo con tus números, en 3 días hábiles."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Si para saber cómo va tu negocio tienes que pedirle un reporte al contador, abrir tres hojas de Excel o escribirle a alguien por WhatsApp, no estás solo. Muchas pymes toman decisiones importantes (a quién fiarle, qué comprar, cuánto cobrar) con información que llega tarde, incompleta o en versiones que no coinciden entre sí.
