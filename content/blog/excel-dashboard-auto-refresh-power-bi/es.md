@@ -8,10 +8,10 @@ sources:
   - powerBiPricing
   - powerBiRefreshData
 cta:
-  title: "¿Quieres ver tu dashboard antes de armarlo?"
-  text: "Envíanos tu Excel y te devolvemos gratis un dashboard descriptivo con tus datos, en 3 días hábiles. Así ves qué números vale la pena actualizar cada semana antes de invertir horas."
-  button: "Pide tu dashboard gratis"
-  href: "/free-dashboard/"
+  title: "¿Quieres saber qué dicen tus datos antes de armar el dashboard?"
+  text: "Envíanos tu Excel y te devolvemos gratis un análisis descriptivo con tus datos, en 3 días hábiles. Así ves qué números vale la pena actualizar cada semana antes de invertir horas."
+  button: "Pide tu análisis gratis"
+  href: "/free-analysis/"
 ---
 
 En la mayoría de las pequeñas empresas el primer dashboard vive en Excel, y está bien que así sea. El problema empieza cuando alguien pasa cada lunes en la mañana copiando las ventas de la semana al archivo, arreglando fórmulas y revisando que los gráficos tomen las filas nuevas.

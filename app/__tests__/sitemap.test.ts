@@ -134,7 +134,7 @@ describe("sitemap.ts", () => {
     const entries = sitemap();
 
     const pageEntries = entries.filter(
-      (e) => !/\/blog\/[^/]+\/$/.test(e.url) && !isLanding(e.url) && !e.url.endsWith("/free-dashboard/"),
+      (e) => !/\/blog\/[^/]+\/$/.test(e.url) && !isLanding(e.url) && !e.url.endsWith("/free-analysis/"),
     );
     expect(pageEntries.length).toBe(26);
     for (const entry of pageEntries) {
@@ -179,7 +179,7 @@ describe("sitemap.ts", () => {
       "/contact/",
       "/terms/",
       "/privacy/",
-      "/free-dashboard/",
+      "/free-analysis/",
     ];
     for (const suffix of staticRouteSuffixes) {
       const matching = entries.filter((e) => e.url.endsWith(suffix));

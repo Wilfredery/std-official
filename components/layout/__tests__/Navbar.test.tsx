@@ -85,7 +85,7 @@ describe("Navbar", () => {
 
   it("renders the CTA button pointing at the free dashboard", () => {
     render(<Navbar />);
-    expect(screen.getByText("cta").closest("a")).toHaveAttribute("href", "/free-dashboard/");
+    expect(screen.getByText("cta").closest("a")).toHaveAttribute("href", "/free-analysis/");
   });
 
   // ---- Active link detection ----

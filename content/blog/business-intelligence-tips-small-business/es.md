@@ -8,10 +8,10 @@ sources:
   - dataStudio
   - powerBiPricing
 cta:
-  title: "¿Quieres un tablero así para tu negocio?"
-  text: "Envíanos tus ventas en Excel o un export de tu punto de venta y te devolvemos gratis un dashboard descriptivo, en 3 días hábiles."
-  button: "Pide tu dashboard gratis"
-  href: "/free-dashboard/"
+  title: "¿Quieres ver qué dicen las ventas de tu negocio?"
+  text: "Envíanos tus ventas en Excel o un export de tu punto de venta y te devolvemos gratis un análisis descriptivo, en 3 días hábiles."
+  button: "Pide tu análisis gratis"
+  href: "/free-analysis/"
 ---
 
 Los consejos de inteligencia de negocios suelen sonar bien y quedarse en el aire: "usa tus datos", "define tus KPIs", "toma decisiones basadas en datos". Para que sirvan, hay que verlos funcionando en un negocio real. Por eso en este artículo aplicamos siete consejos, uno por uno, a uno de los negocios más comunes que hay: un restaurante.

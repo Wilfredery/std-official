@@ -60,6 +60,12 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  // The free offer was briefly published as /free-dashboard/ before it was renamed.
+  async redirects() {
+    return [
+      { source: "/:locale(es|en)/free-dashboard/", destination: "/:locale/free-analysis/", permanent: true },
+    ];
+  },
   // PostHog reverse proxy. Static/array rules must precede the catch-all.
   async rewrites() {
     return [

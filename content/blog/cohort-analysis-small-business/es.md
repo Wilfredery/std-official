@@ -9,9 +9,9 @@ sources:
   - hfaBenchmarking2025
 cta:
   title: "¿Quieres ver mes a mes cuántos clientes se quedan?"
-  text: "Envíanos tus pagos o ventas por cliente y te devolvemos gratis un dashboard descriptivo de tus clientes nuevos y recurrentes, en 3 días hábiles."
-  button: "Pide tu dashboard gratis"
-  href: "/free-dashboard/"
+  text: "Envíanos tus pagos o ventas por cliente y te devolvemos gratis un análisis descriptivo de tus clientes nuevos y recurrentes, en 3 días hábiles."
+  button: "Pide tu análisis gratis"
+  href: "/free-analysis/"
 ---
 
 Un negocio puede vender más cada mes y aun así perder clientes. Si entran muchos nuevos, las ventas suben y el problema no se ve. Se ve cuando dejas de traer gente nueva y descubres que los que llegaron hace seis meses ya no están.

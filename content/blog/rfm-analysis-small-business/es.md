@@ -7,10 +7,10 @@ sources:
   - sbcs2026
   - blsBarbers2026
 cta:
-  title: "¿Quieres ver a tus clientes en un dashboard?"
-  text: "Envíanos el historial de ventas o citas de tus clientes y te devolvemos gratis un dashboard con quién compra, cuánto y cada cuánto, en 3 días hábiles."
-  button: "Pide tu dashboard gratis"
-  href: "/free-dashboard/"
+  title: "¿Quieres saber quién compra, cuánto y cada cuánto?"
+  text: "Envíanos el historial de ventas o citas de tus clientes y te devolvemos gratis un análisis con quién compra, cuánto y cada cuánto, en 3 días hábiles."
+  button: "Pide tu análisis gratis"
+  href: "/free-analysis/"
 ---
 
 Todo negocio tiene clientes que vienen cada mes, clientes que vinieron una vez y no volvieron, y clientes que antes venían seguido y hace tiempo que no aparecen. El problema es que, mirando las ventas del mes, no se nota quién es quién. Las ventas pueden verse estables mientras tus mejores clientes se van, uno a uno, a la competencia.

@@ -7,7 +7,6 @@ import {
   fileError,
   nameError,
   termsError,
-  deliveryFormat,
 } from "@/lib/analysisRequest";
 
 describe("emailError", () => {
@@ -95,12 +94,5 @@ describe("termsError", () => {
   it("accepts only the checkbox value", () => {
     expect(termsError("accepted")).toBeNull();
     for (const value of [null, "", "on", "true", undefined]) expect(termsError(value)).toBe("terms");
-  });
-});
-
-describe("deliveryFormat", () => {
-  it("keeps a known format and falls back to letting us decide", () => {
-    expect(deliveryFormat("excel")).toBe("excel");
-    for (const value of [null, "", "word", undefined]) expect(deliveryFormat(value)).toBe("any");
   });
 });

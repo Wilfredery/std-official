@@ -8,10 +8,10 @@ sources:
   - dataStudio
   - powerBiPricing
 cta:
-  title: "Want a dashboard like this for your business?"
-  text: "Send us your sales in Excel or a point-of-sale export and we'll send back a free descriptive dashboard within 3 business days."
-  button: "Get your free dashboard"
-  href: "/free-dashboard/"
+  title: "Want to see what your sales are telling you?"
+  text: "Send us your sales in Excel or a point-of-sale export and we'll send back a free descriptive analysis within 3 business days."
+  button: "Get your free analysis"
+  href: "/free-analysis/"
 ---
 
 Business intelligence tips tend to sound good and stay vague: "use your data", "define your KPIs", "make data-driven decisions". To be useful, you have to see them working in a real business. So in this article we apply seven tips, one at a time, to one of the most common businesses there is: a restaurant.

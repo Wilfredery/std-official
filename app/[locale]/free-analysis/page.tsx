@@ -7,14 +7,14 @@ import { Link } from "@/lib/i18n/navigation";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { FaqJsonLd } from "@/components/landing/LandingJsonLd";
 import { landingLocaleTags } from "@/lib/data/landings";
-import { FreeDashboardForm, type FreeDashboardLocale } from "@/components/free-dashboard/FreeDashboardForm";
-import { freeDashboardContent } from "@/components/free-dashboard/content";
+import { FreeAnalysisForm, type FreeAnalysisLocale } from "@/components/free-analysis/FreeAnalysisForm";
+import { freeAnalysisContent } from "@/components/free-analysis/content";
 
-const PATH = "/free-dashboard/";
+const PATH = "/free-analysis/";
 const FORM_ID = "solicitar";
 const TERMS_ID = "condiciones";
 
-const contentFor = (locale: string) => freeDashboardContent[(locale === "en" ? "en" : "es") as FreeDashboardLocale];
+const contentFor = (locale: string) => freeAnalysisContent[(locale === "en" ? "en" : "es") as FreeAnalysisLocale];
 
 export async function generateMetadata({
   params,
@@ -43,15 +43,15 @@ export async function generateMetadata({
   };
 }
 
-export default async function FreeDashboardPage({
+export default async function FreeAnalysisPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const lang: FreeDashboardLocale = locale === "en" ? "en" : "es";
-  const c = freeDashboardContent[lang];
+  const lang: FreeAnalysisLocale = locale === "en" ? "en" : "es";
+  const c = freeAnalysisContent[lang];
   const nav = await getTranslations({ locale, namespace: "nav" });
 
   return (
@@ -135,7 +135,7 @@ export default async function FreeDashboardPage({
         </section>
 
         <div id={FORM_ID} className="scroll-mt-24">
-          <FreeDashboardForm lang={lang} termsHref={`#${TERMS_ID}`} />
+          <FreeAnalysisForm lang={lang} termsHref={`#${TERMS_ID}`} />
         </div>
 
         <section aria-labelledby="faq-title">

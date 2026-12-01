@@ -8,10 +8,10 @@ sources:
   - ncaSpecialty2026
   - kholodMba2024
 cta:
-  title: "Want to see your tickets on a dashboard?"
-  text: "Send us your point-of-sale tickets and we'll send back a free descriptive dashboard of your products and daily sales within 3 business days."
-  button: "Get your free dashboard"
-  href: "/free-dashboard/"
+  title: "Want to know what your sales tickets say?"
+  text: "Send us your point-of-sale tickets and we'll send back a free descriptive analysis of your products and daily sales within 3 business days."
+  button: "Get your free analysis"
+  href: "/free-analysis/"
 ---
 
 Your customers are already telling you which products go together. They do it every time they pay: the latte with the croissant, the sandwich with the water, the tea with the banana bread. The trouble is that the pattern is buried in thousands of tickets and nobody sees it.

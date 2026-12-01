@@ -1,25 +1,16 @@
 /**
- * Rules for the free dashboard request form (`/free-dashboard/`), shared by the
+ * Rules for the free analysis request form (`/free-analysis/`), shared by the
  * form (instant feedback) and the API route (the real check).
  */
 
 /**
- * Version of the free dashboard conditions the requester accepts. Bump it when
+ * Version of the free analysis conditions the requester accepts. Bump it when
  * the conditions on the page change; it is written into every request email.
  */
 export const TERMS_VERSION = "2026-12-01";
 
 /** What the requester wants to see in the dashboard (optional). */
 export const MAX_GOAL_LENGTH = 600;
-
-/** How the requester wants the dashboard delivered; `any` leaves the choice to us. */
-export const DELIVERY_FORMATS = ["any", "power_bi", "excel", "looker_studio", "pdf"] as const;
-export type DeliveryFormat = (typeof DELIVERY_FORMATS)[number];
-
-/** Unknown or missing values fall back to `any` (the field is optional). */
-export function deliveryFormat(value: unknown): DeliveryFormat {
-  return (DELIVERY_FORMATS as readonly unknown[]).includes(value) ? (value as DeliveryFormat) : "any";
-}
 
 /** Vercel rejects request bodies over 4.5 MB; leave room for the multipart overhead. */
 export const MAX_FILE_BYTES = 4 * 1024 * 1024;
