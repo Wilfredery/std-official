@@ -8,10 +8,10 @@ sources:
   - blsBakers2026
   - blsSurvival2024
 cta:
-  title: "¿Quieres ver tus ventas y costos en un solo tablero?"
-  text: "Envíanos tus ventas y costos en Excel y te devolvemos gratis un dashboard descriptivo con tus números del mes, en 3 días hábiles."
-  button: "Pide tu dashboard gratis"
-  href: "/free-dashboard/"
+  title: "¿Quieres ver tus ventas y costos analizados?"
+  text: "Envíanos tus ventas y costos en Excel y te devolvemos gratis un análisis descriptivo con tus números del mes, en 3 días hábiles."
+  button: "Pide tu análisis gratis"
+  href: "/free-analysis/"
 ---
 
 Casi todos los dueños de negocio saben cuánto vendieron ayer. Muchos menos saben cuánto *tenían que* vender para no perder dinero. Sin ese número, un buen día y un mal día se parecen demasiado: no sabes si la caja llena alcanza para pagar la renta, el préstamo y los sueldos.

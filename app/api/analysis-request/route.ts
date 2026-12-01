@@ -3,8 +3,6 @@ import {
   MAX_GOAL_LENGTH,
   TERMS_VERSION,
   contentMatchesExtension,
-  deliveryFormat,
-  type DeliveryFormat,
   emailError,
   fileError,
   nameError,
@@ -15,9 +13,9 @@ import {
 } from "@/lib/analysisRequest";
 
 /**
- * Free descriptive dashboard request (`/free-dashboard/`). The data file is emailed
+ * Free descriptive analysis request (`/free-analysis/`). The data file is emailed
  * to the team inbox as an attachment (nothing is stored on the server) and the
- * requester gets a confirmation. The dashboard itself is built and sent by hand.
+ * requester gets a confirmation. The analysis itself is prepared and sent by hand.
  *
  * Env: RESEND_API_KEY, ANALYSIS_FROM (a sender on a domain verified in Resend),
  * ANALYSIS_INBOX (where requests land; defaults to contact@shinetechdata.com).
@@ -48,29 +46,20 @@ const paragraph = (form: FormData, key: string) => {
   return value.replace(/\r\n?/g, "\n").replace(/[\u0000-\u0009\u000b-\u001f\u007f]+/g, " ").trim();
 };
 
-/** Labels for the team inbox email (always in Spanish). */
-const FORMAT_LABEL: Record<DeliveryFormat, string> = {
-  any: "Que nosotros decidamos",
-  power_bi: "Power BI",
-  excel: "Excel",
-  looker_studio: "Looker Studio (Google)",
-  pdf: "PDF",
-};
-
 const CONFIRMATION: Record<Lang, { subject: string; body: (name: string) => string }> = {
   es: {
-    subject: "Recibimos tus datos: tu dashboard gratis va en camino",
+    subject: "Recibimos tus datos: tu análisis gratis va en camino",
     body: (name) =>
       `<p>Hola ${name},</p>
-<p>Recibimos tu archivo. Vamos a preparar tu dashboard descriptivo (qué pasó en tus datos: totales, tendencias, rankings y comparaciones) y te lo enviamos a este correo en un plazo de 3 días hábiles.</p>
+<p>Recibimos tu archivo. Vamos a preparar tu análisis descriptivo (qué pasó en tus datos: totales, tendencias, rankings y comparaciones) y te lo enviamos a este correo en un plazo de 3 días hábiles.</p>
 <p>Si tenemos alguna duda sobre tus columnas te escribimos antes. Si quieres que borremos tu archivo, responde a este correo y lo hacemos.</p>
 <p>Diogenes Monegro<br>ShineTechData · shinetechdata.com</p>`,
   },
   en: {
-    subject: "We got your data: your free dashboard is on its way",
+    subject: "We got your data: your free analysis is on its way",
     body: (name) =>
       `<p>Hi ${name},</p>
-<p>We received your file. We'll build your descriptive dashboard (what happened in your data: totals, trends, rankings and comparisons) and email it to you within 3 business days.</p>
+<p>We received your file. We'll prepare your descriptive analysis (what happened in your data: totals, trends, rankings and comparisons) and email it to you within 3 business days.</p>
 <p>If anything about your columns is unclear we'll reach out first. If you want us to delete your file, reply to this email and we will.</p>
 <p>Diogenes Monegro<br>ShineTechData · shinetechdata.com</p>`,
   },
@@ -114,7 +103,6 @@ export async function POST(request: Request) {
   const company = text(form, "company").slice(0, 120);
   const email = normalizeEmail(text(form, "email"));
   const goal = paragraph(form, "goal").slice(0, MAX_GOAL_LENGTH);
-  const format = deliveryFormat(form.get("format"));
   const fileField = form.get("file");
   const file = fileField instanceof File ? fileField : null;
 
@@ -131,15 +119,14 @@ export async function POST(request: Request) {
     from,
     to: [inbox],
     reply_to: email,
-    subject: `Dashboard gratis: ${name} (${company})`,
+    subject: `Análisis gratis: ${name} (${company})`,
     html: `<p><strong>Nombre:</strong> ${esc(name)}<br>
 <strong>Empresa:</strong> ${esc(company)}<br>
 <strong>Correo:</strong> ${esc(email)}<br>
 <strong>Idioma:</strong> ${lang}<br>
 <strong>Archivo:</strong> ${esc(filename)} (${Math.ceil(bytes.length / 1024)} KB)<br>
-<strong>Formato y diseño:</strong> ${FORMAT_LABEL[format]}<br>
 <strong>Condiciones aceptadas:</strong> versión ${TERMS_VERSION}, ${new Date().toISOString()}</p>
-<p><strong>Qué quiere ver y preferencias de diseño:</strong><br>${goal ? esc(goal).replace(/\n/g, "<br>") : "<em>(no lo indicó)</em>"}</p>
+<p><strong>Qué quiere ver:</strong><br>${goal ? esc(goal).replace(/\n/g, "<br>") : "<em>(no lo indicó)</em>"}</p>
 <p>Responde a este correo para escribirle directamente.</p>`,
     attachments: [{ filename, content: Buffer.from(bytes).toString("base64") }],
   });

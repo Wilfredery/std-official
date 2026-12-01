@@ -120,7 +120,7 @@ export function Navbar() {
             <ThemeToggle />
 
             <Link
-              href="/free-dashboard/"
+              href="/free-analysis/"
               prefetch={false}
               className="inline-flex items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-white px-4 py-2 rounded-full
             bg-linear-to-r from-primary to-accent shadow-md shadow-primary/30 hover:brightness-110 transition-all

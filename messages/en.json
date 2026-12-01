@@ -5,7 +5,7 @@
     "services": "Services",
     "blog": "Blog",
     "contact": "Contact",
-    "cta": "Free Dashboard",
+    "cta": "Free Analysis",
     "language": "Language",
     "menuOpen": "Open menu",
     "loading": "Loading",
@@ -956,7 +956,7 @@
           "heading": "1. Information We Collect",
           "items": [
             "Direct contact data: full name, institutional email, phone, and company name, collected through contact, support, or quote request forms.",
-            "Project data and samples: descriptive documents, process flows, or test database files voluntarily provided by the client for the diagnostic phase. Data files sent through the free dashboard form reach us by email (sent through Resend), are not stored on the website, are used only to prepare that dashboard, and are deleted within 30 days after delivery.",
+            "Project data and samples: descriptive documents, process flows, or test database files voluntarily provided by the client for the diagnostic phase. Data files sent through the free analysis form reach us by email (sent through Resend), are not stored on the website, are used only to prepare that analysis, and are deleted within 30 days after delivery.",
             "Technical navigation data: technical cookies, IP addresses, and session metadata for corporate web interface performance audits. We use Vercel Analytics and PostHog (analytics cookies, page views, clicks, and anonymized session recordings with form inputs masked) to understand how visitors use the site and improve it."
           ]
         },
