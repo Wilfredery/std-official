@@ -7,10 +7,10 @@ sources:
   - sba2026
   - sbcs2026
 cta:
-  title: "¿Quieres ver tus ventas por producto en un dashboard?"
-  text: "Envíanos tus ventas de los últimos 12 meses y te devolvemos gratis un dashboard con tus productos ordenados por ventas, en 3 días hábiles."
-  button: "Pide tu dashboard gratis"
-  href: "/free-dashboard/"
+  title: "¿Quieres ver tus ventas por producto analizadas?"
+  text: "Envíanos tus ventas de los últimos 12 meses y te devolvemos gratis un análisis con tus productos ordenados por ventas, en 3 días hábiles."
+  button: "Pide tu análisis gratis"
+  href: "/free-analysis/"
 ---
 
 Si tienes un negocio con muchos productos, seguramente sientes que todos importan. Cada uno ocupa espacio, se pide al proveedor, se cuenta en el inventario y se cobra en caja. Pero no todos aportan lo mismo. Casi siempre, unos pocos productos sostienen el negocio y la mayoría vende muy poco.

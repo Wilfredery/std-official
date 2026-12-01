@@ -9,9 +9,9 @@ sources:
   - dataStudio
 cta:
   title: "Want to see the benefits with your own numbers?"
-  text: "Send us your Excel file and we'll send back a free descriptive dashboard of your business within 3 business days. No card, no commitment."
-  button: "Get your free dashboard"
-  href: "/free-dashboard/"
+  text: "Send us your Excel file and we'll send back a free descriptive analysis of your business within 3 business days. No card, no commitment."
+  button: "Get your free analysis"
+  href: "/free-analysis/"
 ---
 
 You know what business intelligence is, and if you read our [comparison of BI tools for small business](/en/blog/business-intelligence-tools-small-business/), you may have already picked between Excel, Power BI, Data Studio and Metabase. That leaves the question a small-business owner actually cares about: what do I get out of this, and how do I know it's working?

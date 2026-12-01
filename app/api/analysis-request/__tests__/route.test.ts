@@ -18,7 +18,6 @@ const valid = {
   lang: "es",
   terms: "accepted",
   goal: "Ventas por <mes>\nTop clientes",
-  format: "power_bi",
 };
 
 describe("POST /api/analysis-request", () => {
@@ -51,24 +50,23 @@ describe("POST /api/analysis-request", () => {
     expect(fetchMock.mock.calls[0][1].headers.Authorization).toBe("Bearer re_test");
     expect(toInbox.to).toEqual(["contact@shinetechdata.com"]);
     expect(toInbox.reply_to).toBe("ana@ferreteriaelsol.com");
-    expect(toInbox.subject).toBe("Dashboard gratis: Ana Pérez (Ferretería <El Sol>)");
+    expect(toInbox.subject).toBe("Análisis gratis: Ana Pérez (Ferretería <El Sol>)");
     expect(toInbox.html).toContain("Ferretería &lt;El Sol&gt;");
     expect(toInbox.html).toContain("Ventas por &lt;mes&gt;<br>Top clientes");
     expect(toInbox.html).toContain("versión 2026-12-01");
-    expect(toInbox.html).toContain("<strong>Formato y diseño:</strong> Power BI");
     expect(toInbox.attachments).toEqual([
       { filename: "ventas.csv", content: Buffer.from(CSV).toString("base64") },
     ]);
 
     const toReader = sent(1);
     expect(toReader.to).toEqual(["ana@ferreteriaelsol.com"]);
-    expect(toReader.subject).toMatch(/tu dashboard gratis/);
+    expect(toReader.subject).toMatch(/tu análisis gratis/);
     expect(toReader.attachments).toBeUndefined();
   });
 
   it("writes the confirmation in English when the page is in English", async () => {
     await POST(request({ ...valid, lang: "en" }));
-    expect(sent(1).subject).toMatch(/your free dashboard/);
+    expect(sent(1).subject).toMatch(/your free analysis/);
   });
 
   it.each([
@@ -91,11 +89,6 @@ describe("POST /api/analysis-request", () => {
     const exe = new File([new Uint8Array([0x4d, 0x5a, 0x90, 0])], "ventas.xlsx");
     expect(await (await POST(request(valid, exe))).json()).toEqual({ error: "file_type" });
     expect(fetchMock).not.toHaveBeenCalled();
-  });
-
-  it("leaves the format to us when it is missing or unknown", async () => {
-    await POST(request({ ...valid, format: "<script>" }));
-    expect(sent(0).html).toContain("<strong>Formato y diseño:</strong> Que nosotros decidamos");
   });
 
   it("quietly drops submissions that fill the honeypot", async () => {

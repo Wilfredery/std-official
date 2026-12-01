@@ -8,10 +8,10 @@ sources:
   - blsBakers2026
   - blsSurvival2024
 cta:
-  title: "Want to see your sales and costs on one dashboard?"
-  text: "Send us your sales and costs in Excel and we'll send back a free descriptive dashboard of your monthly numbers within 3 business days."
-  button: "Get your free dashboard"
-  href: "/free-dashboard/"
+  title: "Want your sales and costs analyzed?"
+  text: "Send us your sales and costs in Excel and we'll send back a free descriptive analysis of your monthly numbers within 3 business days."
+  button: "Get your free analysis"
+  href: "/free-analysis/"
 ---
 
 Almost every business owner knows how much they sold yesterday. Far fewer know how much they *had to* sell to avoid losing money. Without that number, a good day and a bad day look too alike: you can't tell whether a full register covers the rent, the loan and the payroll.

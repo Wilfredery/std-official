@@ -86,7 +86,7 @@ function generateStaticEntries(lastmod: string): MetadataRoute.Sitemap {
     { path: "/blog/", type: "blog" },
     { path: "/about/", type: "about" },
     { path: "/contact/", type: "contact" },
-    { path: "/free-dashboard/", type: "landing", lastmod: "2026-12-01" },
+    { path: "/free-analysis/", type: "landing", lastmod: "2026-12-01" },
     { path: "/terms/", type: "legal" },
     { path: "/privacy/", type: "legal" },
   ];

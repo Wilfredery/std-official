@@ -248,9 +248,9 @@ export function parseBlogPostContent(
     button: requireString(data.cta, "button", `${file} cta`),
     href: optionalString(data.cta, "href", `${file} cta`),
   };
-  // Locale-agnostic internal path like `/free-dashboard/`; the button goes to /contact/ without it.
+  // Locale-agnostic internal path like `/free-analysis/`; the button goes to /contact/ without it.
   if (cta.href !== undefined && !/^\/[a-z0-9\-\/]*\/$/.test(cta.href)) {
-    throw new BlogContentError(file, `cta href "${cta.href}" must be an internal path with a trailing slash, like /free-dashboard/`);
+    throw new BlogContentError(file, `cta href "${cta.href}" must be an internal path with a trailing slash, like /free-analysis/`);
   }
 
   const body = content.trim();

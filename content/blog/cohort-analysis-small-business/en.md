@@ -9,9 +9,9 @@ sources:
   - hfaBenchmarking2025
 cta:
   title: "Want to see, month by month, how many customers stay?"
-  text: "Send us your payments or sales by customer and we'll send back a free descriptive dashboard of your new and returning customers within 3 business days."
-  button: "Get your free dashboard"
-  href: "/free-dashboard/"
+  text: "Send us your payments or sales by customer and we'll send back a free descriptive analysis of your new and returning customers within 3 business days."
+  button: "Get your free analysis"
+  href: "/free-analysis/"
 ---
 
 A business can sell more every month and still be losing customers. When lots of new ones come in, sales go up and the problem stays hidden. You see it when you stop bringing in new people and find that the ones who joined six months ago are gone.

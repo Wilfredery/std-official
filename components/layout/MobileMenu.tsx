@@ -72,7 +72,7 @@ export function MobileMenu({
 
         <div className="mt-4 px-2">
           <Link
-            href="/free-dashboard/"
+            href="/free-analysis/"
             prefetch={false}
             onClick={() => onOpenChange(false)}
             className="block text-center text-sm font-semibold text-white px-4 py-3 rounded-full

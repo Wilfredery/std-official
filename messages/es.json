@@ -5,7 +5,7 @@
     "services": "Servicios",
     "blog": "Blog",
     "contact": "Contacto",
-    "cta": "Dashboard Gratis",
+    "cta": "Análisis Gratis",
     "language": "Idioma",
     "menuOpen": "Abrir menú",
     "loading": "Cargando",
@@ -956,7 +956,7 @@
           "heading": "1. Información que Recopilamos",
           "items": [
             "Datos de contacto directo: nombre completo, correo electrónico institucional, teléfono y denominación de la empresa, recopilados a través de formularios de contacto, asistencia o solicitud de cotizaciones.",
-            "Datos de proyectos y muestras: documentos descriptivos, flujos de procesos o archivos de bases de datos de prueba provistos voluntariamente por el cliente para la fase de diagnóstico. Los archivos de datos enviados con el formulario del dashboard gratis nos llegan por correo electrónico (enviado mediante Resend), no se guardan en el sitio web, se usan solo para preparar ese dashboard y se borran dentro de los 30 días siguientes a la entrega.",
+            "Datos de proyectos y muestras: documentos descriptivos, flujos de procesos o archivos de bases de datos de prueba provistos voluntariamente por el cliente para la fase de diagnóstico. Los archivos de datos enviados con el formulario del análisis gratis nos llegan por correo electrónico (enviado mediante Resend), no se guardan en el sitio web, se usan solo para preparar ese análisis y se borran dentro de los 30 días siguientes a la entrega.",
             "Datos de navegación técnica: cookies técnicas, direcciones IP y metadatos de sesión para auditorías de rendimiento de la interfaz web corporativa. Usamos Vercel Analytics y PostHog (cookies analíticas, páginas vistas, clics y grabaciones de sesión anonimizadas con los campos de formulario ocultos) para entender cómo se usa el sitio y mejorarlo."
           ]
         },

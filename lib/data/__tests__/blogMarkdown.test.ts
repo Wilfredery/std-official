@@ -40,11 +40,11 @@ function post({ front = "", body = "Intro with a [link](/es/blog/) and **bold**.
 describe("parseBlogPostContent", () => {
   it("reads an optional internal href for the CTA button", () => {
     expect(parseBlogPostContent(post(), "es.md", sources, noImages).cta.href).toBeUndefined();
-    const withHref = post().replace('  button: "Botón"', '  button: "Botón"\n  href: "/free-dashboard/"');
-    expect(parseBlogPostContent(withHref, "es.md", sources, noImages).cta.href).toBe("/free-dashboard/");
+    const withHref = post().replace('  button: "Botón"', '  button: "Botón"\n  href: "/free-analysis/"');
+    expect(parseBlogPostContent(withHref, "es.md", sources, noImages).cta.href).toBe("/free-analysis/");
   });
 
-  it.each(["https://evil.example/", "/free-dashboard", "//evil.example/"])("rejects the CTA href %s", (href) => {
+  it.each(["https://evil.example/", "/free-analysis", "//evil.example/"])("rejects the CTA href %s", (href) => {
     const raw = post().replace('  button: "Botón"', `  button: "Botón"\n  href: "${href}"`);
     expect(() => parseBlogPostContent(raw, "es.md", sources, noImages)).toThrow(/cta href/);
   });

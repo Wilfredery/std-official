@@ -9,9 +9,9 @@ sources:
   - colabFaq
 cta:
   title: "Do your Excel reports eat up hours every week?"
-  text: "Send us that Excel file and we'll send back a free descriptive dashboard of your data within 3 business days. No code, in the format you prefer."
-  button: "Get your free dashboard"
-  href: "/free-dashboard/"
+  text: "Send us that Excel file and we'll send back a free descriptive analysis of your data within 3 business days. No code, in the format you prefer."
+  button: "Get your free analysis"
+  href: "/free-analysis/"
 ---
 
 Almost every business keeps its information in Excel: sales exported from the point of sale, inventory, bank statements, customer lists. When that work repeats every week, Python with the **pandas** library does it in seconds, with no copy-and-paste mistakes.
