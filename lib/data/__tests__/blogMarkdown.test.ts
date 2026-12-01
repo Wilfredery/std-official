@@ -38,6 +38,17 @@ function post({ front = "", body = "Intro with a [link](/es/blog/) and **bold**.
 }
 
 describe("parseBlogPostContent", () => {
+  it("reads an optional internal href for the CTA button", () => {
+    expect(parseBlogPostContent(post(), "es.md", sources, noImages).cta.href).toBeUndefined();
+    const withHref = post().replace('  button: "Botón"', '  button: "Botón"\n  href: "/free-dashboard/"');
+    expect(parseBlogPostContent(withHref, "es.md", sources, noImages).cta.href).toBe("/free-dashboard/");
+  });
+
+  it.each(["https://evil.example/", "/free-dashboard", "//evil.example/"])("rejects the CTA href %s", (href) => {
+    const raw = post().replace('  button: "Botón"', `  button: "Botón"\n  href: "${href}"`);
+    expect(() => parseBlogPostContent(raw, "es.md", sources, noImages)).toThrow(/cta href/);
+  });
+
   it("renders Markdown to HTML and resolves sources by id", () => {
     const content = parseBlogPostContent(
       post({ body: "Hola **mundo** y [CEPAL](https://www.cepal.org/x).\n\n## Sección\n\n- uno\n- dos\n\n1. a\n2. b" }),

@@ -7,9 +7,10 @@ sources:
   - sbcs2026
   - blsBarbers2026
 cta:
-  title: "Do you know which of your customers are drifting away?"
-  text: "We take your customer sales or appointment history, build your RFM segmentation and tell you who to call first."
-  button: "Book your free consultation"
+  title: "Want to see your customers on a dashboard?"
+  text: "Send us your customer sales or appointment history and we'll send back a free dashboard of who buys, how much and how often within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 Every business has customers who come in every month, customers who came once and never returned, and customers who used to come often and haven't been seen in a while. The trouble is that you can't tell who's who from monthly sales. Sales can look steady while your best customers walk over to the competition, one by one.

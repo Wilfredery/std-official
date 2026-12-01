@@ -8,9 +8,10 @@ sources:
   - powerBiPricing
   - powerBiRefreshData
 cta:
-  title: "Tired of rebuilding the same report every week?"
-  text: "We connect your data, build a dashboard that updates on its own and help you decide whether Excel is enough or it's time for Power BI."
-  button: "Book your free consultation"
+  title: "Want to see your dashboard before you build it?"
+  text: "Send us your Excel file and we'll send back a free descriptive dashboard of your data within 3 business days, so you see which numbers are worth refreshing every week before you spend the hours."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 For most small businesses, the first dashboard lives in Excel, and that's fine. The problem starts when someone spends every Monday morning copying last week's sales into the file, fixing the formulas and checking that the charts picked up the new rows.

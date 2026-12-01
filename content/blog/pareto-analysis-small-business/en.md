@@ -7,9 +7,10 @@ sources:
   - sba2026
   - sbcs2026
 cta:
-  title: "Do you know which products are your A items?"
-  text: "We take your last 12 months of sales, build your ABC classification with margin included and tell you what to do with each class."
-  button: "Book your free consultation"
+  title: "Want to see your sales by product on a dashboard?"
+  text: "Send us your last 12 months of sales and we'll send back a free dashboard with your products ranked by sales within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 If you run a business with a lot of products, it probably feels like all of them matter. Each one takes up shelf space, gets reordered, gets counted at inventory time and gets rung up at the register. But they don't all pull the same weight. Almost always, a handful of products carries the business and most of the rest sell very little.

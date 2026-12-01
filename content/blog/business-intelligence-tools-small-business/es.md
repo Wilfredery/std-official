@@ -8,9 +8,10 @@ sources:
   - dataStudio
   - metabasePricing
 cta:
-  title: "¿No sabes qué herramienta de BI le conviene a tu negocio?"
-  text: "Revisamos dónde viven tus datos, elegimos la herramienta que tu equipo puede mantener y armamos contigo tu primer tablero."
-  button: "Agenda tu consultoría gratis"
+  title: "¿Todavía en Excel o QuickBooks y no sabes por dónde empezar?"
+  text: "Antes de pagar licencias, envíanos un export de tus datos y te devolvemos gratis un dashboard descriptivo. Verás qué te muestra un tablero antes de elegir herramienta."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Respuesta corta: si tu empresa trabaja con Microsoft 365, empieza con Excel y Power Query, y pasa a Power BI cuando necesites compartir tableros. Si trabaja con Google Workspace, empieza con Data Studio. Si tus datos están en una base de datos y quieres que tu equipo los explore por su cuenta, mira Metabase.

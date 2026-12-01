@@ -199,7 +199,7 @@ export default async function BlogPostPage({
             {content.cta.title}
           </p>
           <p className="mt-3 mb-8 text-muted-foreground">{content.cta.text}</p>
-          <CtaButton label={content.cta.button} />
+          <CtaButton label={content.cta.button} href={content.cta.href} />
         </aside>
 
         <nav aria-label={ui.alsoRelated} className="mt-12">

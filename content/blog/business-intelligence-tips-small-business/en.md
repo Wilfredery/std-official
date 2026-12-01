@@ -9,8 +9,9 @@ sources:
   - powerBiPricing
 cta:
   title: "Want a dashboard like this for your business?"
-  text: "We help you pick your 4 or 5 KPIs, connect your point of sale and purchases, and set up the weekly routine to use it."
-  button: "Book your free consultation"
+  text: "Send us your sales in Excel or a point-of-sale export and we'll send back a free descriptive dashboard within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 Business intelligence tips tend to sound good and stay vague: "use your data", "define your KPIs", "make data-driven decisions". To be useful, you have to see them working in a real business. So in this article we apply seven tips, one at a time, to one of the most common businesses there is: a restaurant.

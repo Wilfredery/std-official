@@ -9,8 +9,9 @@ sources:
   - powerBiPricing
 cta:
   title: "¿Quieres un tablero así para tu negocio?"
-  text: "Te ayudamos a elegir tus 4 o 5 indicadores, conectar tu punto de venta y tus compras, y armar la rutina semanal para usarlo."
-  button: "Agenda tu consultoría gratis"
+  text: "Envíanos tus ventas en Excel o un export de tu punto de venta y te devolvemos gratis un dashboard descriptivo, en 3 días hábiles."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Los consejos de inteligencia de negocios suelen sonar bien y quedarse en el aire: "usa tus datos", "define tus KPIs", "toma decisiones basadas en datos". Para que sirvan, hay que verlos funcionando en un negocio real. Por eso en este artículo aplicamos siete consejos, uno por uno, a uno de los negocios más comunes que hay: un restaurante.

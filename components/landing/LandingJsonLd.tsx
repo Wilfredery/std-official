@@ -1,6 +1,6 @@
 import { JsonLd } from "@/components/JsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
-import { landingLocaleTags, landingUi, landingPath, type Landing } from "@/lib/data/landings";
+import { landingLocaleTags, landingUi, landingPath, type Landing, type LandingFaq } from "@/lib/data/landings";
 import { ORG_ID, SITE_URL } from "@/lib/site";
 import type { Service } from "@/lib/seo/types";
 
@@ -22,12 +22,13 @@ export interface FaqPageSchema {
   }[];
 }
 
-export function buildFaqSchema(landing: Landing): FaqPageSchema {
+/** FAQPage for a list of visible questions; `inLanguage` is a BCP 47 tag such as `es-DO`. */
+export function buildFaqSchema(faq: LandingFaq[], inLanguage: string): FaqPageSchema {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    inLanguage: landingLocaleTags[landing.locale].lang,
-    mainEntity: landing.faq.map((item) => ({
+    inLanguage,
+    mainEntity: faq.map((item) => ({
       "@type": "Question",
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },
@@ -59,13 +60,20 @@ export function LandingJsonLd({ landing }: { landing: Landing }) {
         ]}
       />
       <JsonLd<Service> data={buildServiceSchema(landing)} />
-      <script
-        data-testid="json-ld"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(buildFaqSchema(landing)).replace(/</g, "\\u003c"),
-        }}
-      />
+      <FaqJsonLd faq={landing.faq} inLanguage={landingLocaleTags[landing.locale].lang} />
     </>
+  );
+}
+
+/** Renders a FAQPage with the same escaping as <JsonLd>. */
+export function FaqJsonLd({ faq, inLanguage }: { faq: LandingFaq[]; inLanguage: string }) {
+  return (
+    <script
+      data-testid="json-ld"
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(buildFaqSchema(faq, inLanguage)).replace(/</g, "\\u003c"),
+      }}
+    />
   );
 }

@@ -8,9 +8,10 @@ sources:
   - ncaSpecialty2026
   - kholodMba2024
 cta:
-  title: "Do you know which products your customers buy together?"
-  text: "We take your point-of-sale tickets, calculate support, confidence and lift for your products and tell you which bundles and placements to test first."
-  button: "Book your free consultation"
+  title: "Want to see your tickets on a dashboard?"
+  text: "Send us your point-of-sale tickets and we'll send back a free descriptive dashboard of your products and daily sales within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 Your customers are already telling you which products go together. They do it every time they pay: the latte with the croissant, the sandwich with the water, the tea with the banana bread. The trouble is that the pattern is buried in thousands of tickets and nobody sees it.

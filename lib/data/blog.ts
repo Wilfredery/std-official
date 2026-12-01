@@ -58,7 +58,8 @@ export interface BlogPostContent {
   text: string;
   /** Verified references for the statistics cited in the body (2-3 per post). */
   sources: BlogSource[];
-  cta: { title: string; text: string; button: string };
+  /** `href`: where the button goes (locale-agnostic internal path); `/contact/` when omitted. */
+  cta: { title: string; text: string; button: string; href?: string };
 }
 
 export interface BlogPost {

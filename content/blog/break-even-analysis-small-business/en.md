@@ -8,9 +8,10 @@ sources:
   - blsBakers2026
   - blsSurvival2024
 cta:
-  title: "Do you know how much you need to sell each day to avoid losing money?"
-  text: "We take your costs and your sales by product, calculate your break-even point and tell you which price or cost to move first."
-  button: "Book your free consultation"
+  title: "Want to see your sales and costs on one dashboard?"
+  text: "Send us your sales and costs in Excel and we'll send back a free descriptive dashboard of your monthly numbers within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 Almost every business owner knows how much they sold yesterday. Far fewer know how much they *had to* sell to avoid losing money. Without that number, a good day and a bad day look too alike: you can't tell whether a full register covers the rent, the loan and the payroll.

@@ -9,8 +9,9 @@ sources:
   - colabFaq
 cta:
   title: "¿Tus reportes de Excel te quitan horas cada semana?"
-  text: "Automatizamos la lectura y limpieza de tus archivos con Python para que tu reporte salga solo y sin errores de copia y pega."
-  button: "Agenda tu consultoría gratis"
+  text: "Envíanos ese Excel y te devolvemos gratis un dashboard descriptivo con tus datos, en 3 días hábiles. Sin código y en el formato que prefieras."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Casi todas las empresas tienen su información en Excel: ventas que exporta el punto de venta, inventarios, reportes del banco, listas de clientes. Cuando ese trabajo se repite cada semana, Python con la librería **pandas** lo hace en segundos y sin errores de copia y pega.

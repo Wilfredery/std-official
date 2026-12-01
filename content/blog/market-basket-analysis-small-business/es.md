@@ -8,9 +8,10 @@ sources:
   - ncaSpecialty2026
   - kholodMba2024
 cta:
-  title: "¿Sabes qué productos se compran juntos en tu negocio?"
-  text: "Tomamos los tickets de tu punto de venta, calculamos soporte, confianza y lift de tus productos y te decimos qué combos y qué ubicaciones probar primero."
-  button: "Agenda tu consultoría gratis"
+  title: "¿Quieres ver tus tickets en un dashboard?"
+  text: "Envíanos los tickets de tu punto de venta y te devolvemos gratis un dashboard descriptivo con tus productos y ventas por día, en 3 días hábiles."
+  button: "Pide tu dashboard gratis"
+  href: "/free-dashboard/"
 ---
 
 Tus clientes ya te dicen qué productos van juntos. Lo hacen cada vez que pagan: el latte con el croissant, el sándwich con el agua, el té con el pan de plátano. El problema es que ese patrón queda enterrado en miles de tickets y nadie lo ve.

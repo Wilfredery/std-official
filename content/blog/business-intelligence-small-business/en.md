@@ -9,8 +9,9 @@ sources:
   - dataStudio
 cta:
   title: "Want to see your whole business on one dashboard?"
-  text: "We help you define your KPIs, tidy your data and build a dashboard your team will actually use."
-  button: "Book your free consultation"
+  text: "Start without a budget or a data team: send us your Excel file and we'll send back a free descriptive dashboard of your numbers within 3 business days."
+  button: "Get your free dashboard"
+  href: "/free-dashboard/"
 ---
 
 If you run your business out of QuickBooks, a few spreadsheets and your own memory, you're in good company. Many small businesses make big calls (who to extend credit to, what to reorder, whether to hire) using numbers that arrive late, arrive incomplete, or disagree with each other.
