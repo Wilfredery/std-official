@@ -1,0 +1,278 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="560" role="img" aria-labelledby="t d" viewBox="0 0 691.2 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title id="t">November sales by category</title>
+<desc id="d">November sales by category: Oil and filters $11,800; Brakes $9,400; Batteries $8,100; Tires $7,300; Electrical $5,600; Accessories $3,900; Tools $2,500. Illustrative data from an auto parts store.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 691.2 403.2 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #16141d"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 138.24 350.784 
+L 656.64 350.784 
+L 656.64 76.608 
+L 138.24 76.608 
+z
+" style="fill: #211e2c"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 138.24 350.784 
+L 138.24 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="138.24" y="362.642281" transform="rotate(-0 138.24 362.642281)">$0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 204.803945 350.784 
+L 204.803945 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="204.803945" y="362.642281" transform="rotate(-0 204.803945 362.642281)">$2,000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 271.367889 350.784 
+L 271.367889 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="271.367889" y="362.642281" transform="rotate(-0 271.367889 362.642281)">$4,000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 337.931834 350.784 
+L 337.931834 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="337.931834" y="362.642281" transform="rotate(-0 337.931834 362.642281)">$6,000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 404.495778 350.784 
+L 404.495778 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="404.495778" y="362.642281" transform="rotate(-0 404.495778 362.642281)">$8,000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 471.059723 350.784 
+L 471.059723 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="471.059723" y="362.642281" transform="rotate(-0 471.059723 362.642281)">$10,000</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 537.623667 350.784 
+L 537.623667 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="537.623667" y="362.642281" transform="rotate(-0 537.623667 362.642281)">$12,000</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 604.187612 350.784 
+L 604.187612 76.608 
+" clip-path="url(#p39d214eab3)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="604.187612" y="362.642281" transform="rotate(-0 604.187612 362.642281)">$14,000</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="397.44" y="377.288219" transform="rotate(-0 397.44 377.288219)">November sales</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_17"/>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="331.208647" transform="rotate(-0 134.74 331.208647)">Tools</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_18"/>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="293.557452" transform="rotate(-0 134.74 293.557452)">Accessories</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19"/>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="255.906257" transform="rotate(-0 134.74 255.906257)">Electrical</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_20"/>
+     <g id="text_13">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="218.255063" transform="rotate(-0 134.74 218.255063)">Tires</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="180.603868" transform="rotate(-0 134.74 180.603868)">Batteries</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22"/>
+     <g id="text_15">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="142.952673" transform="rotate(-0 134.74 142.952673)">Brakes</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_23"/>
+     <g id="text_16">
+      <text style="font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #d4d4dc" x="134.74" y="105.301478" transform="rotate(-0 134.74 105.301478)">Oil and filters</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 138.24 338.321455 
+L 221.444931 338.321455 
+L 221.444931 314.977714 
+L 138.24 314.977714 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #5b4a8f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 138.24 300.67026 
+L 268.039692 300.67026 
+L 268.039692 277.326519 
+L 138.24 277.326519 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #5b4a8f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 138.24 263.019065 
+L 324.619045 263.019065 
+L 324.619045 239.675324 
+L 138.24 239.675324 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #5b4a8f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 138.24 225.36787 
+L 381.198398 225.36787 
+L 381.198398 202.02413 
+L 138.24 202.02413 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #5b4a8f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 138.24 187.716676 
+L 407.823975 187.716676 
+L 407.823975 164.372935 
+L 138.24 164.372935 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #5b4a8f"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 138.24 150.065481 
+L 451.090539 150.065481 
+L 451.090539 126.72174 
+L 138.24 126.72174 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #8b5cf6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 138.24 112.414286 
+L 530.967273 112.414286 
+L 530.967273 89.070545 
+L 138.24 89.070545 
+z
+" clip-path="url(#p39d214eab3)" style="fill: #8b5cf6"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 138.24 350.784 
+L 656.64 350.784 
+" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="226.437227" y="329.684897" transform="rotate(-0 226.437227 329.684897)">$2,500  ·  5%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="273.031988" y="292.033702" transform="rotate(-0 273.031988 292.033702)">$3,900  ·  8%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="329.611341" y="254.382507" transform="rotate(-0 329.611341 254.382507)">$5,600  ·  12%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="386.190693" y="216.731313" transform="rotate(-0 386.190693 216.731313)">$7,300  ·  15%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="412.816271" y="179.080118" transform="rotate(-0 412.816271 179.080118)">$8,100  ·  17%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="456.082835" y="141.428923" transform="rotate(-0 456.082835 141.428923)">$9,400  ·  19%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="535.959569" y="103.777728" transform="rotate(-0 535.959569 103.777728)">$11,800  ·  24%</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 17px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #f5f5f7" x="29.0304" y="38.304" transform="rotate(-0 29.0304 38.304)">November sales by category</text>
+  </g>
+  <g id="text_25">
+   <g id="patch_11">
+    <path d="M 615.758344 45.125719 
+L 656.946 45.125719 
+Q 665.046 45.125719 665.046 37.025719 
+L 665.046 34.615406 
+Q 665.046 26.515406 656.946 26.515406 
+L 615.758344 26.515406 
+Q 607.658344 26.515406 607.658344 34.615406 
+L 607.658344 37.025719 
+Q 607.658344 45.125719 615.758344 45.125719 
+z
+" style="fill: #211e2c; stroke: #363149; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <text style="font-weight: 700; font-size: 9px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="660.096" y="38.304" transform="rotate(-0 660.096 38.304)">EXAMPLE</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p39d214eab3">
+   <rect x="138.24" y="76.608" width="518.4" height="274.176"/>
+  </clipPath>
+ </defs>
+</svg>

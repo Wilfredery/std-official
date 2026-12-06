@@ -262,5 +262,23 @@
     "publisher": "Google Research",
     "year": 2026,
     "url": "https://research.google.com/colaboratory/faq.html"
+  },
+  "powerBiVisualsOverview": {
+    "title": "Overview of visualizations in Power BI",
+    "publisher": "Microsoft Learn",
+    "year": 2026,
+    "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualizations-overview"
+  },
+  "powerBiKpi": {
+    "title": "Key Performance Indicator (KPI) visuals",
+    "publisher": "Microsoft Learn",
+    "year": 2026,
+    "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-kpi"
+  },
+  "powerBiWaterfall": {
+    "title": "Waterfall charts in Power BI",
+    "publisher": "Microsoft Learn",
+    "year": 2026,
+    "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-waterfall-charts"
   }
 }

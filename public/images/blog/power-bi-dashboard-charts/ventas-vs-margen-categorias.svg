@@ -1,0 +1,315 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="560" role="img" aria-labelledby="t d" viewBox="0 0 691.2 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title id="t">Cuánto vende y cuánto deja cada categoría</title>
+<desc id="d">Ventas y margen bruto por categoría. Aceites y filtros: US$11.800, 32%; Frenos: US$9.400, 40%; Baterías: US$8.100, 24%; Llantas: US$7.300, 20%; Eléctrico: US$5.600, 41%; Accesorios: US$3.900, 55%; Herramientas: US$2.500, 45%. Margen promedio 34%. Datos ilustrativos de una tienda de repuestos de autos.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 691.2 403.2 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #16141d"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 76.032 346.752 
+L 656.64 346.752 
+L 656.64 72.576 
+L 76.032 72.576 
+z
+" style="fill: #211e2c"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 124.416 346.752 
+L 124.416 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="124.416" y="358.610281" transform="rotate(-0 124.416 358.610281)">US$2.000</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 221.184 346.752 
+L 221.184 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="221.184" y="358.610281" transform="rotate(-0 221.184 358.610281)">US$4.000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 317.952 346.752 
+L 317.952 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="317.952" y="358.610281" transform="rotate(-0 317.952 358.610281)">US$6.000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 414.72 346.752 
+L 414.72 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="414.72" y="358.610281" transform="rotate(-0 414.72 358.610281)">US$8.000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 511.488 346.752 
+L 511.488 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="511.488" y="358.610281" transform="rotate(-0 511.488 358.610281)">US$10.000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 608.256 346.752 
+L 608.256 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="608.256" y="358.610281" transform="rotate(-0 608.256 358.610281)">US$12.000</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="366.336" y="373.256219" transform="rotate(-0 366.336 373.256219)">Ventas de noviembre</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <path d="M 76.032 337.297655 
+L 656.64 337.297655 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="72.532" y="341.476796" transform="rotate(-0 72.532 341.476796)">10%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15">
+      <path d="M 76.032 290.025931 
+L 656.64 290.025931 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="72.532" y="294.205072" transform="rotate(-0 72.532 294.205072)">20%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17">
+      <path d="M 76.032 242.754207 
+L 656.64 242.754207 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="72.532" y="246.933348" transform="rotate(-0 72.532 246.933348)">30%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_19">
+      <path d="M 76.032 195.482483 
+L 656.64 195.482483 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="72.532" y="199.661623" transform="rotate(-0 72.532 199.661623)">40%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <path d="M 76.032 148.210759 
+L 656.64 148.210759 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="72.532" y="152.389899" transform="rotate(-0 72.532 152.389899)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_23">
+      <path d="M 76.032 100.939034 
+L 656.64 100.939034 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="72.532" y="105.118175" transform="rotate(-0 72.532 105.118175)">60%</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="41.795125" y="209.664" transform="rotate(-90 41.795125 209.664)">Margen bruto</text>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 76.032 224.020598 
+L 656.64 224.020598 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke-dasharray: 4,4; stroke-dashoffset: 0; stroke: #d4d4dc"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 342.144 346.752 
+L 342.144 72.576 
+" clip-path="url(#p171cd16ed4)" style="fill: none; stroke-dasharray: 2,3; stroke-dashoffset: 0; stroke: #a1a1b5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 76.032 346.752 
+L 76.032 72.576 
+" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 76.032 346.752 
+L 656.64 346.752 
+" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="me39384bec2" d="M 0 6.519202 
+C 1.728913 6.519202 3.387246 5.832298 4.609772 4.609772 
+C 5.832298 3.387246 6.519202 1.728913 6.519202 0 
+C 6.519202 -1.728913 5.832298 -3.387246 4.609772 -4.609772 
+C 3.387246 -5.832298 1.728913 -6.519202 0 -6.519202 
+C -1.728913 -6.519202 -3.387246 -5.832298 -4.609772 -4.609772 
+C -5.832298 -3.387246 -6.519202 -1.728913 -6.519202 0 
+C -6.519202 1.728913 -5.832298 3.387246 -4.609772 4.609772 
+C -3.387246 5.832298 -1.728913 6.519202 0 6.519202 
+z
+" style="stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </defs>
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#me39384bec2" x="598.5792" y="233.299862" style="fill: #2b9fd6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="598.5792" y="215.885254" transform="rotate(-0 598.5792 215.885254)">Aceites y filtros</text>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m32e5aab856" d="M 0 6.519202 
+C 1.728913 6.519202 3.387246 5.832298 4.609772 4.609772 
+C 5.832298 3.387246 6.519202 1.728913 6.519202 0 
+C 6.519202 -1.728913 5.832298 -3.387246 4.609772 -4.609772 
+C 3.387246 -5.832298 1.728913 -6.519202 0 -6.519202 
+C -1.728913 -6.519202 -3.387246 -5.832298 -4.609772 -4.609772 
+C -5.832298 -3.387246 -6.519202 -1.728913 -6.519202 0 
+C -6.519202 1.728913 -5.832298 3.387246 -4.609772 4.609772 
+C -3.387246 5.832298 -1.728913 6.519202 0 6.519202 
+z
+" style="stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </defs>
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#m32e5aab856" x="482.4576" y="195.482483" style="fill: #8b5cf6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="482.4576" y="178.067875" transform="rotate(-0 482.4576 178.067875)">Frenos</text>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#me39384bec2" x="419.5584" y="271.117241" style="fill: #2b9fd6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="419.5584" y="253.702633" transform="rotate(-0 419.5584 253.702633)">Baterías</text>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#me39384bec2" x="380.8512" y="290.025931" style="fill: #2b9fd6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="380.8512" y="272.611323" transform="rotate(-0 380.8512 272.611323)">Llantas</text>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#m32e5aab856" x="298.5984" y="190.75531" style="fill: #8b5cf6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="298.5984" y="173.340702" transform="rotate(-0 298.5984 173.340702)">Eléctrico</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#m32e5aab856" x="216.3456" y="124.574897" style="fill: #8b5cf6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="216.3456" y="107.160289" transform="rotate(-0 216.3456 107.160289)">Accesorios</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p171cd16ed4)">
+     <use xlink:href="#m32e5aab856" x="148.608" y="171.846621" style="fill: #8b5cf6; fill-opacity: 0.9; stroke: #f5f5f7; stroke-opacity: 0.9; stroke-width: 1.2"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #d4d4dc" x="148.608" y="154.432013" transform="rotate(-0 148.608 154.432013)">Herramientas</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #d4d4dc" x="85.7088" y="218.055188" transform="rotate(-0 85.7088 218.055188)">Margen promedio 34%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-style: italic; font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="642.1248" y="332.570483" transform="rotate(-0 642.1248 332.570483)">Vende mucho, deja poco</text>
+   </g>
+   <g id="text_24">
+    <text style="font-style: italic; font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="642.1248" y="96.211862" transform="rotate(-0 642.1248 96.211862)">Vende mucho y deja mucho</text>
+   </g>
+   <g id="text_25">
+    <text style="font-style: italic; font-size: 10.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #a1a1b5" x="85.7088" y="96.211862" transform="rotate(-0 85.7088 96.211862)">Deja mucho, vende poco</text>
+   </g>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 17px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #f5f5f7" x="29.0304" y="38.304" transform="rotate(-0 29.0304 38.304)">Cuánto vende y cuánto deja cada categoría</text>
+  </g>
+  <g id="text_27">
+   <g id="patch_5">
+    <path d="M 618.9885 45.125719 
+L 656.946 45.125719 
+Q 665.046 45.125719 665.046 37.025719 
+L 665.046 34.615406 
+Q 665.046 26.515406 656.946 26.515406 
+L 618.9885 26.515406 
+Q 610.8885 26.515406 610.8885 34.615406 
+L 610.8885 37.025719 
+Q 610.8885 45.125719 618.9885 45.125719 
+z
+" style="fill: #211e2c; stroke: #363149; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <text style="font-weight: 700; font-size: 9px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="660.096" y="38.304" transform="rotate(-0 660.096 38.304)">EJEMPLO</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p171cd16ed4">
+   <rect x="76.032" y="72.576" width="580.608" height="274.176"/>
+  </clipPath>
+ </defs>
+</svg>
