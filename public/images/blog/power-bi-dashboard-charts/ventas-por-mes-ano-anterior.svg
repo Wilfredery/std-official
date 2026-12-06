@@ -1,0 +1,309 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="560" role="img" aria-labelledby="t d" viewBox="0 0 691.2 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<title id="t">Ventas por mes: este año contra el anterior</title>
+<desc id="d">Ventas por mes en 2026 / 2025. Ene: US$38.200 / US$35.000; Feb: US$36.900 / US$34.100; Mar: US$41.500 / US$38.000; Abr: US$42.800 / US$39.600; May: US$44.000 / US$40.200; Jun: US$43.100 / US$41.000; Jul: US$39.400 / US$42.300; Ago: US$41.200 / US$40.800; Sep: US$43.900 / US$40.100; Oct: US$45.700 / US$42.000; Nov: US$48.600 / US$44.100. 2026 supera a 2025 en todos los meses salvo julio. Datos ilustrativos de una tienda de repuestos de autos.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 691.2 403.2 
+L 691.2 0 
+L 0 0 
+z
+" style="fill: #16141d"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 82.944 346.752 
+L 656.64 346.752 
+L 656.64 72.576 
+L 82.944 72.576 
+z
+" style="fill: #211e2c"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="103.251823" y="358.610281" transform="rotate(-0 103.251823 358.610281)">Ene</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="154.021381" y="358.610281" transform="rotate(-0 154.021381 358.610281)">Feb</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="204.790938" y="358.610281" transform="rotate(-0 204.790938 358.610281)">Mar</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="255.560496" y="358.610281" transform="rotate(-0 255.560496 358.610281)">Abr</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="306.330053" y="358.610281" transform="rotate(-0 306.330053 358.610281)">May</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="357.099611" y="358.610281" transform="rotate(-0 357.099611 358.610281)">Jun</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="407.869168" y="358.610281" transform="rotate(-0 407.869168 358.610281)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="458.638726" y="358.610281" transform="rotate(-0 458.638726 358.610281)">Ago</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="509.408283" y="358.610281" transform="rotate(-0 509.408283 358.610281)">Sep</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="560.177841" y="358.610281" transform="rotate(-0 560.177841 358.610281)">Oct</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="610.947398" y="358.610281" transform="rotate(-0 610.947398 358.610281)">Nov</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_12">
+      <path d="M 82.944 346.752 
+L 656.64 346.752 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="350.931141" transform="rotate(-0 79.444 350.931141)">US$30.000</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <path d="M 82.944 315.595636 
+L 656.64 315.595636 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="319.774777" transform="rotate(-0 79.444 319.774777)">US$32.500</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_16">
+      <path d="M 82.944 284.439273 
+L 656.64 284.439273 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="288.618413" transform="rotate(-0 79.444 288.618413)">US$35.000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_18">
+      <path d="M 82.944 253.282909 
+L 656.64 253.282909 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_15">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="257.46205" transform="rotate(-0 79.444 257.46205)">US$37.500</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_20">
+      <path d="M 82.944 222.126545 
+L 656.64 222.126545 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_16">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="226.305686" transform="rotate(-0 79.444 226.305686)">US$40.000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_22">
+      <path d="M 82.944 190.970182 
+L 656.64 190.970182 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23"/>
+     <g id="text_17">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="195.149322" transform="rotate(-0 79.444 195.149322)">US$42.500</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_24">
+      <path d="M 82.944 159.813818 
+L 656.64 159.813818 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25"/>
+     <g id="text_18">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="163.992959" transform="rotate(-0 79.444 163.992959)">US$45.000</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_26">
+      <path d="M 82.944 128.657455 
+L 656.64 128.657455 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27"/>
+     <g id="text_19">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="132.836595" transform="rotate(-0 79.444 132.836595)">US$47.500</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_28">
+      <path d="M 82.944 97.501091 
+L 656.64 97.501091 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29"/>
+     <g id="text_20">
+      <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="79.444" y="101.680232" transform="rotate(-0 79.444 101.680232)">US$50.000</text>
+     </g>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 11px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #a1a1b5" x="12.634" y="209.664" transform="rotate(-90 12.634 209.664)">Ventas por mes</text>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <path d="M 103.251823 284.439273 
+L 154.021381 295.655564 
+L 204.790938 247.051636 
+L 255.560496 227.111564 
+L 306.330053 219.634036 
+L 357.099611 209.664 
+L 407.869168 193.462691 
+L 458.638726 212.156509 
+L 509.408283 220.880291 
+L 560.177841 197.201455 
+L 610.947398 171.030109 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke-dasharray: 11,6.6; stroke-dashoffset: 0; stroke: #a1a1b5; stroke-width: 2.2"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 103.251823 244.559127 
+L 154.021381 260.760436 
+L 204.790938 203.432727 
+L 255.560496 187.231418 
+L 306.330053 172.276364 
+L 357.099611 183.492655 
+L 407.869168 229.604073 
+L 458.638726 207.171491 
+L 509.408283 173.522618 
+L 560.177841 151.090036 
+L 610.947398 114.948655 
+" clip-path="url(#p9276c35a89)" style="fill: none; stroke: #8b5cf6; stroke-width: 2.8; stroke-linecap: square"/>
+    <defs>
+     <path id="mb4e19a8c03" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #8b5cf6"/>
+    </defs>
+    <g clip-path="url(#p9276c35a89)">
+     <use xlink:href="#mb4e19a8c03" x="103.251823" y="244.559127" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="154.021381" y="260.760436" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="204.790938" y="203.432727" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="255.560496" y="187.231418" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="306.330053" y="172.276364" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="357.099611" y="183.492655" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="407.869168" y="229.604073" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="458.638726" y="207.171491" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="509.408283" y="173.522618" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="560.177841" y="151.090036" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+     <use xlink:href="#mb4e19a8c03" x="610.947398" y="114.948655" style="fill: #8b5cf6; stroke: #8b5cf6"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 82.944 346.752 
+L 82.944 72.576 
+" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 82.944 346.752 
+L 656.64 346.752 
+" style="fill: none; stroke: #363149; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #c4b5fd" x="618.562832" y="118.259905" transform="rotate(-0 618.562832 118.259905)">2026</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 12px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #a1a1b5" x="618.562832" y="174.341359" transform="rotate(-0 618.562832 174.341359)">2025</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 394.734779 289.200866 
+Q 401.086728 260.379138 407.438677 231.55741 
+" style="fill: none; stroke: #d4d4dc; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: middle; fill: #f5f5f7" x="392.638301" y="301.886836" transform="rotate(-0 392.638301 301.886836)">Julio: −6,9% contra 2025</text>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 17px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: start; fill: #f5f5f7" x="29.0304" y="38.304" transform="rotate(-0 29.0304 38.304)">Ventas por mes: este año contra el anterior</text>
+  </g>
+  <g id="text_26">
+   <g id="patch_6">
+    <path d="M 618.9885 45.125719 
+L 656.946 45.125719 
+Q 665.046 45.125719 665.046 37.025719 
+L 665.046 34.615406 
+Q 665.046 26.515406 656.946 26.515406 
+L 618.9885 26.515406 
+Q 610.8885 26.515406 610.8885 34.615406 
+L 610.8885 37.025719 
+Q 610.8885 45.125719 618.9885 45.125719 
+z
+" style="fill: #211e2c; stroke: #363149; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <text style="font-weight: 700; font-size: 9px; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; text-anchor: end; fill: #a1a1b5" x="660.096" y="38.304" transform="rotate(-0 660.096 38.304)">EJEMPLO</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9276c35a89">
+   <rect x="82.944" y="72.576" width="573.696" height="274.176"/>
+  </clipPath>
+ </defs>
+</svg>
