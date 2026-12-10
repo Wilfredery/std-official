@@ -51,7 +51,7 @@ In January it ran its New Year promotion with no joining fee. 196 new members si
 
 The data is illustrative, but the pattern is the one we see in businesses with repeat customers: gyms, yoga studios, schools, subscription services and coffee shops with a loyalty app.
 
-## How to do a cohort analysis in Excel, step by step
+## How to do a cohort analysis step by step (in Excel)
 
 You can do it in Excel or Google Sheets, no coding needed. Here are the steps, with the formulas in English.
 
@@ -123,6 +123,10 @@ A business that retains fewer customers but the best ones can be better off than
 - **Doing it only once.** Add the new cohort every month. The value is in watching the table change over time.
 
 ## Frequently asked questions
+
+### How do you do a cohort analysis?
+
+Group your customers by the month of their first purchase. Count how many of them come back in each following month, then divide by the size of the group to get a retention percentage. Put the groups in rows and the months in columns, and color the table as a heatmap. Compare each cohort with the one before it.
 
 ### What is a good customer retention rate?
 

@@ -39,9 +39,9 @@ An AI agent pairs a language model (like the ones behind ChatGPT or Gemini) with
 
 These risks aren't theoretical. The OWASP Top 10 for LLM Applications 2025 ranks prompt injection first (LLM01) and includes "excessive agency" (LLM06): giving an AI system more functions, permissions or autonomy than it needs. And IBM's 2025 Cost of a Data Breach Report found that 97% of organizations that suffered an AI-related security incident said they lacked proper AI access controls.
 
-## Risks of AI agents accessing user data
+## What are the risks of AI agents accessing user data?
 
-Account access is one risk. The data inside those accounts is the other. When an agent opens your inbox, drive or accounting system, it sees everything the account sees: customer names, invoices, contracts, bank details and private messages.
+The main risks are that data leaves your systems, the agent reads more than it needs, hidden instructions pull it out and errors spread it. Account access is one risk. The data inside those accounts is the other. When an agent opens your inbox, drive or accounting system, it sees everything the account sees: customer names, invoices, contracts, bank details and private messages.
 
 - **Data leaves your systems.** To reason about a document, the agent usually sends its content to an AI provider. Check what the provider keeps, for how long and whether it trains on your data. Business plans usually offer stricter terms than free ones.
 - **Agents read more than they need.** An agent asked to find one invoice may open hundreds of messages. Limit it to the folders, labels or shared drives the task requires.
@@ -62,9 +62,9 @@ Business accounts are better suited to agents because someone can manage them:
 
 If you do use an agent with a personal account, keep it to low-stakes tasks, never reuse your main password for it, and don't connect banking or payment accounts. Keep work data out of personal accounts altogether.
 
-## Example: AI agents in accounts payable
+## What are the risks of using AI agents in accounts payable?
 
-Accounts payable looks like a perfect job for an agent: read invoices from an inbox, match them to purchase orders, enter them in the accounting system and schedule payment. It's also where a mistake costs real money. A fake invoice with hidden instructions, or a changed bank account number, can reach a payment if nobody checks.
+The main risks are paying a fake invoice, a changed bank account number and payments nobody approved. Accounts payable looks like a perfect job for an agent: read invoices from an inbox, match them to purchase orders, enter them in the accounting system and schedule payment. It's also where a mistake costs real money. A fake invoice with hidden instructions, or a changed bank account number, can reach a payment if nobody checks.
 
 A safer setup:
 
@@ -100,6 +100,18 @@ Yes, if you give it a way in: a saved login, an authorized connection (such as "
 ### Can an AI agent fill out forms for me?
 
 Yes. Filling forms is one of the most common agent tasks, from supplier onboarding to web forms. The risk is in what it submits. Have it prepare the form and let a person review and send anything that commits money, signs something or shares sensitive data.
+
+### Is it safe to give AI agents access to project data?
+
+It can be, with limits. Give the agent its own account, restrict it to the project folders or workspaces the task needs and keep it read-only at first. Check what your AI provider stores and whether it trains on your data. Keep client contracts, credentials and financial files out of its reach unless the task requires them.
+
+### What happens when AI agents start filling out forms?
+
+They fill them quickly, so a wrong entry repeats at machine speed, and a malicious page can trick them into entering data they shouldn't. Let the agent draft the form with sample or approved data. Have a person review and submit anything that commits money, signs something or shares sensitive details.
+
+### Should an exchange connection built for AI agents ever allow withdrawals?
+
+No, not by default. Create a separate API key for the agent with read-only or trading permissions, turn withdrawals off and limit the key to approved IP addresses. If a withdrawal is ever needed, a person should approve it each time. A leaked key or a hidden instruction should never be able to move funds out.
 
 ### Can an AI agent create accounts for me?
 

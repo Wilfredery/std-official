@@ -51,7 +51,7 @@ En enero hizo su promoción de Año Nuevo, sin cuota de inscripción. Entraron 1
 
 Los datos son ilustrativos, pero el patrón es el que vemos en negocios con clientes recurrentes: gimnasios, estudios de yoga, academias, servicios de suscripción y cafeterías con app de lealtad.
 
-## Cómo hacer un análisis de cohortes en Excel paso a paso
+## Cómo hacer un análisis de cohortes paso a paso (en Excel)
 
 Se puede hacer en Excel o Google Sheets, sin programar. Estos son los pasos, con las fórmulas en español (en la versión en inglés de Excel los nombres cambian, pero la lógica es la misma).
 
@@ -123,6 +123,10 @@ Un negocio que retiene menos clientes pero los mejores puede estar mejor que uno
 - **Hacerlo una sola vez.** Agrega la cohorte nueva cada mes. El valor está en ver cómo cambia la tabla con el tiempo.
 
 ## Preguntas frecuentes
+
+### ¿Cómo hacer un análisis de cohortes?
+
+Agrupa a tus clientes por el mes de su primera compra. Cuenta cuántos de ellos vuelven en cada mes siguiente y divide entre el tamaño del grupo para obtener un porcentaje de retención. Pon los grupos en filas y los meses en columnas, y colorea la tabla como un mapa de calor. Compara cada cohorte con la anterior.
 
 ### ¿Cuál es una buena tasa de retención de clientes?
 

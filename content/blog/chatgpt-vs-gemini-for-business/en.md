@@ -42,7 +42,7 @@ This guide compares the business plans, not benchmarks, because models change ev
 
 Keep in mind that you're comparing different things. Google Workspace is your email, storage, calendar and video calls with AI included. ChatGPT Business is an AI workspace that connects to the tools you already have. For a team of 10 already on Workspace Business Standard, Gemini costs nothing extra; adding ChatGPT Business would be about $200 a month on annual billing.
 
-## Where each one shines
+## ChatGPT vs Gemini for work: where each one shines
 
 **Gemini works inside your Google tools.** It summarizes a long thread in Gmail, drafts in Docs, takes notes in Meet, finds files in Drive and helps analyze data in Sheets, without copying and pasting between apps. It's at its best when your work already lives in Google.
 
@@ -55,6 +55,14 @@ Features change often on both sides, so test them with your own tasks before dec
 On OpenAI's personal plans (Free, Go, Plus and Pro), conversations can be used to train its models unless the user turns that off. ChatGPT Business doesn't train on your company's data by default. Google says company data in Workspace is not used to train its models.
 
 The biggest risk usually isn't the tool you choose. It's employees pasting customer or financial data into personal accounts the company doesn't control. Whichever you pick, give the team company accounts and a short policy on what can and can't be shared. We explain how in [AI governance for small teams: write a data policy before you deploy AI](/en/blog/ai-governance-data-policy/).
+
+## Gemini vs ChatGPT for HR: where each helps and what to keep out
+
+Both handle the writing-heavy side of HR well: job descriptions, interview question lists, onboarding checklists, first drafts of policies and routine employee emails. Gemini fits if your HR team already works in Gmail, Docs and Sheets. ChatGPT Business fits if you want shared projects and a custom assistant for the team. The data rules matter more than the tool.
+
+- **Screening candidates:** don't let either tool rank or reject applicants on its own. AI can reproduce bias, and some places regulate automated hiring decisions. Use it to summarize, and keep a person in charge of the decision.
+- **Employee data:** salaries, performance reviews and health information belong only in company accounts, never in personal ones. Check which data your plan keeps out of training before you paste anything.
+- **Legal text:** have a labor-law professional review any policy or contract the AI drafts.
 
 ## How to decide in two weeks
 
@@ -75,6 +83,10 @@ Neither wins every time. Both handle everyday business work well. Gemini is bett
 ### Which is more reliable, ChatGPT or Gemini?
 
 Both can state wrong things with confidence, so neither is reliable enough to skip a human check. Reliability also changes by task and by model version. In your pilot, count how often each one needs correcting on your own tasks, and have a person review figures, names and anything legal or financial before it goes out.
+
+### Which is better for HR, Gemini or ChatGPT?
+
+Neither wins on its own. For HR writing, such as job descriptions, onboarding guides and policy drafts, both do the job. Pick the one that fits the tools your HR team already uses: Gemini inside Google Workspace, or ChatGPT Business for shared projects. Use company accounts, and keep a person in charge of hiring and performance decisions.
 
 ### How much do ChatGPT and Gemini cost for a business?
 

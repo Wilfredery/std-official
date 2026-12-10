@@ -55,7 +55,7 @@ La dueña siente que la agenda está llena, pero ve caras nuevas todo el tiempo 
 
 Los datos son ilustrativos, pero el patrón es el que vemos en negocios de servicios con clientes recurrentes: salones, barberías, spas, talleres mecánicos, veterinarias o gimnasios.
 
-## Cómo hacer el análisis paso a paso
+## Cómo hacer un análisis RFM paso a paso
 
 Igual que el de Pareto, se puede hacer en Excel o Google Sheets.
 
@@ -126,6 +126,16 @@ Para los 255 clientes perdidos, el salón envía una sola campaña de bajo costo
 - **Usar notas fijas copiadas de otro negocio.** Que un cliente no vuelva en 60 días es normal en un salón y alarmante en una cafetería. Por eso las notas del 1 al 5 se calculan comparando a tus propios clientes.
 - **Hacerlo una sola vez.** Los clientes cambian de segmento todos los meses. Repite el análisis cada mes o cada trimestre y mira quién pasó de campeón a en riesgo.
 - **No registrar al cliente en cada venta.** Sin el nombre o el teléfono del cliente en cada compra, no hay RFM. Si hoy vendes sin identificar al cliente, empieza por ahí: un programa de lealtad o pedir el teléfono en caja alcanza.
+
+## Preguntas frecuentes
+
+### ¿Cómo hacer un análisis RFM?
+
+Exporta un año de ventas con cliente, fecha y monto. Para cada cliente, calcula qué tan reciente fue su última compra (recencia), cuántas veces compró (frecuencia) y cuánto gastó (monto). Califica cada uno del 1 al 5 y agrupa a los clientes en segmentos como campeones, en riesgo y perdidos. Define una acción para cada segmento.
+
+### ¿Qué significan R, F y M?
+
+R es la recencia, los días desde la última compra. F es la frecuencia, cuántas compras hubo en el periodo. M es el monto, lo gastado en total. Un cliente que compró hace poco, seguido y por un monto alto saca nota alta en las tres. Uno que no vuelve hace meses saca nota baja en recencia, aunque alguna vez haya gastado mucho.
 
 ## Qué viene en la serie
 

@@ -49,7 +49,7 @@ Empieza con tres a cinco indicadores (KPI), no con treinta. Casi toda empresa ne
 
 Cada indicador necesita una definición escrita. ¿La «venta» incluye o no el ITBIS? ¿Se cuenta por fecha de la factura o por fecha de cobro? ¿Se mide en pesos, en dólares o convertida? Si no lo defines, cada área tendrá su propia versión del número y volverás al problema de las reuniones.
 
-## Un plan para empezar en 6 pasos
+## Cómo hacer business intelligence en una pyme: un plan en 6 pasos
 
 1. Escribe las decisiones, no los gráficos: anota las cinco preguntas que más te gustaría poder contestar en 30 segundos, como «¿qué clientes me deben más de 30 días?» o «¿qué productos no se han vendido en 60 días?».
 2. Elige tus indicadores y defínelos por escrito: nombre, fórmula, fuente de los datos y quién responde por él.
@@ -64,7 +64,7 @@ No necesitas un almacén de datos ni un equipo de ingenieros para empezar. La ma
 
 ¿Cuál elegir? La que mejor se conecte con los sistemas que ya usas y que tu equipo pueda mantener. La herramienta importa menos que tener indicadores bien definidos y datos ordenados. Comparamos las cuatro por precio, límites y mantenimiento, con un ejemplo de costo para un equipo de 10 personas, en [las mejores herramientas de BI para pymes](/es/blog/business-intelligence-tools-small-business/).
 
-## Costos de implementar BI: cuánto esfuerzo implica
+## Costos de implementar business intelligence: cuánto esfuerzo implica
 
 Con honestidad: las licencias suelen ser la parte más barata. El costo real es tiempo: definir indicadores, ordenar datos, conectar sistemas y mantener todo funcionando cuando cambia un proceso o un sistema.
 
@@ -84,10 +84,18 @@ Elige una decisión que hoy tomas a ciegas, define dos o tres indicadores para m
 
 ## Preguntas frecuentes
 
-### ¿Hay que saber programar para usar business intelligence?
+### ¿Hay que saber programar para usar inteligencia de negocios (business intelligence)?
 
-No. Power BI, Data Studio y Excel con Power Query se usan con el ratón. Lo que más pesa es definir indicadores y ordenar datos. Saber fórmulas de Excel ayuda; programar solo hace falta en casos avanzados.
+No. Power BI, Data Studio y Excel con Power Query se usan con el ratón, sin escribir código. Lo que más pesa es definir indicadores y ordenar datos. Saber fórmulas de Excel ayuda; programar solo hace falta en casos avanzados.
 
 ### ¿Cuánto cuesta implementar business intelligence en una pyme?
 
 Las licencias suelen ser lo más barato: Power BI Desktop es gratis, Power BI Pro cuesta US$14 por usuario al mes con pago anual y Data Studio tiene un nivel de autoservicio sin costo. Lo que más cuesta es el tiempo, como vimos arriba.
+
+### ¿Es recomendable invertir en software de análisis de datos para una pyme?
+
+Casi siempre sí, si cambia una decisión que tomas cada semana, como a quién cobrarle o qué reponer. Power BI Desktop es gratis y Power BI Pro cuesta US$14 por usuario al mes con pago anual. El costo real es el tiempo para definir indicadores, así que empieza gratis y mide un resultado.
+
+### ¿Hay business intelligence en la nube para pymes, por ejemplo en Costa Rica?
+
+Sí. Power BI y Data Studio publican los reportes en línea, así que tu equipo los abre desde el navegador, en Costa Rica o en cualquier país, sin instalar servidores. Si tus datos están en un archivo local, una puerta de enlace mantiene el reporte al día. Revisa las normas de protección de datos de tu país antes de subir datos de clientes.

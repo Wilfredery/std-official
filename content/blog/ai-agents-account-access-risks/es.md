@@ -39,9 +39,9 @@ Un agente de IA combina un modelo de lenguaje (como los que usan ChatGPT o Gemin
 
 Estos riesgos no son teóricos. La lista OWASP Top 10 para aplicaciones de LLM 2025 pone la inyección de prompts en el primer lugar (LLM01) e incluye la "agencia excesiva" (LLM06), es decir, darle a un sistema de IA más funciones, permisos o autonomía de los que necesita. Y el informe Cost of a Data Breach 2025 de IBM encontró que el 97% de las organizaciones afectadas por un incidente de seguridad relacionado con IA dijo no tener controles de acceso adecuados para la IA.
 
-## Riesgos de que los agentes de IA accedan a datos de usuarios
+## ¿Cuáles son los riesgos de que los agentes de IA accedan a datos de usuarios?
 
-El acceso a las cuentas es un riesgo. Los datos dentro de esas cuentas son el otro. Cuando un agente abre tu correo, tu unidad de archivos o tu sistema contable, ve todo lo que ve la cuenta: nombres de clientes, facturas, contratos, datos bancarios y mensajes privados.
+Los principales riesgos son que los datos salgan de tus sistemas, que el agente lea más de lo necesario, que instrucciones ocultas los extraigan y que los errores los propaguen. El acceso a las cuentas es un riesgo. Los datos dentro de esas cuentas son el otro. Cuando un agente abre tu correo, tu unidad de archivos o tu sistema contable, ve todo lo que ve la cuenta: nombres de clientes, facturas, contratos, datos bancarios y mensajes privados.
 
 - **Los datos salen de tus sistemas.** Para razonar sobre un documento, el agente suele enviar su contenido a un proveedor de IA. Revisa qué conserva el proveedor, por cuánto tiempo y si entrena sus modelos con tus datos. Los planes para empresas suelen tener condiciones más estrictas que los gratuitos.
 - **Los agentes leen más de lo necesario.** Un agente al que le pides buscar una factura puede abrir cientos de mensajes. Limítalo a las carpetas, etiquetas o unidades compartidas que la tarea necesita.
@@ -62,9 +62,9 @@ Las cuentas de empresa son más adecuadas para los agentes porque alguien puede 
 
 Si de todos modos usas un agente con una cuenta personal, limítalo a tareas de bajo riesgo, no reutilices tu contraseña principal y no conectes cuentas bancarias ni de pagos. Y mantén los datos de trabajo fuera de las cuentas personales.
 
-## Ejemplo: agentes de IA en cuentas por pagar
+## ¿Cuáles son los riesgos de usar agentes de IA en cuentas por pagar?
 
-Cuentas por pagar parece el trabajo ideal para un agente: leer facturas del correo, cruzarlas con las órdenes de compra, registrarlas en el sistema contable y programar el pago. También es donde un error cuesta dinero real. Una factura falsa con instrucciones escondidas, o un número de cuenta bancaria modificado, puede llegar hasta un pago si nadie lo revisa.
+Los principales riesgos son pagar una factura falsa, un número de cuenta bancaria modificado y pagos que nadie aprobó. Cuentas por pagar parece el trabajo ideal para un agente: leer facturas del correo, cruzarlas con las órdenes de compra, registrarlas en el sistema contable y programar el pago. También es donde un error cuesta dinero real. Una factura falsa con instrucciones escondidas, o un número de cuenta bancaria modificado, puede llegar hasta un pago si nadie lo revisa.
 
 Una configuración más segura:
 
@@ -100,6 +100,18 @@ Sí, si le das una forma de entrar: un usuario y contraseña guardados, una cone
 ### ¿Puede un agente de IA llenar formularios por mí?
 
 Sí. Llenar formularios es de las tareas más comunes de un agente, desde el alta de proveedores hasta formularios web. El riesgo está en lo que envía. Haz que prepare el formulario y que una persona revise y envíe todo lo que comprometa dinero, firme algo o comparta datos sensibles.
+
+### ¿Es seguro darle a un agente de IA acceso a los datos de un proyecto?
+
+Puede serlo, con límites. Dale al agente su propia cuenta, restríngelo a las carpetas o espacios del proyecto que la tarea necesita y déjalo solo con permiso de lectura al principio. Revisa qué guarda tu proveedor de IA y si entrena con tus datos. Deja fuera de su alcance los contratos de clientes, las credenciales y los archivos financieros, salvo que la tarea los requiera.
+
+### ¿Qué pasa cuando los agentes de IA empiezan a llenar formularios?
+
+Los llenan rápido, así que un dato equivocado se repite a velocidad de máquina, y una página maliciosa puede engañarlos para que escriban datos que no deben. Deja que el agente redacte el formulario con datos de prueba o aprobados. Haz que una persona revise y envíe todo lo que comprometa dinero, firme algo o comparta datos sensibles.
+
+### ¿Debería una conexión a un exchange hecha para agentes de IA permitir retiros?
+
+No, por defecto no. Crea una clave de API aparte para el agente con permiso de solo lectura o de operación, desactiva los retiros y limítala a direcciones IP aprobadas. Si alguna vez hace falta un retiro, que una persona lo apruebe cada vez. Una clave filtrada o una instrucción oculta nunca deberían poder sacar fondos.
 
 ### ¿Puede un agente de IA crear cuentas por mí?
 

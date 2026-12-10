@@ -24,7 +24,7 @@ Business intelligence means pulling your company's data (sales, inventory, invoi
 
 It isn't the same as the disciplines it's often mixed up with. BI describes what happened and what's happening; data analysis digs into why (for example, why the margin on one product line dropped); and machine learning and AI predict or automate. For almost every small business, BI is the useful first step: without a reliable version of your numbers, everything else is built on sand.
 
-## Why small business intelligence matters
+## Why business intelligence for small businesses matters
 
 Small businesses are most of the U.S. economy. The SBA Office of Advocacy's 2026 FAQ counts 36,207,130 small businesses in the country and reports that they employ 62.3 million people, or 45.9 percent of private-sector workers. Most of those owners don't have a data team. You don't need one to do better: you need a few well-defined numbers, in one place, that you trust.
 
@@ -49,7 +49,7 @@ Start with three to five KPIs, not thirty. Nearly every business needs sales by 
 
 Every KPI needs a written definition. Does "revenue" include sales tax? Is it net of refunds? Is it counted when you invoice or when you get paid? If you don't decide, each team will have its own version of the number and you'll be back to the argument in the meeting.
 
-## A 6-step plan to get started
+## How to do business intelligence for a small business: a 6-step plan
 
 1. Write down decisions, not charts: list the five questions you'd most like to answer in 30 seconds, like "which customers owe me more than 30 days?" or "which products haven't sold in 60 days?"
 2. Pick your KPIs and define them in writing: name, formula, data source and who is accountable for each one.
@@ -95,3 +95,11 @@ Not always. If one person tracks a few numbers in a single spreadsheet and they 
 ### How do I apply BI in a small sales company?
 
 Follow the six steps above and start with sales by rep, sales by customer and overdue invoices, as in the example.
+
+### Is business intelligence software worth the investment for a small business?
+
+Usually yes, if it changes a decision you make every week, such as who to chase for payment or what to reorder. The licenses are cheap: Power BI Desktop is free and Power BI Pro is $14 per user per month billed yearly. The real cost is the time to define KPIs and tidy data, so start free and measure one result.
+
+### Does business intelligence have to run in the cloud?
+
+No, but the cloud makes sharing easier. Power BI and Data Studio publish reports online so your team can open them in a browser without installing servers. If your data lives in a local file, a small gateway program keeps the online report current. Check your country's data protection rules before uploading customer data.

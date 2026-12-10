@@ -18,7 +18,7 @@ Ya sabes qué es la inteligencia de negocios y, si leíste nuestra [comparativa 
 
 Este artículo cierra la serie que empezó con nuestra [guía práctica de inteligencia de negocios para pymes](/es/blog/business-intelligence-small-business/). Aquí no comparamos software, hablamos de resultados. Cada beneficio viene con un ejemplo y con la herramienta que lo hace posible.
 
-## Del tablero a la decisión
+## Los beneficios de la inteligencia de negocios para tu empresa: del tablero a la decisión
 
 Un tablero no le hace ganar dinero a nadie. Lo que genera el beneficio es la decisión que tomas gracias a él: cobrar una factura a tiempo, reponer un producto antes de que se agote o dejar de empujar una línea que no deja margen.
 
@@ -26,7 +26,7 @@ Los problemas que esas decisiones atacan son muy comunes. En la encuesta de cré
 
 Ninguna herramienta baja tus costos ni te trae clientes por sí sola. Lo que sí hace la inteligencia de negocios es mostrarte esos problemas a tiempo, con números en los que confías, para que actúes antes de que se vuelvan urgentes.
 
-## Los 5 beneficios concretos
+## Los 5 beneficios y ventajas clave de un software de inteligencia de negocios
 
 ![Tabla que relaciona cinco beneficios de la inteligencia de negocios para pymes con la herramienta que los logra: menos horas en reportes con Excel y Power Query, control de caja con Power BI o Data Studio, inventario con Power BI o Metabase, margen por cliente con cualquiera de las cuatro y una sola versión de los números con una herramienta que se pueda compartir](/images/blog/business-intelligence-benefits-small-business/beneficios-bi-por-herramienta.svg "Cada beneficio depende más de tus datos que de la herramienta.")
 
@@ -101,6 +101,20 @@ No necesitas mejorar los cinco a la vez. Si uno se mueve en la dirección correc
 - Nadie es dueño del tablero: si no hay una persona responsable de que funcione y se actualice, se abandona en semanas.
 - No hay rutina: sin un momento fijo para mirarlo, por ejemplo 30 minutos cada lunes, el tablero se vuelve decoración.
 - Esperar que la herramienta decida: la inteligencia de negocios te muestra qué pasa; decidir sigue siendo tu trabajo.
+
+## Preguntas frecuentes
+
+### ¿Cuáles son las principales ventajas de los sistemas de inteligencia de negocios?
+
+Las principales ventajas son menos tiempo armando reportes, más control de la caja y del inventario, saber qué clientes y productos dejan margen y tener una sola versión de los números. Todas dependen de datos ordenados y de un tablero que tenga dueño, no solo del software.
+
+### ¿Una pyme necesita un tablero de inteligencia de negocios?
+
+Sí, cuando cada semana respondes las mismas preguntas (quién nos debe, qué se está agotando, qué deja margen) con varias hojas de cálculo. Un tablero las responde en un solo lugar y te ahorra el copiar y pegar mensual. Si tienes pocas transacciones, un Excel bien llevado basta. Empieza con 3 a 5 indicadores.
+
+### ¿Qué beneficios tiene la inteligencia de negocios en la banca?
+
+Los bancos y las cooperativas la usan para ver en una sola vista la morosidad de los préstamos, el desempeño de cada sucursal y la rentabilidad por cliente, y así detectar problemas a tiempo. Es la misma lógica de una pyme que sigue sus facturas vencidas y su margen por cliente. Una financiera pequeña puede empezar con un tablero de préstamos vencidos por antigüedad.
 
 ## Tu siguiente paso
 

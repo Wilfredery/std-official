@@ -35,7 +35,7 @@ Las cuatro tienen la misma causa: los datos, los cálculos y el dashboard están
 2. **Cálculos:** tablas dinámicas y fórmulas que leen de esa tabla por su nombre.
 3. **Dashboard:** gráficos, números clave y segmentaciones. Es la única hoja que la mayoría abre.
 
-## Paso a paso
+## Cómo actualizar un dashboard en Excel automáticamente, paso a paso
 
 1. **Trae los datos con Power Query en vez de copiar y pegar.** En Datos > Obtener datos, conéctate a tu exportación en CSV, a una carpeta de archivos, a una base de datos o a un archivo en OneDrive o SharePoint. Power Query guarda cada paso de limpieza (quitar columnas, corregir fechas, filtrar filas) y lo repite cada vez que actualizas.
 2. **Cárgalos como tabla.** Las tablas de Excel crecen cuando llegan filas nuevas, y las fórmulas, tablas dinámicas y gráficos que apuntan a la tabla incluyen esas filas solos. Si todavía no usas Power Query, selecciona los datos y presiona Ctrl+T.
@@ -44,6 +44,14 @@ Las cuatro tienen la misma causa: los datos, los cálculos y el dashboard están
 5. **Activa la actualización automática.** Ve a Datos > Consultas y conexiones, abre la pestaña Conexiones, haz clic derecho en la consulta y elige Propiedades. En la pestaña Uso, marca **Actualizar al abrir el archivo** y, si el archivo pasa abierto durante el día, **Actualizar cada** con la cantidad de minutos. Para actualizar todo a mano, presiona Ctrl+Alt+F5 (Actualizar todo).
 
 Dos detalles que conviene saber: estas opciones funcionan en Excel de escritorio mientras el libro está abierto, así que un archivo que nadie abre no se actualiza. Y si Excel tiene deshabilitados los datos externos en una computadora, hay que habilitar las conexiones desde la barra del Centro de confianza o guardar el archivo en una ubicación de confianza.
+
+## Cómo crear una base de datos en Excel que se actualice sola
+
+Una "base de datos" de Excel que se actualiza sola es una tabla alimentada con Power Query. Da formato de tabla a tus datos (Ctrl+T), importa la fuente en Datos > Obtener datos (CSV, una carpeta de archivos o una base de datos) y configura la consulta para que se actualice al abrir el archivo. Las filas nuevas entran a la tabla y todo lo construido sobre ella se actualiza.
+
+- **Una tabla por tipo de registro:** ventas, clientes, productos. Una fila por registro, una columna por campo, sin filas vacías ni celdas combinadas.
+- **Agrega los registros nuevos al final de la tabla.** La tabla crece sola y las fórmulas que usan nombres de columna, como `Ventas[Monto]`, incluyen las filas nuevas.
+- **Revisa la fuente, no solo el archivo.** La actualización solo trae lo que el CSV o la base de datos ya tiene.
 
 ## Señales de que Excel ya no te alcanza
 
@@ -70,6 +78,16 @@ La actualización programada también tiene límites según la licencia. Los mod
 
 Para configurarlo: publica el reporte desde Power BI Desktop, abre la configuración del modelo semántico en el servicio de Power BI, elige la conexión de puerta de enlace si el archivo es local y activa **Configurar una programación de actualización**.
 
+## Cómo vincular Excel con Power BI para que se actualice solo
+
+1. **Da formato de tabla a los datos** y guarda el libro en OneDrive para trabajo o escuela o en SharePoint Online.
+2. **Conéctate desde Power BI Desktop.** Usa Obtener datos y elige el libro y tu tabla. Si el archivo está en OneDrive o SharePoint, conéctate con su vínculo web en vez de una ruta local, así el servicio de Power BI llega a él sin puerta de enlace.
+3. **Arma el reporte y publícalo** en el servicio de Power BI.
+4. **Configura las credenciales y la programación.** En la configuración del modelo semántico, inicia sesión en el origen de datos y activa **Configurar una programación de actualización**.
+5. **Guarda los cambios en Excel como siempre.** Power BI los toma en la siguiente actualización y el historial te avisa si alguna falló.
+
+Si el archivo se queda en una computadora local, el paso 4 también necesita la puerta de enlace que vimos arriba.
+
 ## Qué agrega Power BI y cuánto cuesta
 
 - **Power BI Desktop se descarga gratis** para crear reportes. Con una cuenta gratis puedes crearlos, pero para compartirlos necesitas una licencia de pago.
@@ -84,3 +102,13 @@ La buena noticia: Power BI limpia los datos con el mismo Power Query que aprendi
 Quédate en Excel mientras una sola persona sea responsable del reporte, los datos vengan de una o dos fuentes y te baste con actualizar al abrir el archivo. Pasa a Power BI cuando el dashboard se convierta en una herramienta compartida del equipo. En los dos casos, la estructura importa más que la herramienta: datos limpios en un solo lugar, cálculos que leen de ellos y un dashboard donde nadie escribe a mano.
 
 Si apenas estás empezando con los indicadores, nuestra [guía práctica de inteligencia de negocios para pymes](/es/blog/business-intelligence-small-business/) te ayuda a elegir qué medir primero.
+
+## Preguntas frecuentes
+
+### ¿Puede Excel crear dashboards de marketing que se actualicen automáticamente?
+
+Sí. Exporta tus cifras de anuncios y de la web a CSV, o a una carpeta, y tráelas a Excel con Power Query. Cada actualización repite tus pasos de limpieza y actualiza las tablas dinámicas y los gráficos. Eso sí, el archivo tiene que estar abierto. Si el dashboard debe actualizarse con una programación sin que nadie lo abra, pásalo a Power BI.
+
+### ¿Un tablero de control debe actualizarse manualmente cada mes?
+
+No. Un tablero construido sobre una tabla y Power Query se actualiza con un clic, o solo al abrir el archivo, así que nadie copia datos cada mes. Lo que sigue siendo manual es asegurarte de que la exportación de origen esté al día. Cuando varias personas dependen de él, la actualización programada de Power BI elimina también ese paso.
