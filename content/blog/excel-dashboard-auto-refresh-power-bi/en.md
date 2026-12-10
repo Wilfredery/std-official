@@ -35,7 +35,7 @@ All four have the same root cause: the data, the calculations and the dashboard 
 2. **Calculations:** PivotTables and formulas that read from that table by name.
 3. **Dashboard:** charts, key numbers and slicers. This is the only tab most people open.
 
-## Step by step
+## Step by step: how to make an Excel dashboard update automatically
 
 1. **Bring the data in with Power Query instead of copy and paste.** In Data > Get Data, connect to your CSV export, a folder of files, a database or a file in OneDrive or SharePoint. Power Query saves every cleaning step (remove columns, fix dates, filter rows) and repeats them each time you refresh.
 2. **Load it as a table.** Excel tables grow when new rows arrive, and formulas, PivotTables and charts that point at the table include those rows automatically. If you're not using Power Query yet, select the data and press Ctrl+T.
@@ -44,6 +44,14 @@ All four have the same root cause: the data, the calculations and the dashboard 
 5. **Turn on automatic refresh.** Go to Data > Queries & Connections, open the Connections tab, right-click the query and choose Properties. On the Usage tab, check **Refresh data when opening the file**, and if the file stays open during the day, **Refresh every** with the number of minutes. To refresh everything by hand, press Ctrl+Alt+F5 (Refresh All).
 
 Two details worth knowing: these refresh options run in the Excel desktop app while the workbook is open, so a file nobody opens doesn't update. And if Excel has disabled external data on a computer, the connections have to be enabled from the Trust Center bar or the file kept in a trusted location.
+
+## How to create a database in Excel that updates automatically
+
+An Excel "database" that updates itself is a table fed by Power Query. Format your data as a table (Ctrl+T), import the source with Data > Get Data (CSV, a folder of files or a database) and set the query to refresh when the file opens. New rows then flow into the table, and everything built on it updates.
+
+- **Keep one table per kind of record:** sales, customers, products. One row per record, one column per field, no blank rows or merged cells.
+- **Add new records at the bottom of the table.** The table grows on its own, and formulas that use column names, like `Sales[Amount]`, include the new rows.
+- **Check the source, not just the file.** The refresh only brings in what the CSV or database already has.
 
 ## Signs Excel is no longer enough
 
@@ -70,6 +78,16 @@ Scheduled refresh also has limits by license. Models on shared capacity, which i
 
 To set it up: publish the report from Power BI Desktop, open the semantic model settings in the Power BI service, choose the gateway connection if the file is local, and turn on **Configure a refresh schedule**.
 
+## How to link Excel to Power BI so it updates automatically
+
+1. **Format the data as an Excel table** and save the workbook in OneDrive for work or school or SharePoint Online.
+2. **Connect from Power BI Desktop.** Use Get data and pick the workbook and your table. For a file in OneDrive or SharePoint, connect with its web link instead of a local path, so the Power BI service can reach it without a gateway.
+3. **Build the report and publish it** to the Power BI service.
+4. **Set the credentials and the schedule.** In the semantic model settings, sign in to the data source and turn on **Configure a refresh schedule**.
+5. **Save changes in Excel as usual.** Power BI picks them up on its next refresh, and the refresh history shows if one failed.
+
+If the file stays on a local computer, step 4 also needs the gateway described above.
+
 ## What Power BI adds, and what it costs
 
 - **Power BI Desktop is a free download** for building reports. A free account lets you create reports, but sharing them requires a paid license.
@@ -84,3 +102,13 @@ The good news: Power BI cleans data with the same Power Query you learned in Exc
 Stay in Excel while one person owns the report, the data comes from one or two sources and refreshing when you open the file is enough. Move to Power BI when the dashboard becomes a shared tool for the team. Either way, the structure matters more than the tool: clean data in one place, calculations that read from it and a dashboard nobody types into.
 
 If you're just getting started with indicators, our [practical guide to business intelligence for small businesses](/en/blog/business-intelligence-small-business/) helps you choose what to measure first.
+
+## Frequently asked questions
+
+### Can Excel build marketing dashboards that update automatically?
+
+Yes. Export your ad and web numbers to CSV, or to a folder, and bring them into Excel with Power Query. Each refresh repeats your cleaning steps and updates the PivotTables and charts. The file has to be open for that to happen. If the dashboard must update on a schedule without anyone opening it, move it to Power BI.
+
+### Does a dashboard have to be updated manually every month?
+
+No. A dashboard built on a table and Power Query refreshes in one click, or by itself when the file opens, so nobody copies data each month. What stays manual is making sure the source export is current. Once several people depend on it, Power BI's scheduled refresh removes that step too.

@@ -75,7 +75,29 @@ Se puede hacer en Excel o Google Sheets, sin macros. Este es el punto de equilib
 7. **Pásalo a un día.** Con los días abiertos en `B11` (26), `=B10/B11` en `B12` da el ingreso diario de equilibrio: US$952.
 8. **Calcula el margen de seguridad** en `B13`: `=(SUMAPRODUCTO(B2:B5;D2:D5)-B10)/SUMAPRODUCTO(B2:B5;D2:D5)`. Es la parte de tus ventas que puede desaparecer antes de entrar en pérdida.
 
-Si prefieres ver el punto de equilibrio en un gráfico, escribe en una columna las piezas de 0 a 7.000 y calcula los ingresos (piezas × precio promedio) y el costo total (costos fijos + piezas × costo variable promedio). Selecciona las tres columnas e inserta un gráfico de líneas. El cruce es tu punto de equilibrio.
+### Fórmula del punto de equilibrio en Excel: en piezas y en dinero
+
+Para un solo producto, pon los costos fijos en `B2`, el precio en `B3` y el costo variable por pieza en `B4`. El punto de equilibrio en piezas es `=REDONDEAR.MAS(B2/(B3-B4);0)`. El punto de equilibrio en dinero, que son las ventas que necesitas, es `=B2/((B3-B4)/B3)`: los costos fijos divididos entre la razón del margen de contribución. Esa razón te dice cuántos centavos de cada dólar vendido quedan para pagar costos fijos.
+
+## Punto de equilibrio de varios productos: margen de contribución ponderado
+
+Con más de un producto no sirve un solo precio. Usa la mezcla de lo que realmente vendes:
+
+1. Calcula el margen de contribución de cada producto (precio menos costo variable).
+2. Calcula qué parte del total de piezas vendidas es de cada producto.
+3. Multiplica cada margen por su parte y suma. Ese es el margen de contribución ponderado (`SUMAPRODUCTO` lo hace en un paso). En la panadería es US$3,26.
+4. Divide los costos fijos entre ese margen: 14.250 ÷ 3,26 da 4.371 piezas.
+5. Reparte el total según la mezcla para ver cuántas de cada una. Si las hogazas son el 18% de las piezas vendidas, son unas 787 hogazas.
+
+Si la mezcla cambia, el punto de equilibrio también, como muestra más abajo el ejemplo de tortas contra café.
+
+## Cómo hacer un gráfico de punto de equilibrio en Excel
+
+1. En la columna A, escribe las piezas de 0 a 7.000 de 500 en 500.
+2. En la columna B, calcula los ingresos: `=A2*$B$6`, con el precio promedio en `B6`.
+3. En la columna C, calcula el costo total: `=$H$8+A2*$C$6`, con los costos fijos en `H8` y el costo variable promedio en `C6`.
+4. Selecciona las tres columnas y elige Insertar > Dispersión > Dispersión con líneas rectas. Un gráfico de líneas también sirve si los pasos son parejos.
+5. El punto donde los ingresos cruzan el costo total es tu punto de equilibrio. A la izquierda pierdes dinero; a la derecha ganas.
 
 Para la panadería hicimos los cálculos en Python y los gráficos en matplotlib. La lógica es exactamente la misma de la hoja de cálculo.
 
@@ -145,6 +167,10 @@ Suma tus costos fijos del mes, calcula el margen de contribución por pieza (pre
 ### ¿Cuál es la fórmula del punto de equilibrio?
 
 En piezas: costos fijos ÷ (precio − costo variable). En dinero: costos fijos ÷ (margen de contribución ÷ precio). Para la panadería, 14.250 ÷ 3,26 da unas 4.371 piezas, y 14.250 ÷ 0,5757 da US$24.751 al mes.
+
+### ¿Cómo usar los costos fijos y variables para el punto de equilibrio de una panadería?
+
+Primero sepáralos. La renta, los sueldos fijos, el préstamo del horno y el seguro son fijos. Los ingredientes, el empaque y la comisión de la tarjeta son variables. Resta el costo variable al precio para sacar el margen de contribución por pieza y divide entre él los costos fijos del mes. En nuestra panadería, US$14.250 ÷ US$3,26 da 4.371 piezas al mes.
 
 ### ¿Qué es el margen de contribución?
 

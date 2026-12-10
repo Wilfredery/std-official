@@ -75,7 +75,29 @@ You can do it in Excel or Google Sheets, with no macros. This is the break-even 
 7. **Turn it into a day.** With the days open in `B11` (26), `=B10/B11` in `B12` gives the daily break-even revenue: $952.
 8. **Calculate the margin of safety** in `B13`: `=(SUMPRODUCT(B2:B5,D2:D5)-B10)/SUMPRODUCT(B2:B5,D2:D5)`. It's the share of your sales that can disappear before you start losing money.
 
-If you want to see the break-even point on a chart, list the items from 0 to 7,000 in one column and calculate revenue (items × average price) and total cost (fixed costs + items × average variable cost). Select the three columns and insert a line chart. The crossing point is your break-even point.
+### Break-even formula in Excel: in items and in sales dollars
+
+For a single product, put fixed costs in `B2`, price in `B3` and variable cost per item in `B4`. The break-even point in items is `=ROUNDUP(B2/(B3-B4),0)`. The break-even point in money, which is the sales you need, is `=B2/((B3-B4)/B3)`: fixed costs divided by the contribution margin ratio. The ratio tells you how many cents of each sales dollar are left to pay fixed costs.
+
+## Break-even for several products: weighted contribution margin
+
+With more than one product, you can't use a single price. Use the mix of what you actually sell:
+
+1. Calculate the contribution margin of each product (price minus variable cost).
+2. Work out each product's share of total items sold.
+3. Multiply each margin by its share and add them up. That's the weighted contribution margin (`SUMPRODUCT` does it in one step). For the bakery it's $3.26.
+4. Divide the fixed costs by that margin: 14,250 ÷ 3.26 gives 4,371 items.
+5. Split the total by mix to see how many of each. If loaves are 18% of items sold, that's about 787 loaves.
+
+If the mix changes, the break-even point changes too, as the cakes-versus-coffee example below shows.
+
+## How to make a break-even chart in Excel
+
+1. In column A, list the items from 0 to 7,000 in steps of 500.
+2. In column B, calculate revenue: `=A2*$B$6`, with the average price in `B6`.
+3. In column C, calculate total cost: `=$H$8+A2*$C$6`, with the fixed costs in `H8` and the average variable cost in `C6`.
+4. Select the three columns and choose Insert > Scatter > Scatter with Straight Lines. A line chart also works if the steps are even.
+5. The point where revenue crosses total cost is your break-even point. To the left you lose money; to the right you earn it.
 
 For the bakery we did the calculations in Python and the charts in matplotlib. The logic is exactly the same as in the spreadsheet.
 
@@ -145,6 +167,10 @@ Add up your monthly fixed costs, calculate the contribution margin per item (pri
 ### What is the break-even formula?
 
 In items: fixed costs ÷ (price − variable cost). In dollars: fixed costs ÷ (contribution margin ÷ price). For the bakery, 14,250 ÷ 3.26 gives about 4,371 items, and 14,250 ÷ 0.5757 gives $24,751 a month.
+
+### How can a bakery use fixed and variable costs for break-even analysis?
+
+Split the costs first. Rent, fixed salaries, the oven loan and insurance are fixed. Ingredients, packaging and card fees are variable. Subtract the variable cost from the price to get the contribution margin per item, then divide the monthly fixed costs by it. In our bakery, $14,250 ÷ $3.26 gives 4,371 items a month.
 
 ### What is contribution margin?
 

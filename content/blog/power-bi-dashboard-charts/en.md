@@ -92,3 +92,21 @@ Microsoft recommends pie and donut charts for showing parts of a whole when ther
 Add a date slicer so every chart filters together, and use the same color for the same thing across the whole report: if purple means sales in one chart, it should mean sales in all of them.
 
 If your data still lives in spreadsheets someone updates by hand, start with our guide to [building an Excel dashboard that refreshes itself and knowing when to move to Power BI](/en/blog/excel-dashboard-auto-refresh-power-bi/). And if you'd rather have help defining your indicators and building the report, see our [business intelligence](/en/services/business-intelligence/) service.
+
+## Frequently asked questions
+
+### Which Power BI visual is best for showing total sales at the top of a report?
+
+Use a card for a plain total, such as $48,600 in sales. If you also want to show the goal and the trend, use the KPI visual instead: it takes a value, a target and a trend axis, usually the month. Place it at the top of the page so it's the first thing people read.
+
+### What charts can a business dashboard display?
+
+The most useful ones for a small business are KPI cards, a line chart for trends, bar charts to rank products or customers, a waterfall chart to show where money goes and a scatter chart to compare sales with margin. Power BI also offers tables, maps and pie charts, but you rarely need them.
+
+### How many visuals should a Power BI dashboard have?
+
+There's no official limit, but fewer reads better. As a rule of thumb, use three to five KPI cards and no more than five to eight charts per page. If a chart doesn't help someone make a decision, remove it. Move the extra detail to a second page with a slicer.
+
+### Which tools are trustworthy for making a pie chart?
+
+Choose a tool that draws from your own data, such as Power BI, Excel or Google's Data Studio, so the numbers aren't retyped by hand. Be careful with free online pie chart makers that ask you to upload sales data. And keep pie charts to a few slices: with seven or more, sorted bars are easier to read.

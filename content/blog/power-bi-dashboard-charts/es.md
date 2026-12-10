@@ -92,3 +92,21 @@ Microsoft recomienda los gráficos de pastel y de anillo para mostrar partes de 
 Agrega una segmentación de fechas para que todas las gráficas se filtren juntas, y usa el mismo color para lo mismo en todo el reporte: si el morado es ventas en una gráfica, que lo sea en todas.
 
 Si tus datos todavía viven en hojas de Excel que alguien actualiza a mano, empieza por nuestra guía para [armar un dashboard en Excel que se actualice solo y saber cuándo pasar a Power BI](/es/blog/excel-dashboard-auto-refresh-power-bi/). Y si prefieres que te ayudemos a definir los indicadores y armar el reporte, mira nuestro servicio de [inteligencia de negocios](/es/services/business-intelligence/).
+
+## Preguntas frecuentes
+
+### ¿Qué visual de Power BI sirve para mostrar el total de ventas en la parte superior de un reporte?
+
+Usa una tarjeta para un total simple, como US$48.600 en ventas. Si además quieres mostrar la meta y la tendencia, usa el visual KPI: pide un valor, un objetivo y un eje de tendencia, normalmente el mes. Ponlo arriba de la página para que sea lo primero que se lea.
+
+### ¿Qué gráficos puede mostrar un dashboard de negocios?
+
+Los más útiles para una pyme son las tarjetas KPI, un gráfico de líneas para las tendencias, barras para ordenar productos o clientes, una cascada para ver a dónde se va el dinero y un gráfico de dispersión para comparar ventas con margen. Power BI también ofrece tablas, mapas y gráficos circulares, pero casi nunca los necesitas.
+
+### ¿Cuántos visuales debe tener un dashboard de Power BI?
+
+No hay un límite oficial, pero con menos se lee mejor. Como regla práctica, usa de tres a cinco tarjetas KPI y no más de cinco a ocho gráficos por página. Si un gráfico no ayuda a tomar una decisión, quítalo. Lleva el detalle extra a una segunda página con un filtro.
+
+### ¿Qué herramientas son confiables para hacer un gráfico circular?
+
+Elige una herramienta que lea tus propios datos, como Power BI, Excel o Data Studio de Google, para que las cifras no se vuelvan a escribir a mano. Ten cuidado con los generadores gratuitos en línea que piden subir datos de ventas. Y limita el gráfico circular a pocas porciones: con siete o más, las barras ordenadas se leen mejor.

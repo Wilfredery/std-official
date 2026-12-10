@@ -42,7 +42,7 @@ Esta guía, pensada para dueños y gerentes de pymes, incluidas las empresas his
 
 Ojo, porque estás comparando cosas distintas. Google Workspace es tu correo, almacenamiento, calendario y videollamadas con IA incluida. ChatGPT Business es un espacio de IA que se conecta con las herramientas que ya tienes. Para un equipo de 10 que ya usa Workspace Business Standard, Gemini no cuesta nada extra; sumar ChatGPT Business serían unos $200 al mes con pago anual.
 
-## Dónde rinde cada uno
+## ChatGPT o Gemini para trabajar: dónde rinde cada uno
 
 **Gemini trabaja dentro de tus herramientas de Google.** Resume una cadena larga de correos en Gmail, redacta en Docs, toma notas en Meet, encuentra archivos en Drive y ayuda a analizar datos en Sheets, sin copiar y pegar entre aplicaciones. Rinde más cuando tu trabajo ya vive en Google.
 
@@ -56,6 +56,14 @@ En los planes personales de OpenAI (Free, Go, Plus y Pro), las conversaciones pu
 
 El mayor riesgo casi nunca es la herramienta que eliges. Es que los empleados peguen datos de clientes o de finanzas en cuentas personales que la empresa no controla. Elijas la que elijas, dale al equipo cuentas de la empresa y una política corta sobre qué se puede compartir y qué no. Te explicamos cómo en [Ética y gobernanza de la IA: protege los datos de tu empresa antes de usar ChatGPT](/es/blog/ai-governance-data-policy/).
 
+## Gemini o ChatGPT para recursos humanos: en qué ayudan y qué dejar fuera
+
+Los dos sirven bien para la parte de redacción de recursos humanos: descripciones de puesto, listas de preguntas de entrevista, guías de incorporación, primeros borradores de políticas y correos rutinarios a los empleados. Gemini encaja si tu equipo de RR. HH. ya trabaja en Gmail, Docs y Sheets. ChatGPT Business encaja si quieres proyectos compartidos y un asistente personalizado para el equipo. Pesan más las reglas de datos que la herramienta.
+
+- **Selección de candidatos:** no dejes que ninguno de los dos ordene o descarte postulantes por su cuenta. La IA puede reproducir sesgos y en algunos lugares se regulan las decisiones automatizadas de contratación. Úsala para resumir y deja la decisión en manos de una persona.
+- **Datos de empleados:** salarios, evaluaciones de desempeño e información de salud van solo en cuentas de la empresa, nunca en personales. Revisa qué datos tu plan deja fuera del entrenamiento antes de pegar nada.
+- **Textos legales:** pide a un profesional en derecho laboral que revise cualquier política o contrato que redacte la IA.
+
 ## Cómo decidir en dos semanas
 
 1. **Elige tres tareas reales** que tu equipo repite cada semana, como responder correos de clientes, resumir reuniones o preparar el reporte del mes.
@@ -68,13 +76,17 @@ La IA correcta para tu empresa es la que tu equipo realmente usa, con cuentas de
 
 ## Preguntas frecuentes
 
-### ¿Qué es mejor, ChatGPT o Gemini?
+### ¿Qué es mejor, Gemini o ChatGPT?
 
 Ninguno gana siempre. Los dos sirven bien para el trabajo diario de una empresa. Gemini es mejor si tu equipo vive en Gmail, Drive y Docs, porque funciona dentro de esas herramientas. ChatGPT Business es mejor si tu trabajo está repartido entre Microsoft 365, Slack y otras herramientas. Prueba los dos con tres tareas reales antes de pagar.
 
 ### ¿Cuál es más fiable, ChatGPT o Gemini?
 
 Los dos pueden afirmar cosas equivocadas con mucha seguridad, así que ninguno es lo bastante fiable como para saltarse la revisión de una persona. La fiabilidad también cambia según la tarea y la versión del modelo. En tu prueba, cuenta cuántas veces cada uno necesita corrección en tus propias tareas, y haz que una persona revise cifras, nombres y todo lo legal o financiero antes de enviarlo.
+
+### ¿Qué es mejor para recursos humanos, Gemini o ChatGPT?
+
+Ninguno gana por sí solo. Para redactar en RR. HH., como descripciones de puesto, guías de incorporación y borradores de políticas, los dos cumplen. Elige el que encaje con las herramientas que ya usa tu equipo: Gemini dentro de Google Workspace o ChatGPT Business para proyectos compartidos. Usa cuentas de la empresa y deja las decisiones de contratación y desempeño en manos de una persona.
 
 ### ¿Cuáles son los precios de ChatGPT y Gemini para empresas?
 

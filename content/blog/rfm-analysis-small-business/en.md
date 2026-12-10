@@ -55,7 +55,7 @@ The owner feels like the book is full, but she sees new faces all the time and d
 
 The data is illustrative, but the pattern is the one we see in service businesses with repeat customers: salons, barbershops, spas, auto repair shops, vet clinics and gyms.
 
-## How to run the analysis step by step
+## How to do an RFM analysis step by step
 
 Like Pareto analysis, you can do it in Excel or Google Sheets.
 
@@ -126,6 +126,16 @@ For the 255 lost clients, the salon sends a single low-cost campaign, like an em
 - **Using fixed thresholds copied from another business.** A customer not returning for 60 days is normal for a salon and alarming for a coffee shop. That's why the 1-to-5 scores are calculated by comparing your own customers.
 - **Doing it only once.** Customers move between segments every month. Repeat the analysis monthly or quarterly and see who went from champion to at risk.
 - **Not recording the customer on every sale.** Without the customer's name or phone number on each purchase, there's no RFM. If you sell today without identifying the customer, start there: a loyalty program or asking for a phone number at checkout is enough.
+
+## Frequently asked questions
+
+### How do you do an RFM analysis?
+
+Export a year of sales with client, date and amount. For each client, find how recently they bought (recency), how many times (frequency) and how much they spent (monetary). Score each from 1 to 5, then group clients into segments such as champions, at risk and lost. Decide one action for each segment.
+
+### What do R, F and M stand for?
+
+R is recency, the days since the last purchase. F is frequency, how many purchases in the period. M is monetary, the total spent. A client who bought recently, often and for a high amount scores high on all three. A client who hasn't been back in months scores low on recency, even if they once spent a lot.
 
 ## What's next in the series
 

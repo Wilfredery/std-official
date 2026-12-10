@@ -108,12 +108,24 @@ describe("blog citations", () => {
   );
 
   it("existing posts were refreshed on 2026-11-30", () => {
-    for (const slug of [
-      "ai-governance-data-policy",
-      "ai-agents-account-access-risks",
-      "generative-ai-small-business-roi",
-    ]) {
+    for (const slug of ["ai-governance-data-policy", "generative-ai-small-business-roi"]) {
       expect(getPostBySlug(slug)?.updatedAt).toBe("2026-11-30");
+    }
+  });
+
+  it("posts refreshed for long-tail queries carry the 2026-12-10 date", () => {
+    for (const slug of [
+      "ai-agents-account-access-risks",
+      "break-even-analysis-small-business",
+      "business-intelligence-benefits-small-business",
+      "business-intelligence-small-business",
+      "chatgpt-vs-gemini-for-business",
+      "cohort-analysis-small-business",
+      "excel-dashboard-auto-refresh-power-bi",
+      "power-bi-dashboard-charts",
+      "rfm-analysis-small-business",
+    ]) {
+      expect(getPostBySlug(slug)?.updatedAt).toBe("2026-12-10");
     }
   });
 });
