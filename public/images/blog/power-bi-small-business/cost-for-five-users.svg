@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="t d" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title id="t">Monthly Power BI cost for 5 people</title>
+<desc id="d">Monthly Power BI cost for a team of five, at list prices billed yearly. Desktop only, building reports on one computer: $0. Power BI Pro, 5 users at $14: $70. Premium Per User, 5 users at $24: $120.</desc>
+<rect width="960" height="380" rx="24" fill="#16141d"/>
+<text x="40" y="52" font-size="24" fill="#f5f5f7" font-weight="700">Monthly Power BI cost for 5 people</text>
+<text x="40" y="78" font-size="14" fill="#a1a1b5">Per month, team of five</text>
+<text x="40" y="130" font-size="16" fill="#f5f5f7" font-weight="600">Desktop only</text>
+<text x="40" y="150" font-size="13" fill="#a1a1b5">build on one computer</text>
+<rect x="270" y="110" width="520" height="44" rx="8" fill="#211e2c"/>
+<rect x="270" y="110" width="4" height="44" rx="2" fill="#8b5cf6"/>
+<text x="286" y="139" font-size="18" font-weight="700" fill="#f5f5f7">$0</text>
+<text x="40" y="194" font-size="16" fill="#f5f5f7" font-weight="600">Pro</text>
+<text x="40" y="214" font-size="13" fill="#a1a1b5">5 users × $14</text>
+<rect x="270" y="174" width="520" height="44" rx="8" fill="#211e2c"/>
+<rect x="270" y="174" width="303" height="44" rx="8" fill="#8b5cf6"/>
+<text x="585" y="203" font-size="18" font-weight="700" fill="#f5f5f7">$70</text>
+<text x="40" y="258" font-size="16" fill="#f5f5f7" font-weight="600">Premium Per User</text>
+<text x="40" y="278" font-size="13" fill="#a1a1b5">5 users × $24</text>
+<rect x="270" y="238" width="520" height="44" rx="8" fill="#211e2c"/>
+<rect x="270" y="238" width="520" height="44" rx="8" fill="#8b5cf6"/>
+<text x="776" y="267" font-size="18" font-weight="700" fill="#ffffff" text-anchor="end">$120</text>
+<text x="40" y="332" font-size="12" fill="#a1a1b5">List prices per user per month, billed yearly, per Microsoft's pricing page (checked November 2026).</text>
+</svg>

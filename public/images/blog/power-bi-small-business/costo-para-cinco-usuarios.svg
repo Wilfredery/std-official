@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="t d" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title id="t">Costo mensual de Power BI para 5 personas</title>
+<desc id="d">Costo mensual de Power BI para un equipo de cinco personas, a precio de lista con pago anual. Solo Desktop, creando reportes en una computadora: US$0. Power BI Pro, 5 usuarios a US$14: US$70. Premium por usuario, 5 usuarios a US$24: US$120.</desc>
+<rect width="960" height="380" rx="24" fill="#16141d"/>
+<text x="40" y="52" font-size="24" fill="#f5f5f7" font-weight="700">Costo mensual de Power BI para 5 personas</text>
+<text x="40" y="78" font-size="14" fill="#a1a1b5">Al mes, equipo de cinco personas</text>
+<text x="40" y="130" font-size="16" fill="#f5f5f7" font-weight="600">Solo Desktop</text>
+<text x="40" y="150" font-size="13" fill="#a1a1b5">se crea en una computadora</text>
+<rect x="270" y="110" width="520" height="44" rx="8" fill="#211e2c"/>
+<rect x="270" y="110" width="4" height="44" rx="2" fill="#8b5cf6"/>
+<text x="286" y="139" font-size="18" font-weight="700" fill="#f5f5f7">US$0</text>
+<text x="40" y="194" font-size="16" fill="#f5f5f7" font-weight="600">Pro</text>
+<text x="40" y="214" font-size="13" fill="#a1a1b5">5 usuarios × US$14</text>
+<rect x="270" y="174" width="520" height="44" rx="8" fill="#211e2c"/>
+<rect x="270" y="174" width="303" height="44" rx="8" fill="#8b5cf6"/>
+<text x="585" y="203" font-size="18" font-weight="700" fill="#f5f5f7">US$70</text>
+<text x="40" y="258" font-size="16" fill="#f5f5f7" font-weight="600">Premium por usuario</text>
+<text x="40" y="278" font-size="13" fill="#a1a1b5">5 usuarios × US$24</text>
+<rect x="270" y="238" width="520" height="44" rx="8" fill="#211e2c"/>
+<rect x="270" y="238" width="520" height="44" rx="8" fill="#8b5cf6"/>
+<text x="776" y="267" font-size="18" font-weight="700" fill="#ffffff" text-anchor="end">US$120</text>
+<text x="40" y="332" font-size="12" fill="#a1a1b5">Precios de lista por usuario al mes con pago anual, según la página de precios de Microsoft (revisado en noviembre de 2026).</text>
+</svg>
