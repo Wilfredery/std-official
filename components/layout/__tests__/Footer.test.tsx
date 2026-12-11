@@ -214,11 +214,14 @@ describe("Footer", () => {
 
   // ---- Featured on (directory listings) ----
 
-  it("links back to Twelve Tools as a followed link", () => {
+  it.each([
+    ["Twelve Tools", "https://twelve.tools"],
+    ["Launchtory", "https://launchtory.com"],
+  ])("links back to %s as a followed link", (name, href) => {
     render(<Footer />);
     expect(screen.getByText("featuredOn")).toBeInTheDocument();
-    const link = screen.getByText("Twelve Tools").closest("a");
-    expect(link).toHaveAttribute("href", "https://twelve.tools");
+    const link = screen.getByText(name).closest("a");
+    expect(link).toHaveAttribute("href", href);
     expect(link?.getAttribute("rel")).not.toContain("nofollow");
   });
 

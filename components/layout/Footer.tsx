@@ -16,7 +16,10 @@ const footerLinks = [
 // Directories that list the site. Several require a link back as a condition of
 // the listing, so keep these followed (no rel="nofollow"). Plain text links,
 // not badge images: the CSP only allows same-origin images.
-const featuredOn = [{ name: "Twelve Tools", href: "https://twelve.tools" }];
+const featuredOn = [
+  { name: "Twelve Tools", href: "https://twelve.tools" },
+  { name: "Launchtory", href: "https://launchtory.com" },
+];
 
 export function Footer() {
   const t = useTranslations("footer");
