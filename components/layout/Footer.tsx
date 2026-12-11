@@ -19,6 +19,7 @@ const footerLinks = [
 const featuredOn = [
   { name: "Twelve Tools", href: "https://twelve.tools" },
   { name: "Launchtory", href: "https://launchtory.com" },
+  { name: "ShowMySites", href: "https://www.showmysites.com" },
 ];
 
 export function Footer() {

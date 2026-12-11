@@ -217,6 +217,7 @@ describe("Footer", () => {
   it.each([
     ["Twelve Tools", "https://twelve.tools"],
     ["Launchtory", "https://launchtory.com"],
+    ["ShowMySites", "https://www.showmysites.com"],
   ])("links back to %s as a followed link", (name, href) => {
     render(<Footer />);
     expect(screen.getByText("featuredOn")).toBeInTheDocument();
