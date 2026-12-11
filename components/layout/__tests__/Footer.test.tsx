@@ -212,6 +212,16 @@ describe("Footer", () => {
     expect(companyHeading).toBeInTheDocument();
   });
 
+  // ---- Featured on (directory listings) ----
+
+  it("links back to Twelve Tools as a followed link", () => {
+    render(<Footer />);
+    expect(screen.getByText("featuredOn")).toBeInTheDocument();
+    const link = screen.getByText("Twelve Tools").closest("a");
+    expect(link).toHaveAttribute("href", "https://twelve.tools");
+    expect(link?.getAttribute("rel")).not.toContain("nofollow");
+  });
+
   // ---- Copyright ----
 
   it("renders copyright text with current year", () => {

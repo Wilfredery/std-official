@@ -13,6 +13,11 @@ const footerLinks = [
   { href: "/contact/", labelKey: "contact" as const },
 ];
 
+// Directories that list the site. Several require a link back as a condition of
+// the listing, so keep these followed (no rel="nofollow"). Plain text links,
+// not badge images: the CSP only allows same-origin images.
+const featuredOn = [{ name: "Twelve Tools", href: "https://twelve.tools" }];
+
 export function Footer() {
   const t = useTranslations("footer");
   const navT = useTranslations("nav");
@@ -142,8 +147,23 @@ export function Footer() {
           </div>
         </div>
 
+        <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
+          <span>{t("featuredOn")}</span>
+          {featuredOn.map(({ name, href }) => (
+            <a
+              key={href}
+              href={href}
+              target="_blank"
+              rel="noopener"
+              className="hover:text-primary hover:underline transition-colors min-h-11 flex items-center"
+            >
+              {name}
+            </a>
+          ))}
+        </div>
+
         <div
-          className="border-t border-border mt-8 pt-6 flex flex-col sm:flex-row items-center
+          className="border-t border-border mt-4 pt-6 flex flex-col sm:flex-row items-center
         justify-between gap-3"
         >
           <p className="text-xs text-muted-foreground">
