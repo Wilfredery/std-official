@@ -35,7 +35,7 @@ const serviceBySlug = new Map(services.map((s) => [s.slug, s]));
 
 function topicTone(topic: ServiceSlug) {
   return serviceBySlug.get(topic)?.accent === "accent"
-    ? { chip: "bg-accent/10 text-accent", panel: "from-accent/25 via-accent/5" }
+    ? { chip: "bg-accent/10 text-[color-mix(in_oklab,var(--accent)_82%,black)] dark:text-accent", panel: "from-accent/25 via-accent/5" }
     : { chip: "bg-primary/10 text-primary", panel: "from-primary/25 via-primary/5" };
 }
 
