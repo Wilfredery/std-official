@@ -87,7 +87,7 @@ with pd.ExcelWriter("reporte.xlsx") as libro:
     ("md", """
 ## 4. Agregar el gráfico
 
-Abrimos el reporte y le decimos a Excel dos cosas: qué números dibujar (columna 2) y qué nombres poner debajo (columna 1). Las líneas con `overlay`, `legend` y `delete` son retoques: que el título no tape las barras, sin leyenda y con los ejes a la vista.
+Abrimos el reporte y le decimos a Excel dos cosas: qué números dibujar (columna 2) y qué nombres poner debajo (columna 1). Las líneas con `overlay`, `legend` y `delete` son retoques: que el título no tape las barras, sin leyenda y con los ejes a la vista. `scaling.min = 0` hace que las barras empiecen en cero y `varyColors = False` las deja del mismo color.
 """),
     ("code", """
 from openpyxl import load_workbook
@@ -107,6 +107,8 @@ grafico.set_categories(meses)
 grafico.legend = None
 grafico.x_axis.delete = False
 grafico.y_axis.delete = False
+grafico.y_axis.scaling.min = 0
+grafico.varyColors = False
 
 hoja.add_chart(grafico, "D2")
 libro.save("reporte.xlsx")
@@ -220,7 +222,7 @@ with pd.ExcelWriter("report.xlsx") as workbook:
     ("md", """
 ## 4. Add the chart
 
-We open the report and tell Excel two things: which numbers to draw (column 2) and which names to put below them (column 1). The `overlay`, `legend` and `delete` lines are finishing touches: the title doesn't cover the bars, no legend, and both axes visible.
+We open the report and tell Excel two things: which numbers to draw (column 2) and which names to put below them (column 1). The `overlay`, `legend` and `delete` lines are finishing touches: the title doesn't cover the bars, no legend, and both axes visible. `scaling.min = 0` makes the bars start at zero and `varyColors = False` keeps them the same color.
 """),
     ("code", """
 from openpyxl import load_workbook
@@ -240,6 +242,8 @@ chart.set_categories(months)
 chart.legend = None
 chart.x_axis.delete = False
 chart.y_axis.delete = False
+chart.y_axis.scaling.min = 0
+chart.varyColors = False
 
 sheet.add_chart(chart, "D2")
 workbook.save("report.xlsx")
