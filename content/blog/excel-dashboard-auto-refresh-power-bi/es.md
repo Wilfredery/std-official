@@ -1,8 +1,8 @@
 ---
 title: "Cómo hacer un dashboard en Excel que se actualice solo (y cuándo pasar a Power BI)"
 description: "Deja de armar el mismo reporte cada lunes. Te explicamos paso a paso cómo montar un dashboard en Excel que se actualiza solo, y las señales de que llegó el momento de pasar a Power BI."
-seoTitle: "Dashboard en Excel que se actualiza solo: paso a paso"
-seoDescription: "Arma un dashboard en Excel que se actualiza solo con tablas, Power Query y tablas dinámicas, y conoce las señales de que es hora de pasar a Power BI."
+seoTitle: "Cómo actualizar un dashboard en Excel automáticamente"
+seoDescription: "Haz que tu dashboard en Excel se actualice solo en 5 pasos, con Power Query, tablas y tablas dinámicas. Y las señales de que es hora de pasar a Power BI."
 sources:
   - excelRefresh
   - powerBiPricing

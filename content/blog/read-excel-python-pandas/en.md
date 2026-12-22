@@ -1,8 +1,8 @@
 ---
 title: "Reading Excel in Python with pandas: The Most Common Errors and How to Fix Them"
 description: "A free Google Colab notebook to learn pandas from scratch with a real Excel file: 19 typical errors when reading Excel in Python, with their cause and fix, plus a scored lab to practice."
-seoTitle: "Read Excel in Python with pandas: Errors and Fixes"
-seoDescription: "Read Excel with pandas without errors: Unnamed columns, KeyError, swapped dates, lost leading zeros, formulas as NaN. Free Colab notebook with a lab."
+seoTitle: "pandas read_excel: Common Errors and How to Fix Them"
+seoDescription: "pd.read_excel giving you Unnamed columns, KeyError, swapped dates or NaN? See the cause and the fix for each one, with a free Colab notebook to practice."
 sources:
   - pandasReadExcel
   - excelDateSystems

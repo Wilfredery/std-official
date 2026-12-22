@@ -1,8 +1,8 @@
 ---
 title: "How to Build an Excel Dashboard That Updates Automatically (and When to Move to Power BI)"
 description: "Stop rebuilding the same report every Monday. Here's how to set up an Excel dashboard that refreshes on its own, step by step, and the signs that it's time to move to Power BI."
-seoTitle: "Excel Dashboard That Updates Automatically: Step by Step"
-seoDescription: "Set up an Excel dashboard that refreshes on its own with tables, Power Query and PivotTables, and learn the signs it's time to move to Power BI."
+seoTitle: "How to Create an Excel Dashboard That Updates Automatically"
+seoDescription: "Build an Excel dashboard that updates automatically in 5 steps with Power Query, tables and PivotTables. Plus how to link it to Power BI when you outgrow it."
 sources:
   - excelRefresh
   - powerBiPricing
