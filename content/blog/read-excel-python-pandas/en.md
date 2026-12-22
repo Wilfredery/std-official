@@ -124,6 +124,6 @@ There is also an experiments area for breaking things on purpose, and a cell to 
 
 ## From an exercise to an automated report
 
-The notebook's recipe ends in a function, `read_clean_sales()`, that applies every fix in order. That's the idea that saves the most time: once you know which fixes a file needs, you write them once and next month's report comes out with one line of code.
+The notebook's recipe ends in a function, `read_clean_sales()`, that applies every fix in order. That's the idea that saves the most time: once you know which fixes a file needs, you write them once and next month's report comes out with one line of code. We do it step by step in [how to automate an Excel report with Python](/en/blog/automate-excel-reports-python/).
 
 If your team still builds reports by copying and pasting between sheets, it's also worth reading [how to combine multiple Excel files into one](/en/blog/combine-multiple-excel-files/), [how to build an Excel dashboard that updates automatically](/en/blog/excel-dashboard-auto-refresh-power-bi/) and [how to get started with business intelligence in a small business](/en/blog/business-intelligence-small-business/). And if you want to go further with Python, we have a guide on [Python for AI and how to build your first agent](/en/blog/python-ai-agents/).

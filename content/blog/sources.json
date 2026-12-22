@@ -298,5 +298,23 @@
     "publisher": "pandas (NumFOCUS)",
     "year": 2026,
     "url": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html"
+  },
+  "pandasGroupby": {
+    "title": "Group by: split-apply-combine",
+    "publisher": "pandas (NumFOCUS)",
+    "year": 2026,
+    "url": "https://pandas.pydata.org/docs/user_guide/groupby.html"
+  },
+  "pandasExcelWriter": {
+    "title": "pandas.ExcelWriter",
+    "publisher": "pandas (NumFOCUS)",
+    "year": 2026,
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.ExcelWriter.html"
+  },
+  "openpyxlBarCharts": {
+    "title": "Bar and Column Charts",
+    "publisher": "openpyxl",
+    "year": 2024,
+    "url": "https://openpyxl.readthedocs.io/en/stable/charts/bar.html"
   }
 }
