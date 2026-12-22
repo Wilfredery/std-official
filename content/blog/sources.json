@@ -280,5 +280,23 @@
     "publisher": "Microsoft Learn",
     "year": 2026,
     "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-waterfall-charts"
+  },
+  "excelCombineFolder": {
+    "title": "Import data from a folder with multiple files (Power Query)",
+    "publisher": "Microsoft Support",
+    "year": 2026,
+    "url": "https://support.microsoft.com/en-us/office/import-data-from-a-folder-with-multiple-files-power-query-94b8023c-2e66-4f6b-8c78-6a00041c90e4"
+  },
+  "powerQueryCombineFiles": {
+    "title": "Combine files overview",
+    "publisher": "Microsoft Learn",
+    "year": 2025,
+    "url": "https://learn.microsoft.com/en-us/power-query/combine-files-overview"
+  },
+  "pandasConcat": {
+    "title": "pandas.concat",
+    "publisher": "pandas (NumFOCUS)",
+    "year": 2026,
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.concat.html"
   }
 }

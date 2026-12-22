@@ -37,7 +37,7 @@ Las cuatro tienen la misma causa: los datos, los cálculos y el dashboard están
 
 ## Cómo actualizar un dashboard en Excel automáticamente, paso a paso
 
-1. **Trae los datos con Power Query en vez de copiar y pegar.** En Datos > Obtener datos, conéctate a tu exportación en CSV, a una carpeta de archivos, a una base de datos o a un archivo en OneDrive o SharePoint. Power Query guarda cada paso de limpieza (quitar columnas, corregir fechas, filtrar filas) y lo repite cada vez que actualizas.
+1. **Trae los datos con Power Query en vez de copiar y pegar.** En Datos > Obtener datos, conéctate a tu exportación en CSV, a [una carpeta de archivos](/es/blog/combine-multiple-excel-files/), a una base de datos o a un archivo en OneDrive o SharePoint. Power Query guarda cada paso de limpieza (quitar columnas, corregir fechas, filtrar filas) y lo repite cada vez que actualizas.
 2. **Cárgalos como tabla.** Las tablas de Excel crecen cuando llegan filas nuevas, y las fórmulas, tablas dinámicas y gráficos que apuntan a la tabla incluyen esas filas solos. Si todavía no usas Power Query, selecciona los datos y presiona Ctrl+T.
 3. **Crea tablas y gráficos dinámicos a partir de la tabla.** Ventas por mes, por producto y por vendedor cubren la mayoría de los primeros dashboards. Agrega segmentaciones por fecha y producto para que la gente filtre sin tocar fórmulas.
 4. **Pon los números clave arriba.** Ventas totales, ticket promedio y variación contra el mes pasado, con fórmulas que usan el nombre de la columna (por ejemplo, `=SUMA(Ventas[Monto])`) en vez de un rango de celdas.

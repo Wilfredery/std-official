@@ -37,7 +37,7 @@ All four have the same root cause: the data, the calculations and the dashboard 
 
 ## Step by step: how to make an Excel dashboard update automatically
 
-1. **Bring the data in with Power Query instead of copy and paste.** In Data > Get Data, connect to your CSV export, a folder of files, a database or a file in OneDrive or SharePoint. Power Query saves every cleaning step (remove columns, fix dates, filter rows) and repeats them each time you refresh.
+1. **Bring the data in with Power Query instead of copy and paste.** In Data > Get Data, connect to your CSV export, [a folder of files](/en/blog/combine-multiple-excel-files/), a database or a file in OneDrive or SharePoint. Power Query saves every cleaning step (remove columns, fix dates, filter rows) and repeats them each time you refresh.
 2. **Load it as a table.** Excel tables grow when new rows arrive, and formulas, PivotTables and charts that point at the table include those rows automatically. If you're not using Power Query yet, select the data and press Ctrl+T.
 3. **Build PivotTables and PivotCharts from the table.** Sales by month, by product and by salesperson cover most first dashboards. Add slicers for date and product so people can filter without touching formulas.
 4. **Add key numbers on top.** Total sales, average ticket and change versus last month, with formulas that reference the table by column name (for example, `=SUM(Sales[Amount])`) instead of a cell range.

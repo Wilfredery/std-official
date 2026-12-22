@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="t d" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title id="t">From 12 Excel files to one</title>
+<desc id="d">Twelve monthly files, January to December, go through Power Query or Python and end up in a single file with 1,460 rows.</desc>
+<rect width="960" height="400" rx="24" fill="#16141d"/>
+<text x="40" y="58" font-size="26" fill="#f5f5f7" font-weight="700">From 12 Excel files to one</text>
+<text x="40" y="106" font-size="13" fill="#c4b5fd" font-weight="600" letter-spacing="1.5">1  ONE FILE PER MONTH</text>
+<text x="440" y="106" font-size="13" fill="#c4b5fd" font-weight="600" letter-spacing="1.5">2  COMBINED WITH</text>
+<text x="660" y="106" font-size="13" fill="#c4b5fd" font-weight="600" letter-spacing="1.5">3  A SINGLE FILE</text>
+<rect x="40" y="122" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M54 138h48M54 147h48M54 156h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="78" y="177" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Jan</text>
+<rect x="126" y="122" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M140 138h48M140 147h48M140 156h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="164" y="177" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Feb</text>
+<rect x="212" y="122" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M226 138h48M226 147h48M226 156h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="177" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Mar</text>
+<rect x="298" y="122" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M312 138h48M312 147h48M312 156h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="336" y="177" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Apr</text>
+<rect x="40" y="200" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M54 216h48M54 225h48M54 234h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="78" y="255" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">May</text>
+<rect x="126" y="200" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M140 216h48M140 225h48M140 234h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="164" y="255" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Jun</text>
+<rect x="212" y="200" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M226 216h48M226 225h48M226 234h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="255" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Jul</text>
+<rect x="298" y="200" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M312 216h48M312 225h48M312 234h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="336" y="255" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Aug</text>
+<rect x="40" y="278" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M54 294h48M54 303h48M54 312h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="78" y="333" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Sep</text>
+<rect x="126" y="278" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M140 294h48M140 303h48M140 312h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="164" y="333" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Oct</text>
+<rect x="212" y="278" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M226 294h48M226 303h48M226 312h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="333" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Nov</text>
+<rect x="298" y="278" width="76" height="66" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<path d="M312 294h48M312 303h48M312 312h48" stroke="#5b5478" stroke-width="2" stroke-linecap="round"/>
+<text x="336" y="333" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">Dec</text>
+<path d="M396 233 L426 233" stroke="#8b5cf6" stroke-width="2.5"/><path d="M417 227 L426 233 L417 239" stroke="#8b5cf6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="440" y="122" width="166" height="222" rx="14" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<text x="523" y="222" font-size="18" fill="#f5f5f7" font-weight="600" text-anchor="middle">Power Query</text><text x="523" y="246" font-size="15" fill="#a1a1b5" text-anchor="middle">or</text><text x="523" y="270" font-size="18" fill="#f5f5f7" font-weight="600" text-anchor="middle">Python</text>
+<path d="M616 233 L646 233" stroke="#8b5cf6" stroke-width="2.5"/><path d="M637 227 L646 233 L637 239" stroke="#8b5cf6" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="660" y="122" width="260" height="222" rx="14" fill="#211e2c" stroke="#8b5cf6" stroke-width="1.5"/>
+<path d="M684 150h212M684 164h212M684 178h212M684 192h212" stroke="#5b5478" stroke-width="2.5" stroke-linecap="round"/>
+<text x="684" y="246" font-size="34" fill="#f5f5f7" font-weight="700">1,460 rows</text><text x="684" y="278" font-size="15" fill="#c4b5fd" font-weight="600">sales_full_year.xlsx</text><text x="684" y="304" font-size="15" fill="#a1a1b5">4 products × 365 days</text>
+</svg>
