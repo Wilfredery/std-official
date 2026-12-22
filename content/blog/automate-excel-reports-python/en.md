@@ -102,6 +102,8 @@ chart.set_categories(months)
 chart.legend = None
 chart.x_axis.delete = False
 chart.y_axis.delete = False
+chart.y_axis.scaling.min = 0
+chart.varyColors = False
 
 sheet.add_chart(chart, "D2")
 workbook.save("report.xlsx")
@@ -110,7 +112,7 @@ workbook.save("report.xlsx")
 It looks longer, but it only says three things:
 
 1. **Where the data is.** `Reference` is like selecting cells with the mouse. The numbers are in column 2 and the months in column 1. We start at row 2 because row 1 is the header.
-2. **What the chart looks like.** Bars, with a title. The `overlay`, `legend` and `delete` lines are finishing touches: the title doesn't cover the bars, there's no unnecessary legend, and both axes are visible.
+2. **What the chart looks like.** Bars, with a title. The `overlay`, `legend` and `delete` lines are finishing touches: the title doesn't cover the bars, there's no unnecessary legend, and both axes are visible. With `scaling.min = 0` the bars start at zero; without it, Excel cuts the axis and a small difference looks huge. And `varyColors = False` keeps every bar the same color.
 3. **Where it goes.** In cell D2, next to the table.
 
 It's a normal Excel chart. Whoever gets the file can change its color or size as usual.

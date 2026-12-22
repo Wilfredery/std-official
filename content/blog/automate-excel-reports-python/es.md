@@ -102,6 +102,8 @@ grafico.set_categories(meses)
 grafico.legend = None
 grafico.x_axis.delete = False
 grafico.y_axis.delete = False
+grafico.y_axis.scaling.min = 0
+grafico.varyColors = False
 
 hoja.add_chart(grafico, "D2")
 libro.save("reporte.xlsx")
@@ -110,7 +112,7 @@ libro.save("reporte.xlsx")
 Parece más largo, pero solo dice tres cosas:
 
 1. **Dónde están los datos.** `Reference` es como seleccionar celdas con el mouse. Los números están en la columna 2 y los meses en la columna 1. Empezamos en la fila 2 porque la 1 es el encabezado.
-2. **Cómo es el gráfico.** Barras, con su título. Las líneas con `overlay`, `legend` y `delete` son retoques: que el título no tape las barras, que no salga una leyenda innecesaria y que se vean los dos ejes.
+2. **Cómo es el gráfico.** Barras, con su título. Las líneas con `overlay`, `legend` y `delete` son retoques: que el título no tape las barras, que no salga una leyenda innecesaria y que se vean los dos ejes. Con `scaling.min = 0` las barras empiezan en cero; sin eso, Excel corta el eje y una diferencia pequeña parece enorme. Y `varyColors = False` deja todas las barras del mismo color.
 3. **Dónde va.** En la celda D2, al lado de la tabla.
 
 Es un gráfico normal de Excel. Quien reciba el archivo puede cambiarle el color o el tamaño como siempre.
