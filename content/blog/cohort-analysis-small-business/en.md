@@ -1,8 +1,8 @@
 ---
 title: "Cohort analysis for small business: how many customers stay after the first month (and how to measure it)"
 description: "What cohort analysis is, how to calculate your customer retention rate step by step in Excel and what to do with what you find, with an example from a neighborhood fitness studio with 993 members."
-seoTitle: "Cohort Analysis in Excel: A Step-by-Step Example"
-seoDescription: "Learn how to do a cohort analysis in Excel to measure customer retention rate, with a fitness studio example and real formulas."
+seoTitle: "Cohort Analysis in Excel: Example and Free Template"
+seoDescription: "Learn how to do a cohort analysis in Excel with a worked example, step by step. Download the free cohort table template and paste in your own sales."
 sources:
   - sbcs2026
   - hfaConsumer2026
@@ -18,7 +18,7 @@ A business can sell more every month and still be losing customers. When lots of
 
 Cohort analysis answers a simple question: of the customers who arrived in a given month, how many are still with you one, three and six months later? It's the third post in our series on business intelligence analyses for small businesses. The [previous one, RFM analysis](/en/blog/rfm-analysis-small-business/), tells you who's who today. This one shows what happens to customers over time.
 
-This time we apply it to a neighborhood fitness studio, a business whose members pay every month.
+This time we apply it to a neighborhood fitness studio, a business whose members pay every month. If you'd rather start with the spreadsheet, download the [free Excel template](/downloads/cohort-analysis-template.xlsx) and paste in your own sales.
 
 ## What cohort analysis is
 
@@ -51,11 +51,23 @@ In January it ran its New Year promotion with no joining fee. 196 new members si
 
 The data is illustrative, but the pattern is the one we see in businesses with repeat customers: gyms, yoga studios, schools, subscription services and coffee shops with a loyalty app.
 
+## Free cohort analysis template for Excel
+
+The [cohort analysis template](/downloads/cohort-analysis-template.xlsx) is a normal Excel file, with no macros and no sign-up. It comes with the studio's data, so you can see a finished cohort table before you touch anything.
+
+1. Open the `Payments` sheet and delete the example in the yellow columns: customer, date and amount.
+2. Paste your own payments or sales there, one per row.
+3. Open `Retention`. The table and its colors fill in on their own. `Revenue` shows the same thing in money.
+
+A customer who buys three times in a month counts once, so it also works for a coffee shop or an online store. It holds up to 4,999 rows and shows the last 12 cohorts. You need Excel 2019 or later, or Microsoft 365.
+
+If you want to understand what's inside, or build it yourself, keep reading.
+
 ## How to do a cohort analysis step by step (in Excel)
 
 You can do it in Excel or Google Sheets, no coding needed. Here are the steps, with the formulas in English.
 
-1. **Export the payments or sales** with three columns, on a sheet called `Payments`: member in column A, date in B and amount in C. Each row is one payment.
+1. **Export the payments or sales**, with all the history you have, in three columns, on a sheet called `Payments`: member in column A, date in B and amount in C. Each row is one payment.
 2. **Find each member's first payment** in column D: `=MINIFS($B$2:$B$5000,$A$2:$A$5000,A2)`. That formula looks up the oldest date for the member on that row.
 3. **Get their cohort** in column E: `=DATE(YEAR(D2),MONTH(D2),1)`. Everyone who started in the same month ends up with the same date.
 4. **Get the months since first payment** in column F: `=DATEDIF(E2,DATE(YEAR(B2),MONTH(B2),1),"m")`. The signup month is month 0.
@@ -119,6 +131,7 @@ A business that retains fewer customers but the best ones can be better off than
 - **Mixing all customers into a single percentage.** Overall retention hides when people leave and which cohorts do worst.
 - **Comparing cohorts of very different sizes without looking at the size.** A cohort of 58 members moves more by chance than one of 196. Put the number of members next to each row.
 - **Counting months that haven't happened yet as zero.** The October cohort didn't lose anyone: it just has one month of history. Leave those cells blank.
+- **Exporting only the last year.** A member who joined three years ago will look like they joined in the first month of your file. Export the full history or, if you can't, ignore that first cohort.
 - **Defining the active customer badly.** Decide what counts as staying: paying this month? Buying in the last 60 days? Use the same rule in every cohort.
 - **Doing it only once.** Add the new cohort every month. The value is in watching the table change over time.
 
@@ -152,6 +165,6 @@ If your customer and payment data isn't in one place yet, start with our [busine
 
 ## Your next step
 
-Export your payments or sales for the last 12 months today, with the customer, the date and the amount. Find each customer's first payment with `MINIFS` and count how many are still there in month 1. That one figure, for two or three cohorts, already tells you whether your business has a first-month problem.
+Export your payments or sales today, with the customer, the date and the amount, and paste them into the [template](/downloads/cohort-analysis-template.xlsx). Look at the month 1 column. That one figure, for two or three cohorts, already tells you whether your business has a first-month problem.
 
 If you want the analysis to update itself every month and each new cohort to show up on your dashboard, ShineTechData can build it with you. Take a look at our [data analysis](/en/services/data-analysis/) service.

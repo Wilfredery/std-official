@@ -1,8 +1,8 @@
 ---
 title: "Análisis de cohortes para pymes: cuántos clientes se quedan después del primer mes (y cómo medirlo)"
 description: "Qué es el análisis de cohortes, cómo calcular la tasa de retención de clientes paso a paso en Excel y qué hacer con lo que encuentres, con el ejemplo de un estudio de fitness de barrio con 993 socios."
-seoTitle: "Análisis de cohortes en Excel: ejemplo paso a paso"
-seoDescription: "Aprende a hacer un análisis de cohortes en Excel para medir la tasa de retención de clientes, con el ejemplo de un estudio de fitness y fórmulas reales."
+seoTitle: "Análisis de cohortes en Excel: ejemplo y plantilla gratis"
+seoDescription: "Aprende a hacer un análisis de cohortes en Excel con un ejemplo paso a paso. Descarga gratis la plantilla, pega tus ventas y mira cuántos clientes se quedan."
 sources:
   - sbcs2026
   - hfaConsumer2026
@@ -18,7 +18,7 @@ Un negocio puede vender más cada mes y aun así perder clientes. Si entran much
 
 El análisis de cohortes responde una pregunta simple: de los clientes que llegaron en un mes, ¿cuántos siguen contigo uno, tres y seis meses después? Es el tercero de nuestra serie de análisis de inteligencia de negocios para pequeñas empresas. El [anterior, el análisis RFM](/es/blog/rfm-analysis-small-business/), te dice quién es quién hoy. Este te muestra qué pasa con los clientes con el paso del tiempo.
 
-Esta vez lo aplicamos a un estudio de fitness de barrio, un negocio con socios que pagan cada mes.
+Esta vez lo aplicamos a un estudio de fitness de barrio, un negocio con socios que pagan cada mes. Si prefieres empezar por la hoja, descarga la [plantilla gratis de Excel](/downloads/plantilla-analisis-de-cohortes.xlsx) y pega tus ventas.
 
 ## Qué es el análisis de cohortes
 
@@ -51,11 +51,23 @@ En enero hizo su promoción de Año Nuevo, sin cuota de inscripción. Entraron 1
 
 Los datos son ilustrativos, pero el patrón es el que vemos en negocios con clientes recurrentes: gimnasios, estudios de yoga, academias, servicios de suscripción y cafeterías con app de lealtad.
 
+## Plantilla gratis de análisis de cohortes en Excel
+
+La [plantilla de análisis de cohortes](/downloads/plantilla-analisis-de-cohortes.xlsx) es un archivo normal de Excel, sin macros y sin registro. Trae los datos del estudio, así ves una tabla de cohortes terminada antes de tocar nada.
+
+1. Abre la hoja `Pagos` y borra el ejemplo de las columnas amarillas: cliente, fecha y monto.
+2. Pega ahí tus pagos o ventas, uno por fila.
+3. Abre `Retención`. La tabla y sus colores se llenan solos. `Ingresos` muestra lo mismo en dinero.
+
+Un cliente que compra tres veces en el mes cuenta una sola vez, así que también sirve para una cafetería o una tienda en línea. Acepta hasta 4.999 filas y muestra las últimas 12 cohortes. Necesitas Excel 2019 o posterior, o Microsoft 365.
+
+Si quieres entender qué hay dentro, o armarla tú mismo, sigue leyendo.
+
 ## Cómo hacer un análisis de cohortes paso a paso (en Excel)
 
 Se puede hacer en Excel o Google Sheets, sin programar. Estos son los pasos, con las fórmulas en español (en la versión en inglés de Excel los nombres cambian, pero la lógica es la misma).
 
-1. **Exporta los pagos o ventas** con tres columnas, desde la hoja `Pagos`: socio en la columna A, fecha en la B y monto en la C. Cada fila es un pago.
+1. **Exporta los pagos o ventas**, con todo el historial que tengas, en tres columnas, desde la hoja `Pagos`: socio en la columna A, fecha en la B y monto en la C. Cada fila es un pago.
 2. **Calcula el primer pago de cada socio** en la columna D: `=MIN.SI.CONJUNTO($B$2:$B$5000;$A$2:$A$5000;A2)`. Esa fórmula busca la fecha más antigua del socio de esa fila.
 3. **Calcula su cohorte** en la columna E: `=FECHA(AÑO(D2);MES(D2);1)`. Así todos los que empezaron en el mismo mes quedan con la misma fecha.
 4. **Calcula los meses desde el primer pago** en la columna F: `=SIFECHA(E2;FECHA(AÑO(B2);MES(B2);1);"m")`. El mes de ingreso es el mes 0.
@@ -119,6 +131,7 @@ Un negocio que retiene menos clientes pero los mejores puede estar mejor que uno
 - **Mezclar a todos los clientes en un solo porcentaje.** La retención del conjunto oculta cuándo se va la gente y qué cohortes lo hacen peor.
 - **Comparar cohortes de tamaños muy distintos sin mirar el tamaño.** Una cohorte de 58 socios se mueve más por azar que una de 196. Pon el número de socios al lado de cada fila.
 - **Contar los meses que todavía no pasaron como si fueran cero.** La cohorte de octubre no perdió a nadie: solo tiene un mes de historia. Deja esas celdas vacías.
+- **Exportar solo el último año.** Un socio que entró hace tres años parecerá nuevo en el primer mes de tu archivo. Exporta todo el historial o, si no puedes, ignora esa primera cohorte.
 - **Definir mal al cliente activo.** Decide qué cuenta como seguir: ¿pagar este mes?, ¿comprar en los últimos 60 días? Usa la misma regla en todas las cohortes.
 - **Hacerlo una sola vez.** Agrega la cohorte nueva cada mes. El valor está en ver cómo cambia la tabla con el tiempo.
 
@@ -152,6 +165,6 @@ Si tus datos de clientes y pagos todavía no están en un solo lugar, empieza po
 
 ## Tu siguiente paso
 
-Exporta hoy los pagos o ventas de los últimos 12 meses con el cliente, la fecha y el monto. Calcula el primer pago de cada cliente con `MIN.SI.CONJUNTO` y cuenta cuántos siguen en el mes 1. Esa sola cifra, para dos o tres cohortes, ya te dice si tu negocio tiene un problema en el primer mes.
+Exporta hoy tus pagos o ventas con el cliente, la fecha y el monto, y pégalos en la [plantilla](/downloads/plantilla-analisis-de-cohortes.xlsx). Mira la columna del mes 1. Esa sola cifra, para dos o tres cohortes, ya te dice si tu negocio tiene un problema en el primer mes.
 
 Si quieres que el análisis se actualice solo cada mes y que cada nueva cohorte aparezca en el tablero, en ShineTechData lo armamos contigo. Conoce nuestro servicio de [análisis de datos](/es/services/data-analysis/).
