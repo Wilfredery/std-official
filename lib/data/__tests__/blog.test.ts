@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+
 import { describe, it, expect } from "vitest";
 import {
   blogPosts,
@@ -120,13 +123,33 @@ describe("blog citations", () => {
       "business-intelligence-benefits-small-business",
       "business-intelligence-small-business",
       "chatgpt-vs-gemini-for-business",
-      "cohort-analysis-small-business",
       "excel-dashboard-auto-refresh-power-bi",
       "power-bi-dashboard-charts",
       "rfm-analysis-small-business",
     ]) {
       expect(getPostBySlug(slug)?.updatedAt).toBe("2026-12-10");
     }
+  });
+});
+
+describe("blog downloads", () => {
+  const links = blogPosts.flatMap((post) =>
+    LOCALES.flatMap((locale) =>
+      [...post.content[locale].html.matchAll(/href="(\/downloads\/[^"]+)"/g)].map((m) => ({
+        slug: post.slug,
+        locale,
+        href: m[1],
+      })),
+    ),
+  );
+
+  it("the cohort post offers its template in both locales", () => {
+    const found = links.filter((l) => l.slug === "cohort-analysis-small-business");
+    expect(new Set(found.map((l) => l.locale))).toEqual(new Set(LOCALES));
+  });
+
+  it.each(links)("$slug [$locale] links to an existing file: $href", ({ href }) => {
+    expect(existsSync(join(process.cwd(), "public", href))).toBe(true);
   });
 });
 

@@ -1,8 +1,8 @@
 ---
 title: "AI Agents: What They Are and the Risks of Giving Them Access to Your Accounts"
 description: "AI agents can now read your email, move files and prepare payments. Here's what they are, how they differ from chatbots, and how to grant access without putting your business at risk."
-seoTitle: "AI Agents: Risks of Giving Them Account Access"
-seoDescription: "What AI agents are, how they differ from chatbots, and how to give them access to your accounts without putting your business at risk."
+seoTitle: "Risks of AI Agents Accessing Your Accounts and User Data"
+seoDescription: "The 5 main risks of AI agents accessing your accounts and user data, and how to give them access step by step without putting your business at risk."
 sources:
   - gartnerAgentic2025
   - owaspLlm2025

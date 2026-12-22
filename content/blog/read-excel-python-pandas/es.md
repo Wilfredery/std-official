@@ -1,8 +1,8 @@
 ---
 title: "Leer Excel con Python y pandas: los errores más comunes y cómo resolverlos"
 description: "Un cuaderno gratis en Google Colab para aprender pandas desde cero con un Excel real: 19 errores típicos al leer Excel en Python, con su causa y su solución, y un laboratorio con puntaje para practicar."
-seoTitle: "Leer Excel con Python y pandas: errores y soluciones"
-seoDescription: "Lee Excel con pandas sin errores: columnas Unnamed, KeyError, fechas al revés, ceros perdidos y fórmulas en NaN. Cuaderno gratis en Colab con laboratorio."
+seoTitle: "pandas read_excel: errores comunes y cómo resolverlos"
+seoDescription: "¿pd.read_excel te da columnas Unnamed, KeyError, fechas al revés o NaN? Mira la causa y la solución de cada error, con un cuaderno gratis en Colab."
 sources:
   - pandasReadExcel
   - excelDateSystems
