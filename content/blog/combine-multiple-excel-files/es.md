@@ -200,4 +200,4 @@ No. En Power Query, guardas el archivo nuevo en la carpeta y actualizas. En Pyth
 
 ## El siguiente paso
 
-Juntar los archivos es la mitad del trabajo. La otra mitad es que el reporte se arme solo: mira [cómo hacer un dashboard en Excel que se actualice solo](/es/blog/excel-dashboard-auto-refresh-power-bi/). Y si en tu empresa alguien pierde horas cada mes en esto, es un buen candidato para la [automatización de procesos](/es/services/process-automation/).
+Juntar los archivos es la mitad del trabajo. La otra mitad es que el reporte se arme solo: mira [cómo automatizar un reporte de Excel con Python](/es/blog/automate-excel-reports-python/) o, si prefieres quedarte en Excel, [cómo hacer un dashboard en Excel que se actualice solo](/es/blog/excel-dashboard-auto-refresh-power-bi/). Y si en tu empresa alguien pierde horas cada mes en esto, es un buen candidato para la [automatización de procesos](/es/services/process-automation/).

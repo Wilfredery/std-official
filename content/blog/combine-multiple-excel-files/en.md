@@ -200,4 +200,4 @@ No. In Power Query, you save the new file in the folder and refresh. In Python, 
 
 ## Your next step
 
-Joining the files is half the job. The other half is a report that builds itself: see [how to build an Excel dashboard that updates automatically](/en/blog/excel-dashboard-auto-refresh-power-bi/). And if someone at your company loses hours to this every month, it's a good candidate for [process automation](/en/services/process-automation/).
+Joining the files is half the job. The other half is a report that builds itself: see [how to automate an Excel report with Python](/en/blog/automate-excel-reports-python/) or, if you'd rather stay in Excel, [how to build an Excel dashboard that updates automatically](/en/blog/excel-dashboard-auto-refresh-power-bi/). And if someone at your company loses hours to this every month, it's a good candidate for [process automation](/en/services/process-automation/).

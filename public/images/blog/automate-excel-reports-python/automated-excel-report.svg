@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="t d" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title id="t">The report Python builds for you</title>
+<desc id="d">Table with the sales for each month of 2026 and a bar chart of the same data. The highest month is March, with 14,440, and the lowest is December, with 12,261.</desc>
+<rect width="960" height="500" rx="24" fill="#16141d"/>
+<text x="40" y="58" font-size="26" fill="#f5f5f7" font-weight="700">The report Python builds for you</text>
+<rect x="40" y="88" width="230" height="338" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<text x="56" y="106" font-size="14" fill="#c4b5fd" font-weight="600">Month</text><text x="254" y="106" font-size="14" fill="#c4b5fd" font-weight="600" text-anchor="end">Total</text>
+<path d="M40 114h230" stroke="#363149"/><text x="56" y="132" font-size="14" fill="#a1a1b5">2026-01</text><text x="254" y="132" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">14,061</text>
+<path d="M40 140h230" stroke="#363149"/><text x="56" y="158" font-size="14" fill="#a1a1b5">2026-02</text><text x="254" y="158" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">12,675</text>
+<path d="M40 166h230" stroke="#363149"/><text x="56" y="184" font-size="14" fill="#a1a1b5">2026-03</text><text x="254" y="184" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">14,440</text>
+<path d="M40 192h230" stroke="#363149"/><text x="56" y="210" font-size="14" fill="#a1a1b5">2026-04</text><text x="254" y="210" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">13,158</text>
+<path d="M40 218h230" stroke="#363149"/><text x="56" y="236" font-size="14" fill="#a1a1b5">2026-05</text><text x="254" y="236" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">13,509</text>
+<path d="M40 244h230" stroke="#363149"/><text x="56" y="262" font-size="14" fill="#a1a1b5">2026-06</text><text x="254" y="262" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">13,916</text>
+<path d="M40 270h230" stroke="#363149"/><text x="56" y="288" font-size="14" fill="#a1a1b5">2026-07</text><text x="254" y="288" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">14,044</text>
+<path d="M40 296h230" stroke="#363149"/><text x="56" y="314" font-size="14" fill="#a1a1b5">2026-08</text><text x="254" y="314" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">12,800</text>
+<path d="M40 322h230" stroke="#363149"/><text x="56" y="340" font-size="14" fill="#a1a1b5">2026-09</text><text x="254" y="340" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">13,117</text>
+<path d="M40 348h230" stroke="#363149"/><text x="56" y="366" font-size="14" fill="#a1a1b5">2026-10</text><text x="254" y="366" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">13,427</text>
+<path d="M40 374h230" stroke="#363149"/><text x="56" y="392" font-size="14" fill="#a1a1b5">2026-11</text><text x="254" y="392" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">13,362</text>
+<path d="M40 400h230" stroke="#363149"/><text x="56" y="418" font-size="14" fill="#a1a1b5">2026-12</text><text x="254" y="418" font-size="14" fill="#f5f5f7" text-anchor="end" style="font-variant-numeric:tabular-nums">12,261</text>
+<rect x="300" y="88" width="620" height="338" rx="10" fill="#211e2c" stroke="#363149" stroke-width="1.5"/>
+<text x="610.0" y="118" font-size="17" fill="#f5f5f7" font-weight="600" text-anchor="middle">Sales by month</text>
+<path d="M376 386.0H900" stroke="#5b5478"/><text x="366" y="390.5" font-size="13" fill="#a1a1b5" text-anchor="end">0</text>
+<path d="M376 306.7H900" stroke="#363149"/><text x="366" y="311.2" font-size="13" fill="#a1a1b5" text-anchor="end">5,000</text>
+<path d="M376 227.3H900" stroke="#363149"/><text x="366" y="231.8" font-size="13" fill="#a1a1b5" text-anchor="end">10,000</text>
+<path d="M376 148.0H900" stroke="#363149"/><text x="366" y="152.5" font-size="13" fill="#a1a1b5" text-anchor="end">15,000</text>
+<path d="M385.8 386V166.9Q385.8 162.9 389.8 162.9H405.8Q409.8 162.9 409.8 166.9V386Z" fill="#8b5cf6"/><text x="397.8" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Jan</text>
+<path d="M429.5 386V188.9Q429.5 184.9 433.5 184.9H449.5Q453.5 184.9 453.5 188.9V386Z" fill="#8b5cf6"/><text x="441.5" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Feb</text>
+<path d="M473.2 386V160.9Q473.2 156.9 477.2 156.9H493.2Q497.2 156.9 497.2 160.9V386Z" fill="#8b5cf6"/><text x="485.2" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Mar</text>
+<path d="M516.8 386V181.2Q516.8 177.2 520.8 177.2H536.8Q540.8 177.2 540.8 181.2V386Z" fill="#8b5cf6"/><text x="528.8" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Apr</text>
+<path d="M560.5 386V175.7Q560.5 171.7 564.5 171.7H580.5Q584.5 171.7 584.5 175.7V386Z" fill="#8b5cf6"/><text x="572.5" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">May</text>
+<path d="M604.2 386V169.2Q604.2 165.2 608.2 165.2H624.2Q628.2 165.2 628.2 169.2V386Z" fill="#8b5cf6"/><text x="616.2" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Jun</text>
+<path d="M647.8 386V167.2Q647.8 163.2 651.8 163.2H667.8Q671.8 163.2 671.8 167.2V386Z" fill="#8b5cf6"/><text x="659.8" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Jul</text>
+<path d="M691.5 386V186.9Q691.5 182.9 695.5 182.9H711.5Q715.5 182.9 715.5 186.9V386Z" fill="#8b5cf6"/><text x="703.5" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Aug</text>
+<path d="M735.2 386V181.9Q735.2 177.9 739.2 177.9H755.2Q759.2 177.9 759.2 181.9V386Z" fill="#8b5cf6"/><text x="747.2" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Sep</text>
+<path d="M778.8 386V177.0Q778.8 173.0 782.8 173.0H798.8Q802.8 173.0 802.8 177.0V386Z" fill="#8b5cf6"/><text x="790.8" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Oct</text>
+<path d="M822.5 386V178.0Q822.5 174.0 826.5 174.0H842.5Q846.5 174.0 846.5 178.0V386Z" fill="#8b5cf6"/><text x="834.5" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Nov</text>
+<path d="M866.2 386V195.5Q866.2 191.5 870.2 191.5H886.2Q890.2 191.5 890.2 195.5V386Z" fill="#8b5cf6"/><text x="878.2" y="408" font-size="13" fill="#a1a1b5" text-anchor="middle">Dec</text>
+<rect x="40" y="446" width="104" height="30" rx="8" fill="#211e2c" stroke="#8b5cf6" stroke-width="1.5"/><text x="92" y="466" font-size="14" fill="#f5f5f7" font-weight="600" text-anchor="middle">By month</text><text x="212" y="466" font-size="14" fill="#a1a1b5" text-anchor="middle">By product</text>
+</svg>
